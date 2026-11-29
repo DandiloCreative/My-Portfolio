@@ -227,6 +227,7 @@ export const guidePosts: ContentPageData[] = [
     date: "2026-11-10",
     readMinutes: 5,
     intro: [
+      "In short: a small business website needs a domain (about $10 to $20 a year), hosting (included with Wix, Squarespace and Shopify, or about $20 to $50 a month for good managed WordPress hosting) and a business email address from Google Workspace or Microsoft 365 (a few dollars a month per person). Register the domain in your own name and keep email separate from your web host.",
       "Every website needs three things to stay online: a domain name, hosting, and (for most businesses) a professional email address. They're often sold together, which makes it confusing to know what you're paying for.",
     ],
     sections: [
@@ -239,21 +240,21 @@ export const guidePosts: ContentPageData[] = [
         ],
       },
       {
-        heading: "Choosing website hosting",
+        heading: "How do I choose website hosting for a small business?",
         paragraphs: [
           "For WordPress, cheap shared hosting is fine for a brand-new site, but it's often slow. Managed WordPress hosting costs more (usually $20 to $50 a month) and includes speed, backups and security updates. A slow host costs you visitors and Google rankings.",
         ],
         bullets: ["Free SSL (the padlock)", "Daily backups you can restore", "Data centres near your customers", "Real support that answers quickly"],
       },
       {
-        heading: "Getting a professional email address",
+        heading: "How do I get a professional email address for my business?",
         paragraphs: [
           "Google Workspace and Microsoft 365 are the safest choices for small businesses. They keep email working even if you change your website or host, and they're much better at keeping your emails out of spam folders.",
           "When your email is set up, add the SPF, DKIM and DMARC records your provider gives you. They prove your emails are really from you, so customers receive them.",
         ],
       },
       {
-        heading: "Common mistakes",
+        heading: "What mistakes should I avoid with my domain, hosting and email?",
         bullets: [
           "Registering the domain in your web designer's name instead of your own",
           "Using a Gmail or Hotmail address for the business",
@@ -271,8 +272,16 @@ export const guidePosts: ContentPageData[] = [
         q: "Can you set up my hosting and email?",
         a: "Yes. When we build your website we set up hosting, connect your domain and help you set up a professional email address in your own name.",
       },
+      {
+        q: "How much does website hosting cost for a small business?",
+        a: "Hosting is included in Wix, Squarespace and Shopify plans. For WordPress, basic shared hosting costs a few dollars a month but is often slow; managed WordPress hosting usually costs $20 to $50 a month and includes backups, security updates and better speed.",
+      },
+      {
+        q: "Can I get a business email address without a website?",
+        a: "Yes. You only need a domain name. Buy the domain, sign up for Google Workspace or Microsoft 365, and add the records they give you to your domain settings. You can add a website on the same domain later.",
+      },
     ],
-    related: ["/services/website-maintenance", "/blog/small-business-website-security", "/blog/small-business-website-cost", "/services/small-business-web-design"],
+    related: ["/services/website-maintenance", "/blog/how-to-choose-a-domain-name", "/blog/how-much-does-a-website-cost-per-month", "/blog/small-business-website-security", "/blog/small-business-website-cost", "/services/small-business-web-design"],
   },
   {
     path: "/blog/small-business-website-security",

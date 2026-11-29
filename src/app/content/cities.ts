@@ -1,5 +1,5 @@
 // City and state landing pages (New York, Philadelphia, Texas, Toronto, Calgary/Edmonton, Vancouver, London,
-// plus US states added in batches: California, Florida, Colorado, New Jersey, Illinois, Virginia, Georgia, North Carolina),
+// plus US states added in batches: California, Florida, Colorado, New Jersey, Illinois, Virginia, Georgia, North Carolina, Arizona, Washington),
 // chosen from the CRM keyword export of 23 Nov 2026. We're a remote team: these pages never claim a local office or local clients.
 // Each page carries facts specific to that place (rules, sales tax, currency, time zone) so it isn't a copy of the others.
 import type { ContentPageData } from "./types";
@@ -1283,5 +1283,97 @@ export const cityPages: ContentPageData[] = [
       },
     ],
     related: ["/web-design-usa", "/industries/contractor-web-design", "/services/small-business-web-design", "/pricing"],
+  },
+  {
+    path: "/web-design-washington",
+    kind: "service",
+    label: "Web Design in Washington State",
+    areaServed: ["Washington"],
+    areaServedType: "State",
+    title: "Web Design for Washington State Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Washington State small businesses in Seattle, Spokane, Tacoma, Bellevue and Vancouver, WA, from clinics to wineries. From $300.",
+    eyebrow: "Washington State",
+    h1: "Affordable Web Design for Washington State Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Washington State small businesses from $300, working remotely on Pacific time. You see and approve a design before we build, and you own the finished site.",
+      "Washington's small businesses include software startups and consultancies around Seattle, Bellevue and Redmond, aerospace and manufacturing suppliers, coffee shops and restaurants, wineries in Woodinville, Walla Walla and the Yakima Valley, orchards and food producers east of the Cascades, and outdoor and tourism businesses from the San Juan Islands to Spokane. We design and build websites for businesses across the state, including Seattle, Spokane, Tacoma, Vancouver, Bellevue, Everett, Olympia, Bellingham and Yakima. We're a remote team, not a local studio, so you don't pay for Seattle office rent.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Washington businesses",
+        bullets: [
+          "Startup, SaaS and consultancy websites for Seattle and Eastside companies, with clear product pages, case studies and demo forms",
+          "Clinic, therapy, fitness and wellness websites built with Washington's health data privacy law in mind (see below)",
+          "Winery, tasting room and farm websites with visit booking, events and online shops",
+          "Coffee shop, restaurant and bakery websites with menus, opening hours and online ordering",
+          "Manufacturing and B2B supplier websites with capability pages, certifications and quote requests",
+          "Contractor and home services websites with quote forms, service areas and your registration number shown clearly",
+        ],
+      },
+      {
+        heading: "Health and wellness websites: My Health My Data Act",
+        paragraphs: [
+          "Washington's My Health My Data Act protects consumer health data, and it can apply to businesses well beyond hospitals, such as clinics, therapists, gyms, wellness apps and shops selling health products. Among other things, it expects a separate consumer health data privacy policy linked from your homepage, and consent before you collect or share health information.",
+          "We keep health questions out of website forms unless you need them, avoid sending form data to tracking and advertising tools, and add the policy link your lawyer gives you. We can't tell you whether the law applies to your business or write the policy itself; ask your lawyer.",
+        ],
+      },
+      {
+        heading: "Selling online from Washington",
+        paragraphs: [
+          "Washington has a state sales tax plus local rates that depend on where the order is delivered, and businesses also pay the state's business and occupation (B&O) tax on gross receipts. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Contractor registration and licences",
+        paragraphs: [
+          "Washington contractors register with the Department of Labor & Industries (L&I), and registered contractors are expected to show their registration number in their advertising. We put your registration number on your website, alongside any other licences you give us, so customers can look you up.",
+          "Every site includes a clear privacy policy and follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus. We can't give legal advice, so check with your lawyer if you're unsure whether a rule applies to you.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts. If your business is in Vancouver, British Columbia rather than Vancouver, Washington, see our Vancouver, BC page for Canadian dollar details.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Washington State?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Seattle or elsewhere in Washington?",
+        a: "No. We're a remote team and work with Washington businesses online, with calls scheduled in Pacific time.",
+      },
+      {
+        q: "Does the My Health My Data Act affect my website?",
+        a: "It can if your business collects health-related information, for example through a booking or enquiry form at a clinic, gym or wellness business. We build forms that collect only what you need and keep that data away from ad trackers, and your lawyer can confirm what the law requires of you.",
+      },
+      {
+        q: "Should my contractor registration number be on my website?",
+        a: "Washington expects registered contractors to show their L&I registration number in advertising, and your website counts. We add it to your site, usually in the footer and on your contact page.",
+      },
+      {
+        q: "Can you build a website for my winery or tasting room?",
+        a: "Yes. We build winery websites with tasting bookings, events, a wine club sign-up and an online shop. Selling and shipping wine has its own licence and age-check rules, so confirm those with your licensing adviser.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-vancouver", "/industries/contractor-web-design", "/pricing"],
   },
 ];
