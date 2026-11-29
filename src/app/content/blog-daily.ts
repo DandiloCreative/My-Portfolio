@@ -4,6 +4,111 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/contractor-website-must-haves",
+    kind: "blog",
+    label: "Contractor Website Checklist",
+    title: "What a Contractor Website Needs to Win Jobs (Checklist)",
+    description:
+      "Plumber, electrician, roofer or builder? A plain checklist of what your contractor website needs so local homeowners trust you and request a quote.",
+    eyebrow: "Checklist",
+    h1: "What a Contractor Website Needs to Win Local Jobs",
+    date: "2026-11-29",
+    readMinutes: 6,
+    intro: [
+      "In short: a contractor website works when a homeowner can see what you do, where you work, why they can trust you and how to ask for a quote, all within a few seconds on their phone. Fancy design matters far less than those four things.",
+      "Most people hire trades in a hurry: a leak, a broken boiler, a quote for a new roof. They compare two or three businesses quickly. This checklist covers what to put on your site so you are the one they call.",
+    ],
+    sections: [
+      {
+        heading: "What should my homepage say first?",
+        paragraphs: [
+          "Say what you do and where, in one clear line at the top. For example: \"Electrician serving Springfield and nearby towns.\" Put a call button and a quote button right beside it.",
+          "Skip vague slogans. A visitor with water coming through the ceiling does not want to read about your passion for excellence.",
+        ],
+      },
+      {
+        heading: "Which service pages do I need?",
+        paragraphs: [
+          "Give each main job its own page: for a roofer that might be repairs, new roofs and gutters. Each page should explain what is included, how the job usually works and what the customer needs to provide. This also helps people searching for that exact job find you on Google.",
+        ],
+        bullets: [
+          "One page per main service, not one long list.",
+          "Real photos of your own work, not stock images.",
+          "A quote button on every page.",
+          "Emergency or same-day availability, only if it is true.",
+        ],
+      },
+      {
+        heading: "How do I show my service area honestly?",
+        paragraphs: [
+          "List the towns or areas you really cover, on one clear page. Avoid creating dozens of near-identical pages for every suburb. That rarely helps and can look spammy to Google and to customers.",
+          "Make sure the same business name, phone number and areas appear on your Google Business Profile.",
+        ],
+      },
+      {
+        heading: "What builds trust for a trades business?",
+        paragraphs: [
+          "Homeowners are letting you into their house or onto their roof, so trust is the whole sale. Show what you genuinely have, and only that.",
+        ],
+        bullets: [
+          "Your licence or registration number where your state, province or country uses one, and your insurance details.",
+          "Real customer reviews, with permission, or a link to your Google reviews.",
+          "Before and after photos of your own jobs.",
+          "Who you are: a short bio and a photo of you or your team.",
+          "Clear guarantees, written in plain words.",
+        ],
+      },
+      {
+        heading: "How should the quote form work?",
+        paragraphs: [
+          "Keep it short: name, phone, job type, address or postcode, and a message. Allow photo uploads if you can, since they let you give a rough idea without a visit. Tell people how fast you reply, and then keep that promise.",
+          "Test the form yourself every month. A broken form means silent lost jobs.",
+        ],
+      },
+      {
+        heading: "Why must it work well on a phone?",
+        paragraphs: [
+          "Most people looking for a tradesperson are on their phone, often in a hurry. Phone numbers should be tap-to-call. Text should be easy to read without zooming, and pages should load quickly. Try your own site on your phone with mobile data before you ask anyone else.",
+        ],
+      },
+      {
+        heading: "Do I still need a Google Business Profile?",
+        paragraphs: [
+          "Yes. For local trades, many customers find you through the map results first, then click through to your site. They work together. Our guide on getting your business on Google Maps covers the setup, and the Google Business Profile vs website post explains why you want both.",
+        ],
+      },
+      {
+        heading: "Want us to look at your site?",
+        paragraphs: [
+          "At Dandilo Digitals, our Starter website is $300 and our Business website is $899, and our contractor web design page shows what we build for trades. If you already have a site, ask for a free website audit and we'll tell you in plain English what to fix first. Or contact us with a few details about your business.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a plumber or electrician really need a website?",
+        a: "Most likely yes. Even if work comes from referrals, people check you online before they call. A simple, clear site with your services, area, reviews and contact details supports every referral you get.",
+      },
+      {
+        q: "How many pages does a contractor website need?",
+        a: "Often five to eight: home, one page per main service, about, service area, gallery or projects, and contact. Add more only if you have real content for them.",
+      },
+      {
+        q: "Should I show prices on my contractor website?",
+        a: "You don't have to give exact prices, as jobs vary. But explaining what affects the price, and how quotes work, builds trust and filters out people who are not a fit.",
+      },
+      {
+        q: "Are before and after photos important?",
+        a: "Yes. Photos of your own finished work are often the most convincing thing on the site. Get the customer's permission before showing identifiable homes.",
+      },
+      {
+        q: "Can a one-page site be enough to start?",
+        a: "For a new business, a clean one-page site with services, area, photos and a quote form can be a fair start. Separate service pages work better for Google over time.",
+      },
+    ],
+    related: ["/industries/contractor-web-design", "/pricing", "/blog/how-to-get-your-business-on-google-maps"],
+  },
+  {
     path: "/blog/why-is-my-website-slow",
     kind: "blog",
     label: "Why Is My Website Slow?",
