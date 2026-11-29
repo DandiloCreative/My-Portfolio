@@ -405,7 +405,7 @@ export const servicePages: ContentPageData[] = [
         a: "Ask for a free website audit. We'll look at your current site's design, speed, mobile experience and search setup, and tell you honestly whether a redesign or a rebuild makes more sense.",
       },
     ],
-    related: ["/blog/website-redesign-cost", "/blog/website-redesign-checklist", "/blog/signs-your-website-is-losing-customers", "/contact"],
+    related: ["/blog/website-redesign-cost", "/blog/website-redesign-checklist", "/blog/signs-your-website-is-losing-customers", "/blog/why-is-my-website-slow", "/contact"],
   },
   {
     path: "/services/landing-page-design",
@@ -685,7 +685,7 @@ export const servicePages: ContentPageData[] = [
         a: "If your site runs on WordPress or uses plugins and apps, yes: updates fix security holes and keep things working. On Wix or Squarespace the platform handles updates, but you still need someone to keep content, forms and SEO in good shape.",
       },
     ],
-    related: ["/blog/small-business-website-security", "/blog/small-business-website-hosting-and-email", "/pricing", "/services/wordpress-web-design"],
+    related: ["/blog/small-business-website-security", "/blog/small-business-website-hosting-and-email", "/pricing", "/services/wordpress-web-design", "/blog/why-is-my-website-slow"],
   },
   {
     path: "/services/bespoke-web-design",

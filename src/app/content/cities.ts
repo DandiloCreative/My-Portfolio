@@ -1376,4 +1376,95 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/web-design-vancouver", "/industries/contractor-web-design", "/pricing"],
   },
+  {
+    path: "/web-design-massachusetts",
+    kind: "service",
+    label: "Web Design in Massachusetts",
+    areaServed: ["Massachusetts"],
+    areaServedType: "State",
+    title: "Web Design for Massachusetts Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Massachusetts small businesses in Boston, Cambridge, Worcester, Springfield and Cape Cod, from biotech to contractors. From $300.",
+    eyebrow: "Massachusetts",
+    h1: "Affordable Web Design for Massachusetts Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Massachusetts small businesses from $300, working remotely on Eastern time. You see and approve a design before we build, and you own the finished site.",
+      "Massachusetts small businesses include biotech and life sciences firms around Boston and Cambridge, software and robotics startups, consultancies and financial services, medical and dental practices, home improvement contractors, restaurants and shops, and seasonal tourism businesses on Cape Cod, the Islands and in the Berkshires. We design and build websites for businesses across the state, including Boston, Cambridge, Worcester, Springfield, Lowell, Quincy, New Bedford, Plymouth and Pittsfield. We're a remote team, not a local studio, so you don't pay for Boston office rent.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Massachusetts businesses",
+        bullets: [
+          "Biotech, lab services and B2B company websites with clear service pages, team pages and enquiry forms",
+          "Software, consultancy and professional services websites that explain what you do in plain words",
+          "Clinic, dental and therapy websites with online booking and patient-friendly contact pages",
+          "Contractor and home improvement websites with quote forms, service areas and your registration details shown clearly",
+          "Cape Cod, Islands and Berkshires websites for inns, rentals, restaurants, tours and seasonal shops, with booking and events",
+          "Online stores for makers, food producers and local retailers",
+        ],
+      },
+      {
+        heading: "Protecting customer data: Massachusetts rules",
+        paragraphs: [
+          "Massachusetts has some of the more detailed data security rules in the US. Businesses that hold personal information about Massachusetts residents are expected to have a written information security program, and the state has a data breach notification law. These rules are mostly about how you store and handle data, not just your website, but your website forms are one place data comes in.",
+          "We collect only what a form needs, send enquiries to an email or CRM you control, and add a clear privacy policy. We can't give legal advice or write your security program, so ask your lawyer or IT adviser what applies to your business.",
+        ],
+      },
+      {
+        heading: "Contractors and home improvement",
+        paragraphs: [
+          "Home improvement contractors in Massachusetts are generally expected to be registered with the state, and some trades and construction work need their own licences. We put your registration and licence details on your website, alongside any numbers you give us, so customers can check them. Confirm exactly what you need to show with the state or your adviser.",
+        ],
+      },
+      {
+        heading: "Selling online from Massachusetts",
+        paragraphs: [
+          "Massachusetts charges state sales tax on many goods, and some items are treated differently, so an online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. Every site includes a privacy policy and follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Massachusetts?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Boston or elsewhere in Massachusetts?",
+        a: "No. We're a remote team and work with Massachusetts businesses online, with calls scheduled in Eastern time.",
+      },
+      {
+        q: "Do Massachusetts data security rules affect my website?",
+        a: "They can if you hold personal information about Massachusetts residents, for example customer or patient details. We keep website forms to the minimum needed and send them to a place you control, and your lawyer or IT adviser can tell you what the rules require of your business.",
+      },
+      {
+        q: "Can you build a website for a biotech or life sciences company?",
+        a: "Yes. We build clear company websites with services, team, news and contact pages. We write and structure the pages but don't make scientific or regulatory claims for you, so your team should approve every statement.",
+      },
+      {
+        q: "Can you build a booking website for a Cape Cod or Berkshires business?",
+        a: "Yes. We build websites for inns, rentals, restaurants and tour businesses with booking, events and seasonal pages. Check local licensing and tax rules for rentals with your adviser.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-new-york", "/industries/contractor-web-design", "/pricing"],
+  },
 ];

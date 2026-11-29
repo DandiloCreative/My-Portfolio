@@ -1276,7 +1276,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "No. Normal search results are free. Paid Google Ads appear separately and are marked as sponsored.",
       },
     ],
-    related: ["/blog/google-business-profile-vs-website", "/blog/signs-your-website-is-losing-customers", "/services/website-redesign", "/blog/website-redesign-checklist", "/blog/how-to-get-your-business-on-google-maps"],
+    related: ["/blog/google-business-profile-vs-website", "/blog/signs-your-website-is-losing-customers", "/services/website-redesign", "/blog/website-redesign-checklist", "/blog/how-to-get-your-business-on-google-maps", "/blog/why-is-my-website-slow"],
   },
   {
     path: "/blog/how-much-does-a-website-cost-per-month",
