@@ -1,5 +1,5 @@
 // City and state landing pages (New York, Philadelphia, Texas, Toronto, Calgary/Edmonton, Vancouver, London,
-// plus US states added in batches: California, Florida, Colorado, New Jersey, Illinois, Virginia, Georgia, North Carolina, Arizona, Washington),
+// plus US states added in batches: California, Florida, Colorado, New Jersey, Illinois, Virginia, Georgia, North Carolina, Arizona, Washington, Massachusetts),
 // chosen from the CRM keyword export of 23 Nov 2026. We're a remote team: these pages never claim a local office or local clients.
 // Each page carries facts specific to that place (rules, sales tax, currency, time zone) so it isn't a copy of the others.
 import type { ContentPageData } from "./types";
@@ -1375,5 +1375,97 @@ export const cityPages: ContentPageData[] = [
       },
     ],
     related: ["/web-design-usa", "/web-design-vancouver", "/industries/contractor-web-design", "/pricing"],
+  },
+  {
+    path: "/web-design-massachusetts",
+    kind: "service",
+    label: "Web Design in Massachusetts",
+    areaServed: ["Massachusetts"],
+    areaServedType: "State",
+    title: "Web Design for Massachusetts Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Massachusetts small businesses in Boston, Worcester, Springfield, Cambridge and Cape Cod, from clinics to contractors. From $300.",
+    eyebrow: "Massachusetts",
+    h1: "Affordable Web Design for Massachusetts Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Massachusetts small businesses from $300, working remotely on Eastern time. You see and approve a design before we build, and you own the finished site.",
+      "Massachusetts small businesses include life science and tech startups around Cambridge and Boston, clinics, tutors and professional services that serve the state's universities and hospitals, seafood and fishing businesses on the South Coast, cranberry growers and farms, and tourism and rental businesses on Cape Cod, Martha's Vineyard and Nantucket. We design and build websites for businesses across the state, including Boston, Worcester, Springfield, Cambridge, Lowell, Quincy, New Bedford and the Cape. We're a remote team, not a local studio, so you don't pay for Boston office rent.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Massachusetts businesses",
+        bullets: [
+          "Startup and B2B websites for Cambridge and Boston companies, with clear product pages, team pages and demo or contact forms",
+          "Clinic, therapy, dental and wellness websites with online booking and clear service pages",
+          "Tutoring, coaching and education websites for families and students, with course pages and enquiry forms",
+          "Seasonal rental, inn and tourism websites for Cape Cod and the islands, with galleries, availability and direct booking",
+          "Seafood, farm and food producer websites with product pages and online ordering",
+          "Home improvement and trades websites with quote forms, service areas and your registration number shown clearly",
+        ],
+      },
+      {
+        heading: "Massachusetts data security rules (201 CMR 17.00)",
+        paragraphs: [
+          "Massachusetts has its own data security regulation, 201 CMR 17.00, for businesses that hold personal information about Massachusetts residents. Among other things, it expects a written information security program and reasonable safeguards for that data.",
+          "Your website can make this easier. We keep forms short, avoid collecting sensitive details you don't need, send enquiries securely to your email or CRM, use https everywhere, and keep logins, updates and backups in order. We can't tell you what the regulation requires of your business; ask your lawyer or IT adviser.",
+        ],
+      },
+      {
+        heading: "Selling online from Massachusetts",
+        paragraphs: [
+          "Massachusetts charges a 6.25% statewide sales tax, with no extra local sales tax on most goods, and some items have their own rules (for example, most clothing under $175 is exempt). An online store needs these tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Home improvement contractor registration",
+        paragraphs: [
+          "Home improvement contractors in Massachusetts register with the state, and the registration number is expected to appear in their advertising. We put your registration number, and any construction supervisor licence you hold, on your website so homeowners can check you.",
+          "Every site includes a clear privacy policy and follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus. We can't give legal advice, so check with your lawyer if you're unsure whether a rule applies to you.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Massachusetts?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Boston or elsewhere in Massachusetts?",
+        a: "No. We're a remote team and work with Massachusetts businesses online, with calls scheduled in Eastern time.",
+      },
+      {
+        q: "Does 201 CMR 17.00 affect my website?",
+        a: "It can if your website collects personal information about Massachusetts residents, for example through forms or an online store. We build forms that collect only what you need and keep the site secure, and your lawyer or IT adviser can confirm what the regulation requires of you.",
+      },
+      {
+        q: "Should my home improvement registration number be on my website?",
+        a: "Massachusetts expects registered home improvement contractors to show their registration number in advertising, and your website counts. We add it to your site, usually in the footer and on your contact page.",
+      },
+      {
+        q: "Can you build a booking website for my Cape Cod rental or inn?",
+        a: "Yes. We can build a site with photos, availability and online booking through a booking tool, so guests can book you directly. Your rental terms and policies should come from you or your lawyer.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/small-business-website-security", "/industries/contractor-web-design", "/pricing"],
   },
 ];

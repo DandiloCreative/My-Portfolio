@@ -4,8 +4,8 @@
   "date": "2026-11-18"
  },
  "/blog": {
-  "hash": "add4486985827ec4",
-  "date": "2026-11-28"
+  "hash": "ed31587849f2e4da",
+  "date": "2026-11-30"
  },
  "/blog/canada-small-business-website-checklist": {
   "hash": "bfab257af1b13473",
@@ -14,6 +14,10 @@
  "/blog/choose-tech-stack-nextjs-laravel-django-nestjs": {
   "hash": "0501738854868668",
   "date": "2026-11-19"
+ },
+ "/blog/contractor-website-must-haves": {
+  "hash": "84435da0f5f5db03",
+  "date": "2026-11-29"
  },
  "/blog/dandilo-digitals-vs-fiverr-upwork-freelancers": {
   "hash": "e177b0ebb13f4955",
@@ -108,8 +112,8 @@
   "date": "2026-11-29"
  },
  "/blog/small-business-website-security": {
-  "hash": "ea028e07f4fe4477",
-  "date": "2026-11-10"
+  "hash": "bbc405320d09ced7",
+  "date": "2026-11-30"
  },
  "/blog/uk-small-business-website-checklist": {
   "hash": "b4a60afb1ae84c51",
@@ -212,8 +216,8 @@
   "date": "2026-11-28"
  },
  "/platforms": {
-  "hash": "dddffac30340bca5",
-  "date": "2026-11-29"
+  "hash": "8b869fd303711461",
+  "date": "2026-11-30"
  },
  "/portfolio": {
   "hash": "53a0df698758ef39",
@@ -232,8 +236,8 @@
   "date": "2026-11-14"
  },
  "/services": {
-  "hash": "c005c59a751f5b79",
-  "date": "2026-11-29"
+  "hash": "1e1096c5f44bd27b",
+  "date": "2026-11-30"
  },
  "/services/backend-development": {
   "hash": "0acc3237fac7806b",
@@ -379,6 +383,10 @@
   "hash": "058387706b837f92",
   "date": "2026-11-23"
  },
+ "/web-design-massachusetts": {
+  "hash": "c281275edd1c1fb4",
+  "date": "2026-11-30"
+ },
  "/web-design-new-jersey": {
   "hash": "429c86604602f58e",
   "date": "2026-11-24"
@@ -408,8 +416,8 @@
   "date": "2026-11-23"
  },
  "/web-design-usa": {
-  "hash": "ed33c8d86ec07a34",
-  "date": "2026-11-29"
+  "hash": "082ceaf359c33ad3",
+  "date": "2026-11-30"
  },
  "/web-design-vancouver": {
   "hash": "c6bfbe3859b27398",

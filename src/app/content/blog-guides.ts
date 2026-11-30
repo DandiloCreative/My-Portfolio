@@ -295,11 +295,12 @@ export const guidePosts: ContentPageData[] = [
     date: "2026-11-10",
     readMinutes: 5,
     intro: [
+      "In short: to keep a small business website secure, use https (SSL), keep the platform and plugins updated, use strong passwords with two-step verification, keep daily backups stored away from the site, and put spam protection on every form. Those basics stop most attacks, because most attacks are automated bots looking for easy targets.",
       "Small business websites get attacked mostly by automated bots looking for easy targets: old plugins, weak passwords and forms without spam protection. The good news is that a few basics stop most of it.",
     ],
     sections: [
       {
-        heading: "The checklist",
+        heading: "How do I keep my small business website secure?",
         bullets: [
           "SSL certificate (the padlock): your website should only load on https",
           "Keep the platform, theme and plugins updated, and delete ones you don't use",
@@ -312,14 +313,14 @@ export const guidePosts: ContentPageData[] = [
         ],
       },
       {
-        heading: "WordPress needs the most care",
+        heading: "Is WordPress less secure than Wix, Squarespace or Shopify?",
         paragraphs: [
           "WordPress is secure when it's looked after, but most hacked WordPress sites have an outdated plugin or theme. If you don't want to do updates yourself, a maintenance plan keeps everything updated and backed up.",
           "Wix, Squarespace and Shopify handle server security for you, so your job is mainly strong passwords and careful app choices.",
         ],
       },
       {
-        heading: "If your website gets hacked",
+        heading: "What should I do if my website gets hacked?",
         bullets: [
           "Change all passwords (website, hosting, domain, email)",
           "Restore a clean backup from before the problem",
@@ -337,7 +338,15 @@ export const guidePosts: ContentPageData[] = [
         q: "Can you check my website's security?",
         a: "Yes. Our free website audit covers speed, SEO and security basics, and our maintenance plans keep your site updated and backed up.",
       },
+      {
+        q: "Does my website need an SSL certificate?",
+        a: "Yes. SSL makes your site load on https with the padlock, protects what visitors type into forms, and browsers mark sites without it as \"Not secure\". Most hosts and all major website builders include it free.",
+      },
+      {
+        q: "How often should I back up my website?",
+        a: "Daily for most business websites, and before every update. Keep backups somewhere other than your website's own server, and test that you can restore one.",
+      },
     ],
-    related: ["/services/website-maintenance", "/free-website-audit", "/blog/small-business-website-hosting-and-email", "/services/wordpress-web-design"],
+    related: ["/services/website-maintenance", "/free-website-audit", "/blog/small-business-website-hosting-and-email", "/blog/why-is-my-website-slow", "/services/wordpress-web-design"],
   },
 ];
