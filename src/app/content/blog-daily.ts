@@ -4,6 +4,107 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/salon-website-must-haves",
+    kind: "blog",
+    label: "Salon Website Checklist",
+    title: "What a Hair or Beauty Salon Website Needs (Checklist)",
+    description:
+      "Running a hair or beauty salon? A plain checklist of what your salon website needs to fill your chairs: booking, prices, photos, reviews and local search.",
+    eyebrow: "Checklist",
+    h1: "What a Hair or Beauty Salon Website Needs to Fill Your Chairs",
+    date: "2026-11-30",
+    readMinutes: 6,
+    intro: [
+      "In short: a salon website works when a new client can see your work, check your prices, find your location and book an appointment in under a minute on their phone. Everything else is a bonus.",
+      "Many salons rely on Instagram and word of mouth, and that works until someone new searches \"hair salon near me\" and wants more than a few photos. This checklist covers what to put on your site so those people book with you instead of the next salon.",
+    ],
+    sections: [
+      {
+        heading: "What should my salon homepage show first?",
+        paragraphs: [
+          "Say what you do and where, with a booking button right beside it. For example: \"Colour and cutting studio in Leeds. Book online.\" Add one strong photo of your real work and your real space.",
+          "Avoid long welcome speeches. A new client is deciding in seconds whether you look like the right fit.",
+        ],
+      },
+      {
+        heading: "How do I make booking easy?",
+        paragraphs: [
+          "Booking is the main job of a salon website. Put a Book Now button in the menu and on every page. Whether you use a booking tool or a simple request form, the client should not need more than three or four taps.",
+          "If you take calls only, make the phone number tap-to-call. Our guide to online booking for small business websites explains the options.",
+        ],
+        bullets: [
+          "Let clients pick a service before choosing a time.",
+          "Show your opening hours and how far ahead you book.",
+          "State your cancellation and deposit rules in plain words.",
+          "Send a confirmation message so clients feel sure it worked.",
+        ],
+      },
+      {
+        heading: "Should I show my prices?",
+        paragraphs: [
+          "Yes, where you can. Clients like to know roughly what a cut, colour or nail set costs before they book. If prices vary with hair length or the stylist, show \"from\" prices and explain what changes them.",
+          "A clear price list saves you answering the same messages every day, and it filters out people who were never a fit.",
+        ],
+      },
+      {
+        heading: "Which photos work best?",
+        paragraphs: [
+          "Your own. Stock photos of smiling models tell a client nothing about your skill. Show real cuts, colours, nails or treatments, in good light, with permission from the client if their face is visible.",
+        ],
+        bullets: [
+          "A gallery grouped by service, such as colour, cuts, bridal or nails.",
+          "A few photos of the salon itself, so clients know what to expect.",
+          "Photos of your team, with a short line on what each person does best.",
+          "Compressed images, so the page still loads quickly on mobile data.",
+        ],
+      },
+      {
+        heading: "What builds trust with new clients?",
+        paragraphs: [
+          "Someone new is trusting you with how they look, so show real proof. Link to your Google reviews or quote reviews you have permission to use. Mention any training or certifications you actually hold. Explain your hygiene and patch-test process if you offer colour or lash services.",
+        ],
+      },
+      {
+        heading: "How do I get found on Google?",
+        paragraphs: [
+          "Most salon clients search near where they live or work. A complete Google Business Profile is just as important as the website, so set it up first if you haven't. Our guide on getting your business on Google Maps shows how.",
+          "On the website, give each main service its own page with a clear title, such as \"Balayage in Leeds\" or \"Bridal hair and makeup\", and make sure your name, address and phone number match your profile exactly.",
+        ],
+      },
+      {
+        heading: "Do I still need Instagram?",
+        paragraphs: [
+          "Instagram is a great shop window, but you don't own it, and not everyone uses it. Your website is the place where prices, booking and location live in a stable form. Link the two: show a few recent posts on the site, and put your website link in your bio.",
+        ],
+      },
+      {
+        heading: "Want us to look at your salon site?",
+        paragraphs: [
+          "At Dandilo Digitals, our Starter website is $300 and our Business website is $899, which suits most service businesses that want booking and several service pages. If you already have a site, ask for a free website audit and we'll tell you in plain English what to fix first. Or contact us with a few details about your salon.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a hair salon need a website if I have Instagram?",
+        a: "Most likely yes. Instagram shows your style, but a website gives clients your prices, location, hours and booking in one stable place, and helps you show up when people search on Google.",
+      },
+      {
+        q: "Should my salon website have online booking?",
+        a: "If you can, yes. Many clients prefer to book without calling, especially outside opening hours. If you aren't ready, a simple enquiry form and a tap-to-call number is a fair start.",
+      },
+      {
+        q: "How many pages does a salon website need?",
+        a: "Often five to seven: home, services and prices, gallery, team, about, contact and booking. Add a page per main service if you have real content for each.",
+      },
+      {
+        q: "What if I rent a chair and don't own the salon?",
+        a: "You can still have your own simple site with your work, your services, and a link to book with you. Check your rental agreement about using the salon's name and address.",
+      },
+    ],
+    related: ["/blog/online-booking-for-small-business-website", "/services/small-business-web-design", "/pricing"],
+  },
+  {
     path: "/blog/contractor-website-must-haves",
     kind: "blog",
     label: "Contractor Website Checklist",
