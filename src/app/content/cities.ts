@@ -1,5 +1,5 @@
 // City and state landing pages (New York, Philadelphia, Texas, Toronto, Calgary/Edmonton, Vancouver, London,
-// plus US states added in batches: California, Florida, Colorado, New Jersey, Illinois, Virginia, Georgia, North Carolina, Arizona, Washington, Massachusetts),
+// plus US states added in batches: California, Florida, Colorado, New Jersey, Illinois, Virginia, Georgia, North Carolina, Arizona, Washington, Massachusetts, Ohio),
 // chosen from the CRM keyword export of 23 Nov 2026. We're a remote team: these pages never claim a local office or local clients.
 // Each page carries facts specific to that place (rules, sales tax, currency, time zone) so it isn't a copy of the others.
 import type { ContentPageData } from "./types";
@@ -1460,6 +1460,99 @@ export const cityPages: ContentPageData[] = [
       {
         q: "Can you build a booking website for my Cape Cod rental or inn?",
         a: "Yes. We can build a site with photos, availability and online booking through a booking tool, so guests can book you directly. Your rental terms and policies should come from you or your lawyer.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/small-business-website-security", "/industries/contractor-web-design", "/pricing"],
+  },
+  {
+    path: "/web-design-ohio",
+    kind: "service",
+    label: "Web Design in Ohio",
+    areaServed: ["Ohio"],
+    areaServedType: "State",
+    title: "Web Design for Ohio Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Ohio small businesses in Columbus, Cleveland, Cincinnati, Toledo, Akron and Dayton, from manufacturers to clinics. From $300.",
+    eyebrow: "Ohio",
+    h1: "Affordable Web Design for Ohio Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Ohio small businesses from $300, working remotely on Eastern time. You see and approve a design before we build, and you own the finished site.",
+      "Ohio small businesses include manufacturers and industrial suppliers, logistics and trucking firms, insurance and financial services around Columbus, clinics and healthcare practices, farms and food producers, trades and home services, and tourism and rental businesses along Lake Erie. We design and build websites for businesses across the state, including Columbus, Cleveland, Cincinnati, Toledo, Akron and Dayton. We're a remote team, not a local studio, so you don't pay for a downtown office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Ohio businesses",
+        bullets: [
+          "Manufacturer and industrial supplier websites with product and capability pages, spec downloads and request-a-quote forms",
+          "Logistics, trucking and B2B services websites that explain what you do and make it easy to get a quote",
+          "Clinic, dental, therapy and wellness websites with clear service pages and online booking",
+          "Insurance, accounting, legal and financial adviser websites that build trust before the first call",
+          "Farm, brewery, food producer and farm-market websites with product pages and online ordering",
+          "Lake Erie and Hocking Hills rental, lodging and tourism websites with galleries and direct booking",
+          "Trades and home services websites with quote forms, service areas and your licence details shown clearly",
+        ],
+      },
+      {
+        heading: "Ohio's cybersecurity safe harbor",
+        paragraphs: [
+          "Ohio's Data Protection Act gives businesses a legal defence in some data breach lawsuits if they had a written cybersecurity program that follows a recognised framework. Whether it fits your business is a question for your lawyer or IT adviser.",
+          "Your website is one part of that picture. We keep forms short, avoid collecting details you don't need, send enquiries securely to your email or CRM, use https everywhere, and keep logins, updates and backups in order. We can't give legal advice, so check with a professional before relying on any rule.",
+        ],
+      },
+      {
+        heading: "Selling online from Ohio",
+        paragraphs: [
+          "Ohio has a 5.75% state sales tax, and counties and transit authorities add their own rates, so the total depends on where the buyer is. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Trade licences on your website",
+        paragraphs: [
+          "Some trades in Ohio, such as electrical, plumbing, HVAC and refrigeration, are licensed through the Ohio Construction Industry Licensing Board, and many cities and counties have their own contractor registration. Which rules apply depends on your trade and where you work.",
+          "We show the licence or registration details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also includes a clear privacy policy and follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Ohio?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Columbus, Cleveland or Cincinnati?",
+        a: "No. We're a remote team and work with Ohio businesses online, with calls scheduled in Eastern time.",
+      },
+      {
+        q: "Can you build a website for a manufacturer or industrial supplier?",
+        a: "Yes. We build clear product and capability pages, downloadable spec sheets and request-a-quote forms, so buyers can find what you make and contact you easily.",
+      },
+      {
+        q: "Does Ohio's Data Protection Act mean my website needs something special?",
+        a: "The law is about having a written cybersecurity program, not about a particular website feature. We build secure sites with short forms, https and regular updates, and your lawyer or IT adviser can tell you what your program should include.",
+      },
+      {
+        q: "Can you show my licence or registration on my website?",
+        a: "Yes. Send us your licence or registration details and we add them to your footer and contact page. Which licences you need depends on your trade and your city or county, so check with the relevant board or your local office.",
       },
       {
         q: "Can I see a design before I pay?",

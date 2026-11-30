@@ -60,7 +60,7 @@ export const industryPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/services/small-business-web-design", "/services/wordpress-web-design", "/services/wix-web-designer"],
+    related: ["/blog/contractor-website-must-haves", "/services/small-business-web-design", "/services/wordpress-web-design", "/services/wix-web-designer"],
   },
   {
     path: "/industries/real-estate-web-design",

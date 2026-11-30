@@ -188,8 +188,8 @@
   "date": "2026-11-23"
  },
  "/industries/contractor-web-design": {
-  "hash": "27c1bf391f7f47b1",
-  "date": "2026-11-23"
+  "hash": "12497efbc615b83e",
+  "date": "2026-11-30"
  },
  "/industries/dentist-web-design": {
   "hash": "7769f16f1d30cc4b",
@@ -216,7 +216,7 @@
   "date": "2026-11-28"
  },
  "/platforms": {
-  "hash": "8b869fd303711461",
+  "hash": "bb68016c99fa0715",
   "date": "2026-11-30"
  },
  "/portfolio": {
@@ -236,7 +236,7 @@
   "date": "2026-11-14"
  },
  "/services": {
-  "hash": "1e1096c5f44bd27b",
+  "hash": "01db3967a7f8964a",
   "date": "2026-11-30"
  },
  "/services/backend-development": {
@@ -320,8 +320,8 @@
   "date": "2026-11-19"
  },
  "/services/website-maintenance": {
-  "hash": "d9ba58bb4bf424a3",
-  "date": "2026-11-23"
+  "hash": "3d40fb63aa9f0d28",
+  "date": "2026-11-30"
  },
  "/services/website-redesign": {
   "hash": "647a695b079040db",
@@ -399,6 +399,10 @@
   "hash": "8ac5a586004fea3a",
   "date": "2026-11-28"
  },
+ "/web-design-ohio": {
+  "hash": "5bb439ee1c2db574",
+  "date": "2026-11-30"
+ },
  "/web-design-philadelphia": {
   "hash": "15319126129a93f7",
   "date": "2026-11-23"
@@ -416,7 +420,7 @@
   "date": "2026-11-23"
  },
  "/web-design-usa": {
-  "hash": "082ceaf359c33ad3",
+  "hash": "2b9967e86cdf50c7",
   "date": "2026-11-30"
  },
  "/web-design-vancouver": {
