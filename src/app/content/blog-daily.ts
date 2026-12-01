@@ -405,7 +405,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "Put it on your website as well. Your site is the one place you control, and Google can send people there directly. Link to it from your social profiles.",
       },
     ],
-    related: ["/services/small-business-web-design", "/pricing", "/blog/what-pages-does-a-small-business-website-need"],
+    related: ["/services/small-business-web-design", "/pricing", "/blog/what-pages-does-a-small-business-website-need", "/blog/salon-website-must-haves"],
   },
   {
     path: "/blog/how-to-hire-a-web-designer-remotely",
@@ -950,7 +950,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "Prices vary widely. A simple restaurant site is typically a few hundred to a few thousand dollars. At Dandilo Digitals, the Business package is $899 and an Online Store, for selling online, is $1,250.",
       },
     ],
-    related: ["/industries/restaurant-web-design", "/blog/google-business-profile-vs-website", "/pricing", "/blog/how-to-get-your-business-on-google-maps"],
+    related: ["/industries/restaurant-web-design", "/blog/google-business-profile-vs-website", "/pricing", "/blog/how-to-get-your-business-on-google-maps", "/blog/salon-website-must-haves"],
   },
   {
     path: "/blog/is-shopify-worth-it",

@@ -1561,4 +1561,104 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/small-business-website-security", "/industries/contractor-web-design", "/pricing"],
   },
+  {
+    path: "/web-design-michigan",
+    kind: "service",
+    label: "Web Design in Michigan",
+    areaServed: ["Michigan"],
+    areaServedType: "State",
+    title: "Web Design for Michigan Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Michigan small businesses in Detroit, Grand Rapids, Ann Arbor, Lansing and Traverse City, from auto suppliers to resorts. From $300.",
+    eyebrow: "Michigan",
+    h1: "Affordable Web Design for Michigan Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Michigan small businesses from $300, working remotely, mostly on Eastern time. You see and approve a design before we build, and you own the finished site.",
+      "Michigan small businesses include automotive suppliers and machine shops, furniture and office-product makers around Grand Rapids, university and healthcare services around Ann Arbor, craft breweries and restaurants, trades and home services, and tourism and rental businesses along the Great Lakes, in Traverse City and in the Upper Peninsula. We design and build websites for businesses across the state, including Detroit, Grand Rapids, Ann Arbor, Lansing, Flint and Kalamazoo. We're a remote team, not a local studio, so you don't pay for a downtown office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Michigan businesses",
+        bullets: [
+          "Automotive supplier, tooling and manufacturing websites with capability pages, certifications and request-a-quote forms",
+          "Trades and home services websites with quote forms, service areas and your licence details shown clearly",
+          "Clinic, dental, therapy and wellness websites with clear service pages and online booking",
+          "Restaurant, brewery, cidery and winery websites with menus, events and online ordering",
+          "Cottage, cabin and resort websites for Northern Michigan, the Lake Michigan shore and the Upper Peninsula, with galleries and direct booking",
+          "Cherry, apple and other farm and farm-market websites with product pages and online ordering",
+          "Professional services websites for accountants, lawyers and advisers that build trust before the first call",
+        ],
+      },
+      {
+        heading: "Seasonal and tourism businesses",
+        paragraphs: [
+          "Many Michigan businesses make most of their money in a short season, such as summer on the lakes or fall colour and winter sports in the north. A good website for these businesses shows availability and prices clearly, loads fast on a phone and lets guests book or enquire without calling.",
+          "We build the pages that guests search for, such as rooms or rentals, local activities, getting there and FAQs, and we keep your booking or enquiry form simple. We can't give legal advice on short-term rental rules, which differ by city and township, so check local requirements before you list.",
+        ],
+      },
+      {
+        heading: "Customer data and breach notices",
+        paragraphs: [
+          "Michigan's Identity Theft Protection Act requires businesses that hold residents' personal information to notify them in some cases when that information is breached. Whether it applies to you is a question for your lawyer.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, send enquiries securely to your email or CRM, use https everywhere, and keep logins, updates and backups in order. We can't give legal advice, so check with a professional before relying on any rule.",
+        ],
+      },
+      {
+        heading: "Selling online from Michigan",
+        paragraphs: [
+          "Michigan has a 6% state sales tax, and it has no separate city or county sales taxes, which keeps rates simpler than in many states. An online store still needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Trade licences on your website",
+        paragraphs: [
+          "Some trades in Michigan, such as residential builders and maintenance and alteration contractors, are licensed by the state's Department of Licensing and Regulatory Affairs, and electricians, plumbers and mechanical contractors have their own licensing. Which rules apply depends on your trade and where you work.",
+          "We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also includes a clear privacy policy and follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Michigan?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Detroit, Grand Rapids or Ann Arbor?",
+        a: "No. We're a remote team and work with Michigan businesses online, with calls scheduled to suit your time zone.",
+      },
+      {
+        q: "Can you build a website for an automotive supplier or manufacturer?",
+        a: "Yes. We build clear capability and product pages, downloadable spec sheets and request-a-quote forms, so buyers can find what you make and contact you easily.",
+      },
+      {
+        q: "Can you build a booking website for a cottage, cabin or resort?",
+        a: "Yes. We build rental and lodging websites with photo galleries, rates, availability and a booking or enquiry form. Short-term rental rules differ by city and township, so check local requirements, as we can't give legal advice.",
+      },
+      {
+        q: "Can you show my licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
+  },
 ];
