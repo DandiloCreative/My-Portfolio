@@ -4,6 +4,113 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/auto-repair-shop-website-must-haves",
+    kind: "blog",
+    label: "Auto Repair Website Checklist",
+    title: "What an Auto Repair Shop Website Needs (Checklist)",
+    description:
+      "Own a garage or auto repair shop? A plain checklist of what your website needs so local drivers find you, trust you and book a repair or call you.",
+    eyebrow: "Checklist",
+    h1: "What an Auto Repair Shop Website Needs to Get More Bookings",
+    date: "2026-12-01",
+    readMinutes: 6,
+    intro: [
+      "In short: an auto repair website works when a driver with a problem can see what you fix, where you are, when you are open and how to book or call, all in a few seconds on their phone. Most of your visitors will be stressed and in a hurry, so clear beats clever.",
+      "People search for a mechanic when the car makes a noise, a warning light comes on or a service is due. They pick a shop they trust and can reach easily. This checklist covers what to put on your site so that shop is yours.",
+    ],
+    sections: [
+      {
+        heading: "What should my homepage say first?",
+        paragraphs: [
+          "Say what you do and where, in one plain line. For example: \"Car repair and servicing in Dayton. Book online or call today.\" Put a tap-to-call button and a booking button right beside it.",
+          "Add your opening hours near the top. A driver deciding between two shops will often pick the one that is open now.",
+        ],
+      },
+      {
+        heading: "Which services should I list?",
+        paragraphs: [
+          "Give each main job its own section or page: brakes, oil changes and servicing, tyres or tires, diagnostics, air conditioning, inspections and so on. Explain in a few lines what is included and what the driver should expect.",
+          "This helps people searching for that exact job find you, and it answers questions before they need to phone.",
+        ],
+        bullets: [
+          "Use the words customers use, such as \"brake repair\" or \"check engine light\".",
+          "Say which makes of vehicle you work on, and which you do not.",
+          "Mention if you do inspections, MOTs or emissions tests where they apply to you.",
+          "Keep each description short and honest.",
+        ],
+      },
+      {
+        heading: "Should I show prices?",
+        paragraphs: [
+          "Where you can, yes. Repair costs depend on the car and the fault, so a full price list is rarely possible. But \"from\" prices for common jobs such as an oil change or a standard service, plus a clear note on how you quote, build a lot of trust.",
+          "Explain that you give an estimate before starting work and ask permission before adding anything. Drivers worry most about surprise bills, so this one line can win a booking.",
+        ],
+      },
+      {
+        heading: "How do I make booking easy?",
+        paragraphs: [
+          "Offer at least two routes: call and a short booking or quote form. Keep the form to the basics: name, phone, vehicle make and model, and what the problem is. A long form loses people.",
+          "If you can, let customers pick a drop-off day. Our guide to online booking for small business websites covers the simple options.",
+        ],
+      },
+      {
+        heading: "What builds trust with drivers?",
+        paragraphs: [
+          "Trust is the whole decision. Show things that are real and checkable.",
+        ],
+        bullets: [
+          "Link to your Google reviews, or quote reviews you have permission to use.",
+          "Show any training, certifications or manufacturer accreditation you actually hold.",
+          "Explain your warranty on parts and labour in plain words.",
+          "Put real photos of your workshop and team on the site, not stock images.",
+          "Show your full address, a map and parking or drop-off details.",
+        ],
+      },
+      {
+        heading: "How do I get found on Google?",
+        paragraphs: [
+          "Most people search near where they are, so your Google Business Profile matters as much as your website. Claim it, add your hours, services and photos, and keep your name, address and phone number identical on your site. Our guide on getting your business on Google Maps shows the steps.",
+          "On the website, mention the towns or areas you serve, and give your main services their own pages with clear titles. Do not stuff your page with repeated phrases; write for the driver.",
+        ],
+      },
+      {
+        heading: "Does it need to work on a phone?",
+        paragraphs: [
+          "Yes, above everything else. Many visitors will be standing next to a car or sitting in it. Buttons must be big enough to tap, text easy to read and pages quick to load. If your site is slow, our guide on why a website is slow lists the usual fixes.",
+        ],
+      },
+      {
+        heading: "Want us to look at your shop's site?",
+        paragraphs: [
+          "At Dandilo Digitals, our Starter website is $300 and our Business website is $899, which suits most shops that want several service pages and a booking or quote form. If you already have a website, ask for a free website audit and we'll tell you in plain English what to fix first. Or contact us with a few details about your shop.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a small auto repair shop need a website?",
+        a: "Most likely yes. Drivers search on their phones when they need a mechanic, and a simple site with your services, hours, location and reviews helps you win those searches and look trustworthy.",
+      },
+      {
+        q: "What should be on an auto repair website?",
+        a: "Your services, opening hours, address and map, a tap-to-call button, a booking or quote form, real photos, reviews and your warranty details. Keep it short and clear.",
+      },
+      {
+        q: "Should an auto repair website show prices?",
+        a: "Show \"from\" prices for common jobs if you can, and explain how you quote. You rarely need a full price list, but clear estimates reassure drivers who fear surprise bills.",
+      },
+      {
+        q: "How many pages does a garage website need?",
+        a: "Often five to eight: home, services, one page for each main service, about and team, reviews, and contact with booking. Add pages only when you have real content for them.",
+      },
+      {
+        q: "Is a Google Business Profile enough for a garage?",
+        a: "It is a strong start and drives many calls, but a website gives you room for services, pricing notes and trust signals, and you control it. The two work best together.",
+      },
+    ],
+    related: ["/blog/contractor-website-must-haves", "/services/small-business-web-design", "/pricing"],
+  },
+  {
     path: "/blog/salon-website-must-haves",
     kind: "blog",
     label: "Salon Website Checklist",
