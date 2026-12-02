@@ -403,6 +403,6 @@ export const locationPages: ContentPageData[] = [
         a: "Yes. You own your website, your domain and your accounts, wherever you're based.",
       },
     ],
-    related: ["/web-design-europe", "/web-design-usa", "/web-design-uk", "/web-design-canada", "/pricing"],
+    related: ["/web-design-europe", "/web-design-usa", "/web-design-uk", "/web-design-canada", "/services/custom-crm-development", "/pricing"],
   },
 ];

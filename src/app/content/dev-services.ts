@@ -99,7 +99,7 @@ export const devPages: ContentPageData[] = [
         a: "Yes. The code, the database and the hosting accounts are yours, and we hand over documentation so any developer can continue the work.",
       },
     ],
-    related: [...STACK_LINKS, "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/web-designer-vs-web-developer", "/pricing"],
+    related: [...STACK_LINKS, "/services/custom-crm-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/web-designer-vs-web-developer", "/pricing"],
   },
   {
     path: "/services/frontend-development",
@@ -547,7 +547,92 @@ export const devPages: ContentPageData[] = [
         a: "A focused portal or internal tool often takes 6 to 12 weeks. Larger systems are delivered in phases, so you start using the first parts sooner.",
       },
     ],
-    related: ["/services/full-stack-web-development", "/services/nextjs-development", "/services/nestjs-development", "/services/laravel-development", "/services/django-development", "/pricing"],
+    related: ["/services/custom-crm-development", "/services/full-stack-web-development", "/services/nextjs-development", "/services/nestjs-development", "/services/laravel-development", "/services/django-development", "/pricing"],
+  },
+  {
+    path: "/services/custom-crm-development",
+    kind: "service",
+    label: "Custom CRM Development",
+    title: "Custom CRM Development for Small Businesses | Dandilo Digitals",
+    description:
+      "Custom CRM development for small businesses worldwide: website leads, inbox, follow-ups, visitor analytics and team access in one system you own. From $2,500.",
+    eyebrow: "Custom CRM",
+    h1: "Custom CRM Development for Small Businesses and Agencies",
+    intro: [
+      "In short: Dandilo Digitals builds custom CRMs that connect to your website, so every enquiry becomes a lead, a contact and a conversation automatically, with alerts, replies and reports in one place. Custom development starts from $2,500, you get a fixed quote after we map out what you need, and you own the code and the data. We work remotely with businesses worldwide.",
+      "Off-the-shelf CRMs are built for everyone, so you pay for features you don't use and still work around the ones you need. A custom CRM follows the way your business actually handles enquiries, quotes and customers, and it grows with you.",
+    ],
+    sections: [
+      {
+        heading: "What can a custom CRM do for a small business?",
+        bullets: [
+          "Turn every website form, quote request or booking into a lead and a contact automatically, with no copying and pasting",
+          "Alert your team the moment a new enquiry arrives and send the customer an instant automatic reply",
+          "Keep every email conversation with a customer in one shared inbox, linked to their record",
+          "Show where each lead came from: the page they first landed on, the source (such as Google or a campaign link), their city and device",
+          "Track each lead through your own stages, with values, notes and next steps",
+          "Give each team member their own login with the access their role needs",
+          "Produce monthly reports on enquiries, sources and results without building spreadsheets",
+        ],
+      },
+      {
+        heading: "Example: the CRM we built for our own agency",
+        paragraphs: [
+          "We run Dandilo Digitals on a CRM we designed and built ourselves, connected to this website. When someone sends an enquiry, it creates the lead and the contact, emails an alert to the team, sends the customer an automatic reply and opens a conversation in the inbox, all on its own.",
+          "It also shows which pages visitors read before they got in touch, separates sales pitches from real enquiries, collects new keyword ideas every morning from Google, Bing, YouTube and Reddit, and includes campaign links, reviews, subscribers, an email log, team roles and monthly reports. It's built with React, TypeScript, Tailwind CSS, NestJS, Prisma and PostgreSQL, with secure sign-in. Your CRM would be designed around your business, not a copy of ours.",
+        ],
+      },
+      {
+        heading: "Custom CRM or an off-the-shelf CRM?",
+        paragraphs: [
+          "An off-the-shelf CRM such as HubSpot, Zoho or Pipedrive is quicker to start and fine for many businesses. A custom CRM makes sense when you keep paying for seats and add-ons you barely use, when your process doesn't fit their pipeline, when you need your website and CRM to share data properly, or when you want to own your customer data outright with no monthly per-user fees.",
+          "If an existing CRM is close to what you need, we can also connect it to your website instead, so you get the automation without a full build.",
+        ],
+      },
+      {
+        heading: "How much does a custom CRM cost and how long does it take?",
+        paragraphs: [
+          "Custom development starts from $2,500. A focused CRM with leads, contacts, an inbox and website integration often takes 6 to 12 weeks; bigger systems with more modules are built in phases, so you start using the first version sooner. You get a fixed quote for each phase before work starts, and hosting is billed by the provider in your name.",
+        ],
+      },
+      {
+        heading: "How we build it",
+        bullets: [
+          "Discovery: we map how enquiries, quotes and customers move through your business today",
+          "Plan: screens, data, automations and integrations, agreed in writing with a fixed quote",
+          "Build: regular demos with real examples from your business, so you can give feedback early",
+          "Launch: testing, data import from spreadsheets or your old CRM, team training and handover documents",
+          "Support: a care plan for fixes, updates and new features as you grow",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does it cost to build a custom CRM?",
+        a: "Custom development with Dandilo Digitals starts from $2,500. The final price depends on the modules, automations and integrations you need, and you get a fixed quote before work starts.",
+      },
+      {
+        q: "Is a custom CRM better than HubSpot or Zoho?",
+        a: "Not always. Off-the-shelf CRMs are quicker to start. A custom CRM is better when your process doesn't fit theirs, per-user fees keep growing, or you need the CRM and your website to work as one system.",
+      },
+      {
+        q: "Can the CRM connect to my website and email?",
+        a: "Yes. Website forms can create leads and contacts automatically, and email can be sent and logged from the CRM. We can also connect payment, booking or marketing tools that offer an API.",
+      },
+      {
+        q: "Can you move my data from spreadsheets or my old CRM?",
+        a: "Yes. We import your existing contacts, leads and notes during launch, and check the data with you before you switch over.",
+      },
+      {
+        q: "Who owns the CRM and the customer data?",
+        a: "You do. The code, the database and the hosting accounts are in your name, and we hand over documentation so another developer could continue the work.",
+      },
+      {
+        q: "Do you build CRMs for businesses outside the US?",
+        a: "Yes. We're a remote team and build for small businesses in the US, UK, Canada, Europe and worldwide, with calls scheduled in your time zone. For European businesses we plan for GDPR from the start, such as collecting only the data you need.",
+      },
+    ],
+    related: ["/services/enterprise-web-development", "/services/full-stack-web-development", "/services/nestjs-development", "/blog/how-long-does-it-take-to-build-a-web-app", "/web-design-worldwide", "/pricing"],
   },
   {
     path: "/services/expressjs-development",

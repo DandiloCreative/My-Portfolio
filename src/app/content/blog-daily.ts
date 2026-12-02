@@ -1856,7 +1856,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "Our custom development starts from $2,500. The final price depends on features, user types and integrations, and you get a fixed quote before work starts.",
       },
     ],
-    related: ["/services/full-stack-web-development", "/services/enterprise-web-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/how-long-does-it-take-to-build-a-website"],
+    related: ["/services/full-stack-web-development", "/services/enterprise-web-development", "/services/custom-crm-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/how-long-does-it-take-to-build-a-website"],
   },
   {
     path: "/blog/dandilo-digitals-vs-fiverr-upwork-freelancers",

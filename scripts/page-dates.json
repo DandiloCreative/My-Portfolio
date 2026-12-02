@@ -52,8 +52,8 @@
   "date": "2026-11-26"
  },
  "/blog/how-long-does-it-take-to-build-a-web-app": {
-  "hash": "f8f9a4aef9a68df1",
-  "date": "2026-11-20"
+  "hash": "11283e974fe82369",
+  "date": "2026-12-02"
  },
  "/blog/how-long-does-it-take-to-build-a-website": {
   "hash": "25a92e6b2ca52f7e",
@@ -224,8 +224,8 @@
   "date": "2026-11-28"
  },
  "/platforms": {
-  "hash": "874f43b55b1d64e6",
-  "date": "2026-12-01"
+  "hash": "979605c993c79b75",
+  "date": "2026-12-02"
  },
  "/portfolio": {
   "hash": "53a0df698758ef39",
@@ -244,8 +244,8 @@
   "date": "2026-11-14"
  },
  "/services": {
-  "hash": "0b125e7b7c3f296c",
-  "date": "2026-12-01"
+  "hash": "12cba5be6bc37c29",
+  "date": "2026-12-02"
  },
  "/services/backend-development": {
   "hash": "0acc3237fac7806b",
@@ -259,6 +259,10 @@
   "hash": "216a77031332379e",
   "date": "2026-11-19"
  },
+ "/services/custom-crm-development": {
+  "hash": "71586699d1e7d769",
+  "date": "2026-12-02"
+ },
  "/services/django-development": {
   "hash": "16a91d4d40f2fe19",
   "date": "2026-11-19"
@@ -268,8 +272,8 @@
   "date": "2026-11-26"
  },
  "/services/enterprise-web-development": {
-  "hash": "6206cfa57d49f1ef",
-  "date": "2026-11-19"
+  "hash": "ac882d2905ca956e",
+  "date": "2026-12-02"
  },
  "/services/expressjs-development": {
   "hash": "04a9c6a040d011d4",
@@ -280,8 +284,8 @@
   "date": "2026-11-20"
  },
  "/services/full-stack-web-development": {
-  "hash": "074a552e1e13f0ac",
-  "date": "2026-11-20"
+  "hash": "76cc6f36398a2d43",
+  "date": "2026-12-02"
  },
  "/services/gohighlevel-website-design": {
   "hash": "35d7b76eddacd141",
@@ -448,7 +452,7 @@
   "date": "2026-11-29"
  },
  "/web-design-worldwide": {
-  "hash": "ae987a5037c08ba0",
-  "date": "2026-11-18"
+  "hash": "622227d88c470301",
+  "date": "2026-12-02"
  }
 }

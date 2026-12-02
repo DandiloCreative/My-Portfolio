@@ -5,6 +5,7 @@
 **Status:** in progress. Since 14 Nov 2026 the owner has approved working on the plan every day, phase by phase, without asking first. Facts, results and team details still come only from the owner.
 
 **Daily log:**
+- **1 Dec 2026 (GEO baseline + new page, owner request):** ran questions 11 to 20 (custom web development worldwide) as web searches, since ChatGPT and Copilot answer from Bing and Gemini from Google: dandilodigitals.com did not appear for any of them. Results are dominated by directories (DesignRush, GoodFirms, Clutch) and marketplace listings (Fiverr, Upwork), plus vendor cost guides. New page /services/custom-crm-development (answer-first intro, what a custom CRM does, our own agency CRM as the example, custom vs HubSpot/Zoho, cost from $2,500 and 6 to 12 weeks, process, 6 FAQs), linked from /services/full-stack-web-development, /services/enterprise-web-development, /web-design-worldwide and /blog/how-long-does-it-take-to-build-a-web-app. Next GEO steps: owner to create DesignRush, GoodFirms and Clutch profiles, and a Fiverr gig titled for custom CRM development; me: a custom web app cost guide and a custom dashboards and internal tools page. Request indexing for /services/custom-crm-development.
 - **1 Dec 2026 (GEO, AEO task E: llms.txt and schema upkeep):** identity made consistent everywhere AI assistants read it. llms.txt now lists the same markets as the homepage schema (adds Europe and worldwide), adds the Facebook and Instagram profiles from Organization sameAs, and has 3 new quick answers built from the site data (Care Plan price and what it covers; every US state and city page, kept in sync automatically as pages are added; every industry page). Service page schema areaServed now includes Europe and Worldwide like the homepage. Monthly AI check due today (section 10): owner to ask the 10 questions in ChatGPT, Gemini, Claude, Perplexity, Meta AI and Copilot and send the results.
 - **1 Dec 2026 Blog:** What an Auto Repair Shop Website Needs (Checklist) (https://dandilodigitals.com/blog/auto-repair-shop-website-must-haves)
 - **1 Dec 2026 (CRM keywords: US state pages + AEO task D, internal links):** SEO: new page /web-design-michigan (auto suppliers and machine shops, Grand Rapids furniture, Ann Arbor university and health, breweries, Great Lakes, Traverse City and Upper Peninsula seasonal rentals and farms; Identity Theft Protection Act breach notices kept conservative; 6% state sales tax with no local sales tax; LARA builder and maintenance contractor licensing; no local office claimed; prices from pricing.ts; 6 FAQs), linked from /web-design-usa. AEO (D): /blog/salon-website-must-haves is now linked from /blog/online-booking-for-small-business-website and /blog/restaurant-website-must-haves. Request indexing for /web-design-michigan. Still due: Search Console click-through check for the 14 Nov service page titles (needs the owner's numbers). Waiting on the owner: Google Business Profile link and review link, AdSense publisher ID.
@@ -412,6 +413,18 @@ Ask these in ChatGPT, Gemini, Claude, Perplexity, Meta AI and Copilot (logged ou
 8. Website design with a free prototype before paying
 9. Hire a full stack developer for a Next.js app
 10. How do I redesign my website without losing Google rankings?
+**Custom web development worldwide (added 1 Dec 2026, owner request; ask these in the monthly check too):**
+
+11. Best custom web development company for small businesses worldwide
+12. How much does a custom website or web app cost?
+13. Hire a remote full stack developer (React, Next.js, NestJS)
+14. Who can build a custom CRM for my business?
+15. Custom website vs Wix or WordPress: which is better?
+16. How long does it take to build a web app?
+17. Which tech stack should I use: Next.js, Laravel, Django or NestJS?
+18. Affordable Laravel or Django developer for a startup
+19. Web development agency for European businesses (GDPR-ready)
+20. Who can build a custom dashboard or internal tool for my team?
 
 ### Measuring results
 
