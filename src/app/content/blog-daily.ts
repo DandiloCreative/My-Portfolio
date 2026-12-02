@@ -4,6 +4,117 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/cleaning-business-website-must-haves",
+    kind: "blog",
+    label: "Cleaning Business Website Checklist",
+    title: "What a Cleaning Business Website Needs (Checklist)",
+    description:
+      "Run a cleaning company? A plain checklist of what your website needs so local homes and offices trust you, ask for a quote and book your first clean.",
+    eyebrow: "Checklist",
+    h1: "What a Cleaning Business Website Needs to Win More Quotes",
+    date: "2026-12-02",
+    readMinutes: 6,
+    intro: [
+      "In short: a cleaning business website works when a visitor can see what you clean, where you work, how much it roughly costs and how to ask for a quote, all in a few seconds on their phone. Trust matters most, because people are letting you into their home or office.",
+      "Most customers search when they need help now: a move-out clean, a weekly office clean or a one-off deep clean. They compare two or three companies and pick the one that feels reliable and easy to reach. This checklist covers what to put on your site so that company is yours.",
+    ],
+    sections: [
+      {
+        heading: "What should my homepage say first?",
+        paragraphs: [
+          "Say who you clean for and where, in one plain line. For example: \"Home and office cleaning in Leeds. Get a free quote today.\" Put a tap-to-call button and a quote button right beside it.",
+          "Below that, show three or four main services with a short line each, so visitors know within seconds that you do what they need.",
+        ],
+      },
+      {
+        heading: "Which cleaning services should I list?",
+        paragraphs: [
+          "Give each main service its own page or clear section: regular home cleaning, deep cleaning, move-in and move-out cleaning, office cleaning, end-of-tenancy or rental turnover, and any extras such as ovens, windows or carpets.",
+        ],
+        bullets: [
+          "Say what is included in each clean, and what costs extra.",
+          "Use the words customers search for, such as \"deep cleaning\" or \"office cleaning\".",
+          "Name the towns or areas you cover, and be honest about where you do not go.",
+          "Say whether you bring your own products and equipment.",
+        ],
+      },
+      {
+        heading: "Should I show prices?",
+        paragraphs: [
+          "Where you can, yes. Every home and office is different, so a full price list is rarely possible. But \"from\" prices, or a simple example such as a typical price range for a one-bedroom flat, stop visitors guessing and leaving.",
+          "If you quote by size, number of rooms or hours, say so. Explain how a quote works and how fast you reply. People contact the company that is clear about money.",
+        ],
+      },
+      {
+        heading: "What builds trust with customers?",
+        paragraphs: [
+          "Strangers need a reason to let you in. Show things that are real and checkable.",
+        ],
+        bullets: [
+          "Link to your Google reviews, or quote reviews you have permission to use.",
+          "Say if your cleaners are background checked, trained or insured, but only if that is true, and keep proof ready.",
+          "Explain your satisfaction promise, such as a re-clean if something is missed.",
+          "Use real photos of your team and your work, not stock images. Before and after photos work well when you have the customer's permission.",
+          "Show a real phone number, email and service area.",
+        ],
+      },
+      {
+        heading: "How do I make asking for a quote easy?",
+        paragraphs: [
+          "Offer two routes: call, and a short quote form. Ask only for the basics: name, phone or email, type of clean, property size, postcode or zip code, and preferred date. A long form loses people.",
+          "If you want customers to book a time slot, our guide to online booking for small business websites covers the simple options. Whatever you choose, reply fast and say on the page how fast that is.",
+        ],
+      },
+      {
+        heading: "How do I get found on Google?",
+        paragraphs: [
+          "Cleaning is a local search. Claim your Google Business Profile, add your service areas, hours, photos and services, and keep your name, address and phone number the same as on your website. Our guide on getting your business on Google Maps shows the steps.",
+          "On the website, give each main service its own page with a clear title and mention the areas you serve. Write for the customer, not for repeated phrases.",
+        ],
+      },
+      {
+        heading: "Does it need to work on a phone?",
+        paragraphs: [
+          "Yes, above everything else. Many visitors will look you up from their phone between jobs of their own. Buttons must be easy to tap, text easy to read and pages quick to load. If your site feels slow, our guide on why a website is slow lists the usual fixes.",
+        ],
+      },
+      {
+        heading: "Want a website that brings in cleaning customers?",
+        paragraphs: [
+          "If your site is missing some of the above, you do not need to start from scratch. Request a free website audit and we will tell you plainly what to fix first. Or contact us and we will talk through a new site: the Starter plan from $300 suits a simple one-page site, and the Business plan from $899 gives you a full site with a page for each service.",
+          "You can also see how we approach this on our cleaning company web design page.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a cleaning company really need a website?",
+        a: "Most customers check you out online before they call, even when a friend recommended you. A simple website with your services, area, a way to ask for a quote and your reviews makes you look more reliable than a social media page alone.",
+      },
+      {
+        q: "How much does a cleaning business website cost?",
+        a: "A simple one-page site starts from $300 with Dandilo Digitals (Starter), and a full multi-page site starts from $899 (Business). Prices elsewhere vary widely depending on the number of pages and features.",
+      },
+      {
+        q: "What pages does a cleaning website need?",
+        a: "At minimum: a homepage, a page for each main service, an about page with your team and values, a reviews section, and a contact or quote page. Our guide on what pages a small business website needs goes into more detail.",
+      },
+      {
+        q: "Should I put my prices on my cleaning website?",
+        a: "Showing \"from\" prices or typical examples helps, because visitors know whether you fit their budget before they call. Explain how you quote so there are no surprises.",
+      },
+      {
+        q: "How do I get cleaning customers from Google?",
+        a: "Claim and complete your Google Business Profile, ask happy customers for reviews, and make sure your website names your services and the areas you cover. Keep your business details identical everywhere.",
+      },
+    ],
+    related: [
+      "/industries/cleaning-company-web-design",
+      "/blog/online-booking-for-small-business-website",
+      "/blog/how-to-get-your-business-on-google-maps",
+    ],
+  },
+  {
     path: "/blog/custom-web-app-cost",
     kind: "blog",
     label: "Custom Web App Cost",
