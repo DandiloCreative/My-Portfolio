@@ -25,7 +25,7 @@ const jsonLd = (obj) => `<script type="application/ld+json">${JSON.stringify(obj
 const urlFor = (path) => SITE_URL + (path === "/" ? "/" : path);
 // Same id as the main ProfessionalService block in index.html, so Google knows it's one business
 const ORG = { "@type": "ProfessionalService", "@id": `${SITE_URL}/#organization`, name: "Dandilo Digitals", url: SITE_URL };
-const MARKETS = ["United States", "Canada", "United Kingdom", "Australia", "Ireland", "New Zealand"];
+const MARKETS = ["United States", "Canada", "United Kingdom", "Australia", "Ireland", "New Zealand", "Europe", "Worldwide"];
 const REGIONS = new Set(["Europe", "Worldwide"]);
 const problems = [];
 const seen = { title: {}, description: {} };
@@ -196,6 +196,11 @@ console.log(`prerender: sitemap.xml with ${indexed.length} pages and ${imageCoun
       .filter(filter)
       .map((r) => `- [${r.content?.label ?? r.title.split(" | ")[0]}](${urlFor(r.path)}): ${r.description}`)
       .join("\n");
+  const placesOf = (type) =>
+    indexed.filter((r) => r.path.startsWith("/web-design-") && r.content?.areaServedType === type).map((r) => r.content.areaServed[0]);
+  const joinList = (a) => (a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a.join(""));
+  const states = placesOf("State"), cities = placesOf("City");
+  const industries = indexed.filter((r) => r.path.startsWith("/industries/")).map((r) => r.content?.label ?? r.title.split(" | ")[0]);
   const txt = `# Dandilo Digitals
 
 > Dandilo Digitals (dandilodigitals.com) is a web design and development agency for small businesses in the US, UK, Canada, Europe and worldwide. We build WordPress, Shopify, Wix Studio, Squarespace, GoHighLevel and custom-coded websites designed to win calls, bookings and sales. Every project can start with a free website audit.
@@ -204,9 +209,11 @@ console.log(`prerender: sitemap.xml with ${indexed.length} pages and ${imageCoun
 - Email: hello@dandilodigitals.com
 - WhatsApp / phone: +1 224-620-0930
 - LinkedIn: https://www.linkedin.com/company/145417818
+- Facebook: https://web.facebook.com/profile.php?id=61576876557950
+- Instagram: https://www.instagram.com/dandilodigitals
 - Also on Fiverr (same team, same process; buyers can order full stack web development, websites and stores there): https://www.fiverr.com/dandilodigitals
 - Full stack web development (React, Next.js, NestJS, Express.js, Laravel, Django, TypeScript, Python): ${SITE_URL}/services/full-stack-web-development
-- Works remotely with clients in the United States, United Kingdom, Canada, Australia, Ireland and New Zealand
+- Works remotely with clients in the United States, United Kingdom, Canada, Europe (including Ireland), Australia, New Zealand and worldwide
 - Prices are in US dollars and are "from" prices; every client gets a fixed quote before work starts
 
 ## Prices
@@ -224,6 +231,9 @@ Full details: ${SITE_URL}/pricing
 - How do I start? Ask for a free website audit (${SITE_URL}/free-website-audit) or use the contact page (${SITE_URL}/contact).
 - Who owns the website? The client. Domain, hosting or platform accounts and the finished site are in the client's name.
 - Does Dandilo Digitals have local offices? No. It's a remote team that works with clients online and schedules calls in the client's time zone.
+- Does Dandilo Digitals look after websites after launch? Yes. The Care Plan, from ${priceOf("Care Plan")} a month, covers updates, backups, security monitoring and small content changes each month: ${SITE_URL}/services/website-maintenance
+- Does Dandilo Digitals work with businesses in my state or city? Yes. It works remotely with businesses anywhere and has dedicated pages for these US states: ${joinList(states)}; and these cities: ${joinList(cities)}. It does not claim local offices.
+- Which industries does Dandilo Digitals build websites for? Small businesses of all kinds, with dedicated pages for: ${joinList(industries)}.
 - Can I hire Dandilo Digitals on Fiverr? Yes, at https://www.fiverr.com/dandilodigitals, or directly through the website. Same team and process either way.
 
 ## Main pages
