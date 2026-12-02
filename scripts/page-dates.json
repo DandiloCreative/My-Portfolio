@@ -188,43 +188,43 @@
   "date": "2026-11-14"
  },
  "/industries/accountant-web-design": {
-  "hash": "685452bf34270bd7",
-  "date": "2026-11-23"
+  "hash": "1786f43fd94840a1",
+  "date": "2026-12-02"
  },
  "/industries/cleaning-company-web-design": {
-  "hash": "0db08a4fd38d0506",
-  "date": "2026-11-23"
+  "hash": "bfface4678e07608",
+  "date": "2026-12-02"
  },
  "/industries/contractor-web-design": {
-  "hash": "12497efbc615b83e",
-  "date": "2026-11-30"
+  "hash": "00638860a1b97eab",
+  "date": "2026-12-02"
  },
  "/industries/dentist-web-design": {
-  "hash": "7769f16f1d30cc4b",
-  "date": "2026-11-28"
+  "hash": "4c32c945a355f01e",
+  "date": "2026-12-02"
  },
  "/industries/law-firm-web-design": {
-  "hash": "9003294bfd2c6c0f",
-  "date": "2026-11-23"
+  "hash": "fb78e36230407d4d",
+  "date": "2026-12-02"
  },
  "/industries/nonprofit-web-design": {
-  "hash": "f7f83921564c27ba",
-  "date": "2026-11-23"
+  "hash": "43429ce9db146cda",
+  "date": "2026-12-02"
  },
  "/industries/real-estate-web-design": {
-  "hash": "3bc6aaba348c9468",
-  "date": "2026-11-23"
+  "hash": "78aaca80501dd71b",
+  "date": "2026-12-02"
  },
  "/industries/restaurant-web-design": {
-  "hash": "7f86ea8641a8d0ce",
-  "date": "2026-11-23"
+  "hash": "178f3eb6c0a63f72",
+  "date": "2026-12-02"
  },
  "/industries/therapist-web-design": {
-  "hash": "49dcd5bcd8a2e4fc",
-  "date": "2026-11-28"
+  "hash": "f2944cc9412e6a60",
+  "date": "2026-12-02"
  },
  "/platforms": {
-  "hash": "979605c993c79b75",
+  "hash": "28fcf899802e01da",
   "date": "2026-12-02"
  },
  "/portfolio": {
@@ -244,7 +244,7 @@
   "date": "2026-11-14"
  },
  "/services": {
-  "hash": "12cba5be6bc37c29",
+  "hash": "ad677f618ec93573",
   "date": "2026-12-02"
  },
  "/services/backend-development": {
@@ -423,6 +423,10 @@
   "hash": "15319126129a93f7",
   "date": "2026-11-23"
  },
+ "/web-design-tennessee": {
+  "hash": "d96e6904e619528e",
+  "date": "2026-12-02"
+ },
  "/web-design-texas": {
   "hash": "2dab320c3bc32a5b",
   "date": "2026-11-23"
@@ -436,8 +440,8 @@
   "date": "2026-11-23"
  },
  "/web-design-usa": {
-  "hash": "dac95a8b530d7520",
-  "date": "2026-12-01"
+  "hash": "8fc08e7bb77a7c82",
+  "date": "2026-12-02"
  },
  "/web-design-vancouver": {
   "hash": "c6bfbe3859b27398",

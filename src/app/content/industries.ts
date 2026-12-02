@@ -11,6 +11,7 @@ export const industryPages: ContentPageData[] = [
     eyebrow: "Contractors & Home Services",
     h1: "Web Design for Contractors and Home Service Businesses",
     intro: [
+      "In short: Dandilo Digitals builds contractor and home service websites with click-to-call buttons, quote forms, service pages and your licence details. Websites start from $300 (Starter) or $899 (Business), you see a free homepage prototype within 48 hours before paying anything, and you own the finished site.",
       "When a homeowner needs a roofer, plumber, electrician or remodeler, they search on their phone and call the first business that looks trustworthy. Your website has a few seconds to show you do the work they need, in their area, and that you're easy to reach.",
       "We build contractor websites designed for one thing: getting more calls and quote requests.",
     ],
@@ -72,6 +73,7 @@ export const industryPages: ContentPageData[] = [
     eyebrow: "Real Estate",
     h1: "Real Estate Web Design for Agents, Brokers and Developers",
     intro: [
+      "In short: Dandilo Digitals builds real estate agent and agency websites with listing pages, lead forms and local area pages. Websites start from $300 (Starter) or $899 (Business), you see a free homepage prototype within 48 hours before paying anything, and you own the finished site.",
       "Buyers and sellers judge a real estate professional by their website before they ever pick up the phone. A premium, easy-to-browse site builds trust; a dated one sends people to your competitors.",
       "We design real estate websites that showcase properties beautifully and turn visitors into leads. You can see examples like our Smart Real Estate and Mandma Apartments projects in our portfolio.",
     ],
@@ -132,6 +134,7 @@ export const industryPages: ContentPageData[] = [
     eyebrow: "Restaurants & Cafes",
     h1: "Restaurant Website Design That Fills More Tables",
     intro: [
+      "In short: Dandilo Digitals builds restaurant websites with menus, opening hours, online ordering or reservation links and mobile-first design. Websites start from $300 (Starter) or $899 (Business), you see a free homepage prototype within 48 hours before paying anything, and you own the finished site.",
       "Hungry customers check your website for three things: the menu, your hours and how to order or book. If they can't find those quickly on their phone, they'll pick somewhere else.",
       "We design restaurant and cafe websites that make your food look great and make ordering, booking and finding you effortless.",
     ],
@@ -192,6 +195,7 @@ export const industryPages: ContentPageData[] = [
     eyebrow: "Therapists & Private Practice",
     h1: "Web Design for Therapists, Counselors and Private Practices",
     intro: [
+      "In short: Dandilo Digitals builds therapist and counselling practice websites with calm, clear service pages, online booking and privacy-minded contact forms. Websites start from $300 (Starter) or $899 (Business), you see a free homepage prototype within 48 hours before paying anything, and you own the finished site.",
       "People looking for a therapist are often anxious and unsure where to start. Your website should feel calm, explain how you can help in plain words and make the first step, booking a consultation, easy.",
       "We design websites for therapists, counselors, psychologists and coaches that build trust quickly and bring in the right clients.",
     ],
@@ -253,6 +257,7 @@ export const industryPages: ContentPageData[] = [
     eyebrow: "Law Firms & Attorneys",
     h1: "Web Design for Law Firms, Attorneys and Solicitors",
     intro: [
+      "In short: Dandilo Digitals builds law firm websites with practice area pages, attorney profiles and clear consultation enquiry forms. Websites start from $300 (Starter) or $899 (Business), you see a free homepage prototype within 48 hours before paying anything, and you own the finished site.",
       "When someone needs a lawyer, they compare a few firms online before they call. Your website has to show, within seconds, that you handle their kind of case and that you're someone they can trust.",
       "We design websites for law firms, attorneys and solicitors that look established, explain each practice area clearly and make it easy to book a consultation.",
     ],
@@ -314,6 +319,7 @@ export const industryPages: ContentPageData[] = [
     eyebrow: "Nonprofits & Charities",
     h1: "Web Design for Nonprofits and Charities",
     intro: [
+      "In short: Dandilo Digitals builds nonprofit websites with clear mission pages, donation and volunteer paths and an easy way for your team to update content. Websites start from $300 (Starter) or $899 (Business), you see a free homepage prototype within 48 hours before paying anything, and you own the finished site.",
       "A nonprofit website has a lot of jobs: telling your story, showing your impact, taking donations, recruiting volunteers and keeping supporters up to date. And it has to do all that on a small budget, managed by a busy team.",
       "We build websites for nonprofits and charities that make giving easy and that your staff or volunteers can update without help.",
     ],
@@ -374,6 +380,7 @@ export const industryPages: ContentPageData[] = [
     eyebrow: "Accountants & Bookkeepers",
     h1: "Web Design for Accountants, Bookkeepers and Tax Preparers",
     intro: [
+      "In short: Dandilo Digitals builds accountant and bookkeeper websites with service pages, a secure enquiry route and clear fees information. Websites start from $300 (Starter) or $899 (Business), you see a free homepage prototype within 48 hours before paying anything, and you own the finished site.",
       "Business owners choosing an accountant want someone they can trust with their money and their deadlines. Your website should make your services, your specialties and the way you work easy to understand.",
       "We design websites for accountants, bookkeepers, tax preparers and CPAs that bring in the clients you want and save you time answering the same questions.",
     ],
@@ -434,6 +441,7 @@ export const industryPages: ContentPageData[] = [
     eyebrow: "Cleaning Companies",
     h1: "Web Design for Cleaning Companies",
     intro: [
+      "In short: Dandilo Digitals builds cleaning company websites with home and commercial service pages, instant quote forms and service areas. Websites start from $300 (Starter) or $899 (Business), you see a free homepage prototype within 48 hours before paying anything, and you own the finished site.",
       "People looking for a cleaner want three answers fast: do you clean the kind of place I have, do you cover my area, and how do I get a price? If your website makes them dig for any of those, they go back to Google and call the next company.",
       "We build websites for house cleaning, maid service, carpet cleaning, commercial and janitorial companies that make those answers obvious and turn visitors into quote requests.",
     ],
@@ -513,6 +521,7 @@ export const industryPages: ContentPageData[] = [
     eyebrow: "Dentists & Clinics",
     h1: "Web Design for Dentists and Clinics",
     intro: [
+      "In short: Dandilo Digitals builds dentist and clinic websites with treatment pages, online booking and patient-friendly contact options. Websites start from $300 (Starter) or $899 (Business), you see a free homepage prototype within 48 hours before paying anything, and you own the finished site.",
       "Most new patients choose a dentist or clinic on their phone, often in a few minutes. They want to know whether you offer the treatment they need, roughly what it costs, whether you take new patients or their insurance, and how quickly they can get an appointment.",
       "We build websites for dental practices, orthodontists, physiotherapy, chiropractic, aesthetics and other private clinics that answer those questions clearly and make booking the obvious next step.",
     ],

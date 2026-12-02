@@ -1661,4 +1661,104 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
   },
+  {
+    path: "/web-design-tennessee",
+    kind: "service",
+    label: "Web Design in Tennessee",
+    areaServed: ["Tennessee"],
+    areaServedType: "State",
+    title: "Web Design for Tennessee Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Tennessee small businesses in Nashville, Memphis, Knoxville and Chattanooga, from healthcare firms to Smoky Mountains rentals. From $300.",
+    eyebrow: "Tennessee",
+    h1: "Affordable Web Design for Tennessee Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Tennessee small businesses from $300, working remotely and scheduling calls in Eastern or Central time to suit you. You see and approve a design before we build, and you own the finished site.",
+      "Tennessee small businesses include healthcare and health-services firms around Nashville, music and entertainment businesses, logistics and distribution companies around Memphis, automotive and manufacturing suppliers, whiskey and craft food producers, trades and home services, and tourism and rental businesses in the Great Smoky Mountains, in Gatlinburg and Pigeon Forge and across the state. We design and build websites for businesses across Tennessee, including Nashville, Memphis, Knoxville, Chattanooga, Clarksville and Murfreesboro. We're a remote team, not a local studio, so you don't pay for a downtown office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Tennessee businesses",
+        bullets: [
+          "Healthcare, clinic, dental and wellness websites with clear service pages and online booking",
+          "Music studio, venue, event and creative-business websites with galleries, schedules and ticket or booking links",
+          "Logistics, distribution and manufacturing websites with capability pages and request-a-quote forms",
+          "Trades and home services websites with quote forms, service areas and your licence details shown clearly",
+          "Cabin, rental and attraction websites for the Smoky Mountains and across the state, with galleries and direct booking",
+          "Distillery, brewery, restaurant and farm-market websites with menus, tours, events and online ordering",
+          "Professional services websites for accountants, lawyers and advisers that build trust before the first call",
+        ],
+      },
+      {
+        heading: "Visitor and tourism businesses",
+        paragraphs: [
+          "Tourism is a big part of the economy in places like Nashville, Memphis and the Smoky Mountains. Visitors search on their phones, often while travelling, so a website for a rental, tour or attraction should load fast, show prices and availability clearly and let guests book or enquire in a few taps.",
+          "We build the pages visitors search for, such as rooms or rentals, things to do nearby, getting there and FAQs. We can't give legal advice on short-term rental rules, which differ by city and county, so check local requirements before you list.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Tennessee has a data breach notification law, and a state consumer privacy law, the Tennessee Information Protection Act, that applies mainly to larger businesses meeting its revenue and data-volume thresholds. Most small businesses fall below those thresholds, but whether a rule applies to you is a question for your lawyer.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, send enquiries securely to your email or CRM, use https everywhere, and keep logins, updates and backups in order. We can't give legal advice, so check with a professional before relying on any rule.",
+        ],
+      },
+      {
+        heading: "Selling online from Tennessee",
+        paragraphs: [
+          "Tennessee charges a state sales tax, and cities and counties add local sales taxes on top, so the total rate depends on where the sale is taxed. An online store still needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Trade licences on your website",
+        paragraphs: [
+          "Some trades in Tennessee are licensed at state level, for example contractors through the Tennessee Board for Licensing Contractors for jobs above a set value, and electricians and plumbers have their own licensing. Which rules apply depends on your trade, the size of the job and where you work.",
+          "We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also includes a clear privacy policy and follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Tennessee?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Nashville, Memphis or Knoxville?",
+        a: "No. We're a remote team and work with Tennessee businesses online, with calls scheduled to suit your time zone, whether you're on Eastern or Central time.",
+      },
+      {
+        q: "Can you build a website for a healthcare or wellness business?",
+        a: "Yes. We build clear service pages, provider profiles and online booking. We keep forms short and don't ask for health details you don't need. Which privacy rules apply to you is a question for your lawyer or compliance adviser.",
+      },
+      {
+        q: "Can you build a booking website for a cabin, rental or attraction?",
+        a: "Yes. We build rental and attraction websites with photo galleries, rates, availability and a booking or enquiry form. Short-term rental rules differ by city and county, so check local requirements, as we can't give legal advice.",
+      },
+      {
+        q: "Can you show my licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
+  },
 ];
