@@ -4,6 +4,102 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/custom-web-app-cost",
+    kind: "blog",
+    label: "Custom Web App Cost",
+    title: "How Much Does a Custom Web App Cost? (2026 Guide)",
+    description:
+      "What a custom web app, CRM, portal or dashboard really costs to build and run, what changes the price, and how to keep a first version affordable.",
+    eyebrow: "Guide",
+    h1: "How Much Does a Custom Web App Cost to Build and Run?",
+    date: "2026-12-02",
+    readMinutes: 7,
+    intro: [
+      "In short: a custom web app costs anything from a few thousand dollars for a focused tool to tens of thousands for a full product. Many agency guides put a first version at $15,000 to $60,000 or more. With Dandilo Digitals, custom development starts from $2,500 for a focused first version, larger systems are quoted in phases, and running costs for a small app are often $10 to $100 a month for hosting and the database, plus maintenance.",
+      "The price depends far more on what the app has to do than on the technology. Here's what drives the cost, typical timelines, the running costs people forget and how to keep a first version affordable.",
+    ],
+    sections: [
+      {
+        heading: "What does a custom web app cost by type?",
+        paragraphs: [
+          "These are the most common small business projects, from simplest to most complex. Each one can start small and grow in phases.",
+        ],
+        bullets: [
+          "Internal tool or admin dashboard (one team, a few screens, reports): the smallest custom builds, usually about 4 to 8 weeks",
+          "Custom CRM connected to your website (leads, contacts, inbox, follow-ups): usually 6 to 12 weeks for a focused first version",
+          "Customer portal or booking system (logins, records, notifications): usually 6 to 12 weeks",
+          "SaaS product with payments, several user types and integrations: usually 3 to 6 months, built in phases",
+        ],
+      },
+      {
+        heading: "What makes a web app cost more?",
+        bullets: [
+          "Number of screens and user types: an app for one team costs less than one with customers, staff and admins",
+          "Integrations: each connection to payments, email, accounting, a CRM or an outside API adds work",
+          "Automations: anything that should happen on its own, like alerts, follow-ups and scheduled reports",
+          "Data and permissions: who can see and change what, audit trails and data imports from old systems",
+          "Design: a custom design for every screen costs more than a clean, consistent interface",
+          "Changing the scope mid-build: the most common reason projects go over budget",
+        ],
+      },
+      {
+        heading: "What does a web app cost to run each month?",
+        paragraphs: [
+          "Building the app is the biggest cost, but it isn't the only one. Plan for these from the start:",
+        ],
+        bullets: [
+          "Hosting and database: often $10 to $100 a month for a small business app, rising with heavy use",
+          "Domain name: about $10 to $20 a year",
+          "Email sending, file storage and outside services: usually small, but some charge per user or per use",
+          "Maintenance: security updates, fixes and small changes. Our Care Plan starts from $99 a month",
+        ],
+      },
+      {
+        heading: "How do I keep the cost of a custom web app down?",
+        bullets: [
+          "Start with the one problem that costs you the most time or money, and build that first",
+          "List what the first version must do, and move everything else to a later phase",
+          "Use proven building blocks for sign-in, payments and email instead of building them from scratch",
+          "Get a fixed quote for each phase, so you know the price before work starts",
+          "Make sure you own the code, the database and the hosting accounts, so you're never locked in",
+        ],
+      },
+      {
+        heading: "Custom web app or off-the-shelf software?",
+        paragraphs: [
+          "If an existing tool does 80% of what you need, start there; it's cheaper and faster. A custom app pays off when you're paying for several tools that don't talk to each other, per-user fees keep growing, or your process is what makes your business different and no product fits it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does it cost to build a simple web app?",
+        a: "A focused tool with a few screens and one type of user is the cheapest kind of custom build. With Dandilo Digitals, custom development starts from $2,500, and you get a fixed quote once the scope is agreed.",
+      },
+      {
+        q: "How much does a custom CRM cost?",
+        a: "A focused custom CRM with leads, contacts, an inbox and website integration usually takes 6 to 12 weeks. Ours start from $2,500 for custom development, with a fixed quote for each phase.",
+      },
+      {
+        q: "Why do agency quotes for the same app vary so much?",
+        a: "Quotes cover different scopes, team sizes and locations. Ask each agency exactly which screens, integrations and support are included, and compare like for like.",
+      },
+      {
+        q: "Is it cheaper to hire a freelancer or an agency?",
+        a: "A freelancer is often cheaper per hour, but an agency or small team covers design, backend, testing and support together. What matters most is a clear written scope, a fixed price and code you own.",
+      },
+      {
+        q: "How long does it take to build a custom web app?",
+        a: "A simple tool takes about 4 to 8 weeks, a portal or CRM about 6 to 12 weeks, and a full SaaS product about 3 to 6 months, usually delivered in phases.",
+      },
+      {
+        q: "Do I own the web app when it's finished?",
+        a: "You should. With us, the code, the database and the hosting accounts are in your name, and you get documentation so any developer can continue the work.",
+      },
+    ],
+    related: ["/services/custom-crm-development", "/blog/how-long-does-it-take-to-build-a-web-app", "/services/full-stack-web-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/pricing"],
+  },
+  {
     path: "/blog/auto-repair-shop-website-must-haves",
     kind: "blog",
     label: "Auto Repair Website Checklist",
@@ -1856,7 +1952,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "Our custom development starts from $2,500. The final price depends on features, user types and integrations, and you get a fixed quote before work starts.",
       },
     ],
-    related: ["/services/full-stack-web-development", "/services/enterprise-web-development", "/services/custom-crm-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/how-long-does-it-take-to-build-a-website"],
+    related: ["/services/full-stack-web-development", "/services/enterprise-web-development", "/services/custom-crm-development", "/blog/custom-web-app-cost", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/how-long-does-it-take-to-build-a-website"],
   },
   {
     path: "/blog/dandilo-digitals-vs-fiverr-upwork-freelancers",

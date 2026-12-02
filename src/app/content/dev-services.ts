@@ -632,7 +632,7 @@ export const devPages: ContentPageData[] = [
         a: "Yes. We're a remote team and build for small businesses in the US, UK, Canada, Europe and worldwide, with calls scheduled in your time zone. For European businesses we plan for GDPR from the start, such as collecting only the data you need.",
       },
     ],
-    related: ["/services/enterprise-web-development", "/services/full-stack-web-development", "/services/nestjs-development", "/blog/how-long-does-it-take-to-build-a-web-app", "/web-design-worldwide", "/pricing"],
+    related: ["/services/enterprise-web-development", "/services/full-stack-web-development", "/services/nestjs-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app", "/web-design-worldwide", "/pricing"],
   },
   {
     path: "/services/expressjs-development",

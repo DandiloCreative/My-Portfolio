@@ -4,8 +4,8 @@
   "date": "2026-11-18"
  },
  "/blog": {
-  "hash": "13d7c3c20084e7f1",
-  "date": "2026-12-01"
+  "hash": "3fc4d687ea0f8be0",
+  "date": "2026-12-02"
  },
  "/blog/auto-repair-shop-website-must-haves": {
   "hash": "8649fc56ea9630f9",
@@ -22,6 +22,10 @@
  "/blog/contractor-website-must-haves": {
   "hash": "84435da0f5f5db03",
   "date": "2026-11-29"
+ },
+ "/blog/custom-web-app-cost": {
+  "hash": "39105942eed91614",
+  "date": "2026-12-02"
  },
  "/blog/dandilo-digitals-vs-fiverr-upwork-freelancers": {
   "hash": "e177b0ebb13f4955",
@@ -52,7 +56,7 @@
   "date": "2026-11-26"
  },
  "/blog/how-long-does-it-take-to-build-a-web-app": {
-  "hash": "11283e974fe82369",
+  "hash": "0299ad7d785a3c2d",
   "date": "2026-12-02"
  },
  "/blog/how-long-does-it-take-to-build-a-website": {
@@ -260,7 +264,7 @@
   "date": "2026-11-19"
  },
  "/services/custom-crm-development": {
-  "hash": "71586699d1e7d769",
+  "hash": "9622e651755bb2b1",
   "date": "2026-12-02"
  },
  "/services/django-development": {
