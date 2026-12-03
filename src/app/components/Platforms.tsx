@@ -89,7 +89,7 @@ export const Platforms = memo(function Platforms({ isPage = false }: { isPage?: 
           className="text-center mb-20 will-change-transform"
         >
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-cyan-400 font-semibold tracking-wider uppercase text-sm mb-4 block">Platforms</span>
-          <Heading className="text-4xl md:text-5xl font-bold mb-6 text-white tracking-tight">WordPress, Shopify, Wix, Squarespace, GoHighLevel & Full Stack</Heading>
+          <Heading className="text-4xl md:text-5xl font-bold mb-6 text-white tracking-tight">WordPress, Shopify, Squarespace, GoHighLevel, AI & Full Stack</Heading>
           <p className="text-lg md:text-xl text-zinc-200 max-w-2xl mx-auto font-light leading-relaxed">
             Whichever platform suits your business, we design and build it properly, or help you choose the right one.
           </p>

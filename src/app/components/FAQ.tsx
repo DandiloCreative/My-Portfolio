@@ -16,7 +16,7 @@ const faqs = [
     a: "We review your website and show you what's stopping visitors from becoming customers, how to improve your design, mobile experience and speed, and where you're missing chances to get more leads.",
   },
   {
-    q: "Which platform is right for my business: WordPress, Shopify or Wix?",
+    q: "Which platform is right for my business: WordPress, Shopify or custom code?",
     a: "It depends on what you need. WordPress suits businesses that want flexibility and lots of content, Shopify is best for online stores, Squarespace is great if you want a site that's easy to manage yourself, and custom code is best for web apps, AI features and anything a template can't do. We'll recommend the right fit during your free audit.",
   },
   {
