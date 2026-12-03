@@ -1,11 +1,26 @@
 import { memo } from "react";
-import { Monitor, RefreshCw, Megaphone, Rocket } from "lucide-react";
+import { Monitor, RefreshCw, Rocket, Sparkles, Code2, Smartphone } from "lucide-react";
 import { Card } from "./ui/card";
 import { motion } from "motion/react";
 
-type Service = { iconName: "monitor" | "refresh" | "megaphone" | "rocket"; title: string; description: string };
+type Service = { iconName: "monitor" | "refresh" | "rocket" | "ai" | "code" | "mobile"; title: string; description: string };
 
 const services: Service[] = [
+  {
+    iconName: "ai",
+    title: "AI Web Development",
+    description: "AI assistants that answer from your own content, smart search, document tools and automations, built into your website or app."
+  },
+  {
+    iconName: "code",
+    title: "Full Stack Web App Development",
+    description: "SaaS products, customer portals, booking systems, CRMs and dashboards, built full stack with React, Next.js and NestJS."
+  },
+  {
+    iconName: "mobile",
+    title: "Mobile App Development",
+    description: "iOS and Android apps from one React Native codebase, designed first and connected to the same back end as your website."
+  },
   {
     iconName: "monitor",
     title: "Custom Website Design & Development",
@@ -17,11 +32,6 @@ const services: Service[] = [
     description: "Outdated or slow website? We redesign it with a modern look, clearer messaging and faster load times so more visitors get in touch."
   },
   {
-    iconName: "megaphone",
-    title: "Landing Page Design",
-    description: "High-converting landing pages for ads and marketing campaigns, built with one clear goal: more leads, calls and sign-ups."
-  },
-  {
     iconName: "rocket",
     title: "E-commerce Website Development",
     description: "Ecommerce web design on Shopify, WordPress (WooCommerce) and Wix that makes it easy for customers to browse, buy and come back."
@@ -31,7 +41,9 @@ const services: Service[] = [
 function ServiceIcon({ name }: { name: Service["iconName"] }) {
   if (name === "monitor") return <Monitor className="w-10 h-10 text-violet-400" />;
   if (name === "refresh") return <RefreshCw className="w-10 h-10 text-cyan-400" />;
-  if (name === "megaphone") return <Megaphone className="w-10 h-10 text-indigo-400" />;
+  if (name === "ai") return <Sparkles className="w-10 h-10 text-cyan-400" />;
+  if (name === "code") return <Code2 className="w-10 h-10 text-indigo-400" />;
+  if (name === "mobile") return <Smartphone className="w-10 h-10 text-violet-400" />;
   return <Rocket className="w-10 h-10 text-fuchsia-400" />;
 }
 
@@ -49,14 +61,14 @@ export const Services = memo(function Services({ isPage = false }: { isPage?: bo
           transition={{ duration: 0.8 }}
           className="text-center mb-20 will-change-transform"
         >
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-cyan-400 font-semibold tracking-wider uppercase text-sm mb-4 block">Web Design Services</span>
-          <Heading className="text-4xl md:text-5xl font-bold mb-6 text-white tracking-tight">Web Design & Development Services for Small Businesses</Heading>
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-cyan-400 font-semibold tracking-wider uppercase text-sm mb-4 block">Our Services</span>
+          <Heading className="text-4xl md:text-5xl font-bold mb-6 text-white tracking-tight">AI, Web App, Mobile App & Web Design Services</Heading>
           <p className="text-lg md:text-xl text-zinc-200 max-w-2xl mx-auto font-light">
-            From a brand-new website to a full redesign, we design and build fast, mobile-friendly websites that turn visitors into calls, bookings and sales.
+            From AI features and full stack web apps to mobile apps and websites that win customers, we design and build it all, with one team and code you own.
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {services.map((service, index) => (
             <motion.div
               key={index}

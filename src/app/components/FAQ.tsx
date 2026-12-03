@@ -5,7 +5,7 @@ import { ChevronDown } from "lucide-react";
 const faqs = [
   {
     q: "What kind of websites do you build?",
-    a: "We design and build business websites, online stores, landing pages and custom web apps on WordPress, Shopify, Wix Studio and custom code (React and Next.js).",
+    a: "We design and build business websites, online stores, landing pages and custom web apps on WordPress, Shopify and custom code (React, Next.js and full stack web apps).",
   },
   {
     q: "Can you redesign my existing website?",
@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "Which platform is right for my business: WordPress, Shopify or Wix?",
-    a: "It depends on what you need. WordPress suits businesses that want flexibility and lots of content, Shopify is best for online stores, and Wix Studio is great if you want a site that's easy to manage yourself. We'll recommend the right fit during your free audit.",
+    a: "It depends on what you need. WordPress suits businesses that want flexibility and lots of content, Shopify is best for online stores, Squarespace is great if you want a site that's easy to manage yourself, and custom code is best for web apps, AI features and anything a template can't do. We'll recommend the right fit during your free audit.",
   },
   {
     q: "Do you work with small businesses across the US?",

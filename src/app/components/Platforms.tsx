@@ -39,14 +39,14 @@ const platforms = [
     ]
   },
   {
-    name: "Wix Studio",
+    name: "AI, Web & Mobile Apps",
     color: "bg-orange-500/10 text-orange-400 border-orange-500/20",
-    description: "Wix Studio web design for businesses that want a polished, easy-to-manage website without the technical upkeep.",
+    description: "Custom web apps, iOS and Android apps and AI features, built full stack on one back end you own.",
     features: [
-      "Velo custom logic",
-      "Database architecture",
-      "Animated dynamic panels",
-      "Third-party deep integrations"
+      "AI assistants, smart search and automations",
+      "SaaS products, portals, CRMs and dashboards",
+      "iOS and Android apps with React Native",
+      "One back end for your website and apps"
     ]
   },
   {

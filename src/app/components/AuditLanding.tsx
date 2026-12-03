@@ -10,7 +10,7 @@ const CHECKS = [
   "Mobile experience and page speed",
   "Where visitors drop off and enquiries are lost",
   "Basic SEO: can customers find you on Google?",
-  "Platform advice: WordPress, Shopify, Wix Studio or custom",
+  "Platform advice: WordPress, Shopify or custom code",
 ];
 
 const STEPS = [
@@ -23,7 +23,7 @@ const FAQS = [
   { q: "Is the audit really free?", a: "Yes. There's no cost and no obligation. You can use the recommendations yourself or with any developer." },
   { q: "What if I don't have a website yet?", a: "Send the form anyway and tell us about your business. We'll suggest the right platform and what your first site needs." },
   { q: "Where are your clients based?", a: "We work remotely with small businesses in the United States, Canada, the UK, Australia, Europe and beyond." },
-  { q: "Which platforms do you work with?", a: "WordPress, Shopify, Wix Studio and custom websites built with React and Next.js." },
+  { q: "Which platforms do you work with?", a: "WordPress, Shopify and custom websites built with React and Next.js." },
 ];
 
 export function AuditLanding() {

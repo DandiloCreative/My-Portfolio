@@ -142,7 +142,7 @@ export const blogPosts: ContentPageData[] = [
         heading: "Which should you choose?",
         paragraphs: [
           "If you're building your first simple site yourself on a tight budget, the classic Wix Editor is fine. If you want a website that looks professional on every device and is built to bring in customers, Wix Studio is the better foundation, ideally set up by a designer.",
-          "Already on Wix? We can review your current site for free and tell you whether a redesign in Wix Studio is worth it.",
+          "Already on Wix and outgrowing it? We can review your current site for free and tell you whether a redesign or a move to WordPress or custom code is worth it.",
         ],
       },
     ],
@@ -160,7 +160,7 @@ export const blogPosts: ContentPageData[] = [
         a: "Yes. Wix sites can rank well on Google when page titles, descriptions, speed and content are set up properly.",
       },
     ],
-    related: ["/services/wix-web-designer", "/blog/wix-vs-wordpress-vs-shopify", "/services/website-redesign"],
+    related: ["/blog/wix-vs-custom-website", "/blog/wix-vs-wordpress-vs-shopify", "/services/website-redesign"],
   },
   {
     path: "/blog/website-redesign-checklist",
@@ -595,7 +595,7 @@ export const blogPosts: ContentPageData[] = [
         a: "Yes, if selling products online is a main part of your business. Shopify handles checkout, payments, stock and security for a monthly fee. If you only sell a few items, a Wix or WordPress store may cost less.",
       },
     ],
-    related: ["/services/wix-web-designer", "/services/wordpress-web-design", "/services/shopify-website-design", "/blog/facebook-page-vs-website", "/blog/is-shopify-worth-it"],
+    related: ["/services/small-business-web-design", "/services/wordpress-web-design", "/services/shopify-website-design", "/blog/facebook-page-vs-website", "/blog/is-shopify-worth-it"],
   },
   {
     path: "/blog/signs-your-website-is-losing-customers",

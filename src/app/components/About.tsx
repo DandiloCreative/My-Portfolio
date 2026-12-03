@@ -9,7 +9,7 @@ const builds = [
   { icon: Sparkles, title: "AI-powered features", text: "Chat assistants that answer questions and book appointments 24/7, smart lead forms and automated follow-ups." },
   { icon: Layers, title: "Full-stack web apps", text: "React and Next.js frontends, NestJS backends and databases, with admin dashboards you control." },
   { icon: ShoppingBag, title: "Online stores", text: "Shopify and WooCommerce stores that are easy to manage." },
-  { icon: LayoutTemplate, title: "Platform websites", text: "WordPress, Wix Studio and Squarespace sites you can update yourself." },
+  { icon: LayoutTemplate, title: "Platform websites", text: "WordPress and Squarespace sites you can update yourself." },
   { icon: RefreshCw, title: "Website redesigns", text: "Outdated sites turned into modern ones without losing your Google rankings." },
 ];
 

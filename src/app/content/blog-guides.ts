@@ -198,7 +198,7 @@ export const guidePosts: ContentPageData[] = [
     faqs: [
       {
         q: "Can a web designer build my site on Wix or Squarespace?",
-        a: "Yes. We design on Wix Studio, Squarespace, WordPress and Shopify, so you can still edit it yourself afterwards.",
+        a: "For Squarespace, yes: we design on Squarespace, WordPress and Shopify, so you can still edit your site yourself afterwards. We don't take on new Wix builds, but we can move a Wix site to one of those platforms or to custom code.",
       },
       {
         q: "Is a free website good enough for a small business?",

@@ -27,7 +27,7 @@ export const pricingPackages: PricingPackage[] = [
     summary: "A complete website built to bring in calls, bookings and enquiries.",
     features: [
       "Up to 7 pages",
-      "WordPress or Wix Studio",
+      "WordPress or Squarespace",
       "Blog and reviews section",
       "On-page SEO and Google Analytics",
     ],

@@ -2082,7 +2082,7 @@ export const dailyPosts: ContentPageData[] = [
       },
       {
         q: "How much does a law firm website cost?",
-        a: "Our full practice websites start from $899 on WordPress or Wix Studio. Custom-coded websites with portals or integrations start from $2,500.",
+        a: "Our full practice websites start from $899 on WordPress or Squarespace. Custom-coded websites with portals or integrations start from $2,500.",
       },
       {
         q: "Can a law firm website have a client portal?",
@@ -2344,7 +2344,7 @@ export const dailyPosts: ContentPageData[] = [
       {
         heading: "How Dandilo Digitals can help",
         paragraphs: [
-          "We build on Wix Studio and in custom code, so we'll recommend whichever suits your business rather than the one we prefer. Wix websites start from $300 for a starter site and $899 for a full business website. Fully custom-coded builds start from $2,500.",
+          "We build custom-coded websites and web apps, and platform sites on WordPress, Shopify and Squarespace. If you're happy on Wix, we'll tell you so; if you're outgrowing it, we can rebuild your site in custom code, keeping your content and Google rankings. Fully custom-coded builds start from $2,500.",
           "Not sure which you need? Ask for a free website audit and we'll tell you honestly.",
         ],
       },
@@ -2367,7 +2367,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "Yes. A designer can create a unique design on Wix or Wix Studio. Custom design and custom code are different things: one is about how your site looks, the other about what it's built with.",
       },
     ],
-    related: ["/services/wix-web-designer", "/services/bespoke-web-design", "/blog/wix-vs-wordpress-vs-shopify", "/blog/wix-studio-vs-wix"],
+    related: ["/services/web-app-development", "/services/bespoke-web-design", "/blog/wix-vs-wordpress-vs-shopify", "/blog/wix-studio-vs-wix"],
   },
   {
     path: "/blog/freelancer-vs-agency-website",

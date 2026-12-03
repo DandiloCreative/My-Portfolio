@@ -26,6 +26,8 @@ export type ContentPageData = {
   areaServed?: string[];
   /** Schema.org type for areaServed entries on city/state pages (defaults to Country) */
   areaServedType?: "City" | "State";
+  /** Optional image gallery shown after the intro (e.g. design examples) */
+  gallery?: { src: string; small?: string; alt: string; caption?: string; width: number; height: number }[];
   /** Blog posts only */
   date?: string;
   readMinutes?: number;

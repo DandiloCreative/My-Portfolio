@@ -55,7 +55,7 @@ export function Footer() {
               />
             </div>
             <p className="text-zinc-300 font-light leading-relaxed max-w-sm mb-6">
-              Dandilo Digitals is a web design and development agency helping US small businesses win more customers online with WordPress, Shopify, Wix Studio and custom websites.
+              Dandilo Digitals is a web design and development agency helping US small businesses win more customers online with WordPress, Shopify and custom websites.
             </p>
             <div className="flex gap-3">
               <a href="https://web.facebook.com/profile.php?id=61576876557950" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-zinc-400 hover:text-white hover:bg-violet-500/20 hover:border-violet-500/50 transition-all duration-300">

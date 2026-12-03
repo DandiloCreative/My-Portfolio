@@ -17,10 +17,9 @@ const PLATFORMS = [
   ["not-sure", "Not sure yet, help me choose"],
   ["wordpress", "WordPress"],
   ["shopify", "Shopify"],
-  ["wix", "Wix Studio"],
   ["squarespace", "Squarespace"],
   ["gohighlevel", "GoHighLevel (funnels & automations)"],
-  ["custom", "Custom website (React / Next.js)"],
+  ["custom", "Custom website, web app or AI features (React / Next.js)"],
 ];
 
 type Props = {

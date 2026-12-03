@@ -33,7 +33,8 @@ const fullWidthOf = (img: string) => (img === realEstateProject || img === yacht
 
 type Category = "All" | "Frontend" | "WordPress" | "Shopify" | "Wix Studio";
 
-const categories: Category[] = ["All", "Frontend", "WordPress", "Shopify", "Wix Studio"];
+// Wix Studio projects stay in "All" (past work); it's no longer a filter because we don't offer Wix builds now
+const categories: Category[] = ["All", "Frontend", "WordPress", "Shopify"];
 
 const projects = [
   {
@@ -206,7 +207,7 @@ export function Portfolio({ isPage = false }: { isPage?: boolean }) {
             </span>
           </Heading>
           <p className="text-lg md:text-xl text-zinc-300 max-w-2xl mx-auto font-light leading-relaxed">
-            Recent web design and development projects built on WordPress, Shopify, Wix Studio and custom code.
+            Recent web design and development projects built on WordPress, Shopify and custom code.
           </p>
         </motion.div>
 

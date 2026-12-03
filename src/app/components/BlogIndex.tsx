@@ -55,7 +55,7 @@ export function BlogIndex() {
             <h2 className="text-2xl font-bold text-white tracking-tight mb-3">What you'll find here</h2>
             <p>
               Straightforward guides for small business owners planning a new website, a redesign or an online
-              store: what websites cost, how to choose between WordPress, Shopify and Wix Studio, how to keep your
+              store: what websites cost, how to choose between WordPress and Shopify, how to keep your
               Google rankings when you redesign, and how to turn more visitors into calls, bookings and sales.
             </p>
           </div>

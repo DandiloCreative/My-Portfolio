@@ -1,6 +1,9 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/services/wix-web-designer", "destination": "/services/small-business-web-design", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

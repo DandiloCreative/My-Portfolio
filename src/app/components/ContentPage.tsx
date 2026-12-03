@@ -111,6 +111,26 @@ export function ContentPage({ page }: { page: ContentPageData }) {
 
       {/* Body */}
       <div className="relative z-10 container mx-auto px-6 md:px-12 pb-16 max-w-4xl">
+        {page.gallery && page.gallery.length > 0 && (
+          <div className="grid sm:grid-cols-2 gap-6 mb-12 items-start">
+            {page.gallery.map((g) => (
+              <figure key={g.src} className="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <img
+                  src={g.src}
+                  srcSet={g.small ? `${g.small} 600w, ${g.src} ${g.width}w` : undefined}
+                  sizes="(min-width: 640px) 400px, 100vw"
+                  alt={g.alt}
+                  width={g.width}
+                  height={g.height}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-auto"
+                />
+                {g.caption && <figcaption className="px-5 py-4 text-zinc-300 text-sm leading-relaxed">{g.caption}</figcaption>}
+              </figure>
+            ))}
+          </div>
+        )}
         {page.sections.map((section) => (
           <section key={section.heading} className="mb-12">
             <h2 className="text-2xl md:text-3xl font-bold text-white tracking-tight mb-5">{section.heading}</h2>

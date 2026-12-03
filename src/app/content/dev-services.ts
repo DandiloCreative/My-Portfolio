@@ -257,7 +257,7 @@ export const devPages: ContentPageData[] = [
       {
         heading: "When Next.js is the right choice",
         paragraphs: [
-          "Choose Next.js when you need custom features, top performance and strong SEO in one project, or when your website will grow into an app. For a simple brochure site, WordPress or Wix Studio may be quicker and cheaper, and we'll tell you honestly.",
+          "Choose Next.js when you need custom features, top performance and strong SEO in one project, or when your website will grow into an app. For a simple brochure site, WordPress or Squarespace may be quicker and cheaper, and we'll tell you honestly.",
         ],
       },
     ],
@@ -956,7 +956,7 @@ export const devPosts: ContentPageData[] = [
       {
         heading: "What a web designer does",
         paragraphs: [
-          "A web designer plans how your website looks and feels: layout, colors, fonts, images and how visitors move from page to page. Many designers also build the site on platforms like WordPress, Wix Studio, Squarespace or Shopify.",
+          "A web designer plans how your website looks and feels: layout, colors, fonts, images and how visitors move from page to page. Many designers also build the site on platforms like WordPress, Squarespace or Shopify.",
           "Hire a web designer when you need a professional business website, a redesign or an online store.",
         ],
       },

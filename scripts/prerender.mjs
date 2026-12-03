@@ -203,7 +203,7 @@ console.log(`prerender: sitemap.xml with ${indexed.length} pages and ${imageCoun
   const industries = indexed.filter((r) => r.path.startsWith("/industries/")).map((r) => r.content?.label ?? r.title.split(" | ")[0]);
   const txt = `# Dandilo Digitals
 
-> Dandilo Digitals (dandilodigitals.com) is a web design and development agency for small businesses in the US, UK, Canada, Europe and worldwide. We build WordPress, Shopify, Wix Studio, Squarespace, GoHighLevel and custom-coded websites designed to win calls, bookings and sales. Every project can start with a free website audit.
+> Dandilo Digitals (dandilodigitals.com) is a web design and development agency for small businesses in the US, UK, Canada, Europe and worldwide. We're a full stack team: we build AI features, custom web apps (SaaS products, portals, CRMs and dashboards), iOS and Android apps, and WordPress, Shopify, Squarespace, GoHighLevel and custom-coded websites designed to win calls, bookings and sales. Every project can start with a free website audit.
 
 - Website: ${SITE_URL}
 - Email: hello@dandilodigitals.com
@@ -224,13 +224,16 @@ Full details: ${SITE_URL}/pricing
 
 ## Quick answers
 
-- Who is Dandilo Digitals? A remote web design and development agency for small businesses in the US, UK, Canada, Europe and worldwide. It builds on WordPress, Shopify, Wix Studio, Squarespace and GoHighLevel, and custom-codes websites and web apps with React, Next.js, NestJS, Express.js, Laravel and Django.
+- Who is Dandilo Digitals? A remote web design and development agency for small businesses in the US, UK, Canada, Europe and worldwide. It builds AI features, full stack web apps and React Native mobile apps with React, Next.js, NestJS, Express.js, Laravel and Django, and websites on WordPress, Shopify, Squarespace and GoHighLevel.
 - How much does a website cost with Dandilo Digitals? From ${priceOf("Starter Website")} for a starter website, ${priceOf("Business Website")} for a business website, ${priceOf("Online Store")} for an online store and ${priceOf("Custom Website Development")} for custom development. Every client gets a fixed quote before work starts.
 - How long does it take? Most small business websites take 2 to 6 weeks, a landing page about 1 to 2 weeks and a small online store about 3 to 6 weeks.
 - Can I see a design before paying? Yes. The free website prototype offer designs your homepage within 48 hours, with no payment and no obligation: ${SITE_URL}/free-prototype
 - How do I start? Ask for a free website audit (${SITE_URL}/free-website-audit) or use the contact page (${SITE_URL}/contact).
 - Who owns the website? The client. Domain, hosting or platform accounts and the finished site are in the client's name.
 - Does Dandilo Digitals have local offices? No. It's a remote team that works with clients online and schedules calls in the client's time zone.
+- Does Dandilo Digitals build AI features? Yes: AI chat assistants that answer from your own content, smart search, document tools and automations inside a custom web app, using the OpenAI, Anthropic Claude or Google Gemini APIs. Custom development from ${priceOf("Custom Website Development")}: ${SITE_URL}/services/ai-web-development
+- Does Dandilo Digitals build web apps and mobile apps? Yes: SaaS products, portals, CRMs and dashboards (${SITE_URL}/services/web-app-development) and iOS and Android apps with React Native (${SITE_URL}/services/mobile-app-development).
+- Does Dandilo Digitals build Wix websites? Not any more. It builds on WordPress, Shopify, Squarespace and GoHighLevel, and in custom code, and can move a Wix site to one of those.
 - Does Dandilo Digitals look after websites after launch? Yes. The Care Plan, from ${priceOf("Care Plan")} a month, covers updates, backups, security monitoring and small content changes each month: ${SITE_URL}/services/website-maintenance
 - Does Dandilo Digitals work with businesses in my state or city? Yes. It works remotely with businesses anywhere and has dedicated pages for these US states: ${joinList(states)}; and these cities: ${joinList(cities)}. It does not claim local offices.
 - Which industries does Dandilo Digitals build websites for? Small businesses of all kinds, with dedicated pages for: ${joinList(industries)}.

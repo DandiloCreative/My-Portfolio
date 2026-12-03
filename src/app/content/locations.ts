@@ -11,7 +11,7 @@ export const locationPages: ContentPageData[] = [
     areaServed: ["United States"],
     title: "Small Business Web Design USA | Dandilo Digitals",
     description:
-      "Affordable web design for US small businesses. WordPress, Shopify and Wix Studio websites from $300, built to win calls, bookings and sales. Free website audit.",
+      "Affordable web design for US small businesses. WordPress, Shopify and custom-coded websites from $300, built to win calls, bookings and sales. Free website audit.",
     eyebrow: "United States",
     h1: "Small Business Web Design for Companies Across the USA",
     intro: [
@@ -22,7 +22,7 @@ export const locationPages: ContentPageData[] = [
       {
         heading: "What we build for US businesses",
         bullets: [
-          "Small business websites on WordPress or Wix Studio",
+          "Small business websites on WordPress or Squarespace",
           "Shopify and WooCommerce online stores with US payments, shipping and sales tax set up",
           "Website redesigns that keep your Google rankings",
           "Landing pages for Google Ads and Meta ads",
@@ -96,7 +96,7 @@ export const locationPages: ContentPageData[] = [
       {
         heading: "What we build for UK businesses",
         bullets: [
-          "Small business websites on WordPress or Wix Studio",
+          "Small business websites on WordPress or Squarespace",
           "Shopify and WooCommerce shops with UK payments, VAT and Royal Mail or courier delivery options",
           "Website redesigns that keep your Google rankings",
           "Landing pages for Google Ads and Meta adverts",
@@ -167,7 +167,7 @@ export const locationPages: ContentPageData[] = [
     areaServed: ["Canada"],
     title: "Small Business Web Design Canada | Dandilo Digitals",
     description:
-      "Affordable web design for Canadian small businesses. WordPress, Shopify and Wix Studio websites from about CA$415, built to win enquiries. Free website audit.",
+      "Affordable web design for Canadian small businesses. WordPress, Shopify and custom-coded websites from about CA$415, built to win enquiries. Free website audit.",
     eyebrow: "Canada",
     h1: "Affordable Web Design for Small Businesses in Canada",
     intro: [
@@ -178,7 +178,7 @@ export const locationPages: ContentPageData[] = [
       {
         heading: "What we build for Canadian businesses",
         bullets: [
-          "Small business websites on WordPress or Wix Studio",
+          "Small business websites on WordPress or Squarespace",
           "Shopify and WooCommerce stores with Canadian payments, GST/HST and Canada Post or courier shipping",
           "English and French (bilingual) websites",
           "Website redesigns that keep your Google rankings",
@@ -245,7 +245,7 @@ export const locationPages: ContentPageData[] = [
     areaServed: ["Europe"],
     title: "Small Business Web Design Europe | GDPR-Ready | Dandilo",
     description:
-      "Affordable web design for small businesses across Europe. GDPR-ready WordPress, Shopify and Wix Studio websites from about \u20ac260, multilingual options and a free audit.",
+      "Affordable web design for small businesses across Europe. GDPR-ready WordPress, Shopify and custom-coded websites from about \u20ac260, multilingual options and a free audit.",
     eyebrow: "Europe",
     h1: "Affordable Web Design for Small Businesses Across Europe",
     intro: [
@@ -256,7 +256,7 @@ export const locationPages: ContentPageData[] = [
       {
         heading: "What we build for European businesses",
         bullets: [
-          "Small business websites on WordPress or Wix Studio",
+          "Small business websites on WordPress or Squarespace",
           "Shopify and WooCommerce shops with euro pricing, EU VAT settings and European payment methods",
           "Multilingual websites: English plus other languages, using your own translations or a translator you choose",
           "Website redesigns that keep your Google rankings",
@@ -328,7 +328,7 @@ export const locationPages: ContentPageData[] = [
     areaServed: ["Worldwide"],
     title: "International Web Design for Small Businesses | Dandilo",
     description:
-      "Remote web design and development for small businesses worldwide. WordPress, Shopify, Wix Studio and custom websites from $300, priced in US dollars. Free website audit.",
+      "Remote web design and development for small businesses worldwide. WordPress, Shopify and custom websites from $300, priced in US dollars. Free website audit.",
     eyebrow: "Worldwide",
     h1: "Web Design and Development for Small Businesses Worldwide",
     intro: [
@@ -349,7 +349,7 @@ export const locationPages: ContentPageData[] = [
       {
         heading: "What we build",
         bullets: [
-          "Small business websites on WordPress, Wix Studio or Squarespace",
+          "Small business websites on WordPress or Squarespace",
           "Shopify and WooCommerce stores that can sell in several currencies and ship internationally",
           "Multilingual websites, with each language on its own pages so Google can show the right one",
           "Custom web apps built with React, Next.js and NestJS",

@@ -59,21 +59,21 @@ const mainPages: RouteInfo[] = [
     path: "/",
     title: "Web Design Company for Small Businesses | Dandilo Digitals",
     description:
-      "Web design company for small businesses in the US, UK, Canada, Europe and worldwide. WordPress, Shopify, Wix Studio and custom websites. Free audit.",
+      "AI web development, full stack web apps, mobile apps and websites for businesses in the US, UK, Canada, Europe and worldwide. WordPress, Shopify and custom code.",
     mainFaq: true,
   },
   {
     path: "/services",
     title: "Web Design & Development Services | Dandilo Digitals",
     description:
-      "Custom website design, website redesign, landing pages and ecommerce web design for small businesses. Fast, mobile-friendly sites built to bring in leads.",
+      "AI web development, full stack web app and mobile app development, custom websites, redesigns and ecommerce for small businesses and startups worldwide.",
     mainFaq: true,
   },
   {
     path: "/platforms",
-    title: "WordPress, Shopify, Wix, Squarespace & GoHighLevel | Dandilo",
+    title: "WordPress, Shopify, Squarespace & GoHighLevel | Dandilo",
     description:
-      "WordPress, Shopify, Wix Studio, Squarespace and GoHighLevel websites, plus full stack development with React, Next.js, NestJS, Laravel and Django.",
+      "WordPress, Shopify, Squarespace and GoHighLevel websites, plus full stack, AI and mobile app development with React, Next.js, NestJS, Laravel and Django.",
     mainFaq: false,
   },
   {
@@ -88,14 +88,14 @@ const mainPages: RouteInfo[] = [
     path: "/portfolio",
     title: "Web Design Portfolio & Projects | Dandilo Digitals",
     description:
-      "See recent website design and development projects on WordPress, Shopify, Wix Studio and custom code, from online stores to real estate websites.",
+      "See recent website design and development projects on WordPress, Shopify and custom code, from online stores to real estate websites.",
     mainFaq: false,
   },
   {
     path: "/reviews",
     title: "Client Reviews & Testimonials | Dandilo Digitals",
     description:
-      "Read what clients say about working with Dandilo Digitals on their WordPress, Shopify, Wix Studio and custom website projects.",
+      "Read what clients say about working with Dandilo Digitals on their WordPress, Shopify and custom website projects.",
     mainFaq: false,
   },
   {

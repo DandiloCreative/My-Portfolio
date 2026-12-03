@@ -13,7 +13,7 @@ export const cityPages: ContentPageData[] = [
     areaServedType: "City",
     title: "Web Design Agency for New York Small Businesses | Dandilo",
     description:
-      "Affordable web design for New York City small businesses: WordPress, Shopify and Wix Studio websites from $300, built for local search in all five boroughs.",
+      "Affordable web design for New York City small businesses: WordPress, Shopify and custom-coded websites from $300, built for local search in all five boroughs.",
     eyebrow: "New York City",
     h1: "Affordable Web Design for New York City Small Businesses",
     intro: [
@@ -96,7 +96,7 @@ export const cityPages: ContentPageData[] = [
     areaServedType: "City",
     title: "Web Design for Philadelphia Small Businesses | Dandilo",
     description:
-      "Affordable web design for Philadelphia small businesses: WordPress, Shopify and Wix Studio websites from $300, set up for local search across Philly and the suburbs.",
+      "Affordable web design for Philadelphia small businesses: WordPress, Shopify and custom-coded websites from $300, set up for local search across Philly and the suburbs.",
     eyebrow: "Philadelphia",
     h1: "Affordable Web Design for Philadelphia Small Businesses",
     intro: [
@@ -107,7 +107,7 @@ export const cityPages: ContentPageData[] = [
       {
         heading: "What we build for Philadelphia businesses",
         bullets: [
-          "Small business websites on WordPress or Wix Studio",
+          "Small business websites on WordPress or Squarespace",
           "Shopify and WooCommerce stores, with Pennsylvania and local sales tax set up for your accountant to confirm",
           "Pages for each service and each area you cover, from Philly neighborhoods to the Main Line and South Jersey",
           "Quote forms, online booking and click-to-call",
@@ -250,7 +250,7 @@ export const cityPages: ContentPageData[] = [
     areaServedType: "City",
     title: "Web Design for Toronto Small Businesses | Dandilo Digitals",
     description:
-      "Affordable web design for Toronto and GTA small businesses: WordPress, Shopify and Wix Studio websites from about CA$415, built with AODA accessibility in mind.",
+      "Affordable web design for Toronto and GTA small businesses: WordPress, Shopify and custom-coded websites from about CA$415, built with AODA accessibility in mind.",
     eyebrow: "Toronto & the GTA",
     h1: "Affordable Web Design for Toronto Small Businesses",
     intro: [
@@ -261,7 +261,7 @@ export const cityPages: ContentPageData[] = [
       {
         heading: "What we build for Toronto businesses",
         bullets: [
-          "Small business websites on WordPress or Wix Studio",
+          "Small business websites on WordPress or Squarespace",
           "Shopify and WooCommerce stores with HST and Canadian shipping set up",
           "Pages for each service and each area you cover, such as Toronto, Mississauga, Brampton, Vaughan or Markham",
           "English and French (bilingual) websites if you also sell to customers in Quebec",
@@ -404,7 +404,7 @@ export const cityPages: ContentPageData[] = [
     areaServedType: "City",
     title: "Web Design for Vancouver Small Businesses | Dandilo Digitals",
     description:
-      "Affordable web design for Vancouver and Lower Mainland small businesses: WordPress, Shopify and Wix Studio websites from about CA$415. Free website audit.",
+      "Affordable web design for Vancouver and Lower Mainland small businesses: WordPress, Shopify and custom-coded websites from about CA$415. Free website audit.",
     eyebrow: "Vancouver & the Lower Mainland",
     h1: "Affordable Web Design for Vancouver Small Businesses",
     intro: [
@@ -481,7 +481,7 @@ export const cityPages: ContentPageData[] = [
     areaServedType: "City",
     title: "Web Design Agency for London Small Businesses | Dandilo",
     description:
-      "Affordable web design for London small businesses: bespoke WordPress, Shopify and Wix Studio websites from about \u00a3235, with UK GDPR cookie consent built in.",
+      "Affordable web design for London small businesses: bespoke WordPress, Shopify and custom-coded websites from about \u00a3235, with UK GDPR cookie consent built in.",
     eyebrow: "London",
     h1: "Affordable Web Design for London Small Businesses",
     intro: [
@@ -492,7 +492,7 @@ export const cityPages: ContentPageData[] = [
       {
         heading: "What we build for London businesses",
         bullets: [
-          "Bespoke small business websites on WordPress or Wix Studio",
+          "Bespoke small business websites on WordPress or Squarespace",
           "Shopify and WooCommerce shops with VAT and UK shipping set up",
           "Pages for each service and each borough or area you cover",
           "Booking, enquiry and quote forms, plus click-to-call",
@@ -569,7 +569,7 @@ export const cityPages: ContentPageData[] = [
       {
         heading: "What we build for California businesses",
         bullets: [
-          "Small business websites on WordPress or Wix Studio",
+          "Small business websites on WordPress or Squarespace",
           "Shopify and WooCommerce stores with California sales tax set up for your accountant to confirm",
           "English and Spanish (bilingual) websites, using translations you provide or from a translator you choose",
           "Websites and landing pages for startups and tech companies",

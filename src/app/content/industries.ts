@@ -38,7 +38,7 @@ export const industryPages: ContentPageData[] = [
     faqs: [
       {
         q: "Which platform is best for a contractor website?",
-        a: "WordPress and Wix Studio both work well. WordPress is better if you want lots of service and area pages for SEO; Wix is simpler to manage yourself.",
+        a: "WordPress and Squarespace both work well. WordPress is better if you want lots of service and area pages for SEO; Squarespace is simpler to manage yourself.",
       },
       {
         q: "Can you add a quote request form?",
@@ -61,7 +61,7 @@ export const industryPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/blog/contractor-website-must-haves", "/services/small-business-web-design", "/services/wordpress-web-design", "/services/wix-web-designer"],
+    related: ["/blog/contractor-website-must-haves", "/services/small-business-web-design", "/services/wordpress-web-design", "/services/squarespace-web-design"],
   },
   {
     path: "/industries/real-estate-web-design",
@@ -103,7 +103,7 @@ export const industryPages: ContentPageData[] = [
       },
       {
         q: "Which platform is best for real estate websites?",
-        a: "WordPress and Wix Studio are both strong choices. WordPress offers more listing features; Wix Studio is easier to manage. We'll recommend the right fit.",
+        a: "WordPress and Squarespace are both strong choices. WordPress offers more listing features; Squarespace is easier to manage. We'll recommend the right fit.",
       },
       {
         q: "How much does a real estate website cost?",
@@ -122,7 +122,7 @@ export const industryPages: ContentPageData[] = [
         a: "Most real estate websites take 2 to 6 weeks, depending on the number of pages and how quickly your text and photos are ready.",
       },
     ],
-    related: ["/portfolio", "/services/wix-web-designer", "/services/wordpress-web-design"],
+    related: ["/portfolio", "/services/squarespace-web-design", "/services/wordpress-web-design"],
   },
   {
     path: "/industries/restaurant-web-design",
@@ -153,7 +153,7 @@ export const industryPages: ContentPageData[] = [
       {
         heading: "Easy to keep up to date",
         paragraphs: [
-          "Menus, prices and hours change. We build your site on a platform like Wix Studio or WordPress so you can update them yourself in minutes.",
+          "Menus, prices and hours change. We build your site on a platform like WordPress or Squarespace so you can update them yourself in minutes.",
         ],
       },
     ],
@@ -183,7 +183,7 @@ export const industryPages: ContentPageData[] = [
         a: "Most restaurant websites take 2 to 6 weeks, depending on the number of pages and how quickly your text and photos are ready.",
       },
     ],
-    related: ["/services/wix-web-designer", "/services/small-business-web-design", "/services/ecommerce-web-design"],
+    related: ["/services/squarespace-web-design", "/services/small-business-web-design", "/services/ecommerce-web-design"],
   },
   {
     path: "/industries/therapist-web-design",
@@ -284,7 +284,7 @@ export const industryPages: ContentPageData[] = [
     faqs: [
       {
         q: "Which platform is best for a law firm website?",
-        a: "WordPress is the most popular choice for law firms because it handles many practice area pages and a blog well. Wix Studio and Squarespace suit smaller practices that want to edit the site themselves.",
+        a: "WordPress is the most popular choice for law firms because it handles many practice area pages and a blog well. Squarespace suits smaller practices that want to edit the site themselves.",
       },
       {
         q: "How much does a law firm website cost?",
@@ -349,7 +349,7 @@ export const industryPages: ContentPageData[] = [
       },
       {
         q: "Which platform is best for a charity website?",
-        a: "WordPress and Wix Studio are both good choices. WordPress has more donation and event plugins; Wix Studio is easier for volunteers to update.",
+        a: "WordPress and Squarespace are both good choices. WordPress has more donation and event plugins; Squarespace is easier for volunteers to update.",
       },
       {
         q: "Can people donate on our website?",
@@ -368,7 +368,7 @@ export const industryPages: ContentPageData[] = [
         a: "Most nonprofit websites take 2 to 6 weeks, depending on the number of pages and how quickly your text and photos are ready.",
       },
     ],
-    related: ["/services/small-business-web-design", "/services/wix-web-designer", "/services/wordpress-web-design"],
+    related: ["/services/small-business-web-design", "/services/squarespace-web-design", "/services/wordpress-web-design"],
   },
   {
     path: "/industries/accountant-web-design",
@@ -414,7 +414,7 @@ export const industryPages: ContentPageData[] = [
       },
       {
         q: "Which platform is best for an accounting firm website?",
-        a: "WordPress is best if you want many service pages and a blog for SEO. Wix Studio suits smaller firms that want to edit the site themselves.",
+        a: "WordPress is best if you want many service pages and a blog for SEO. Squarespace suits smaller firms that want to edit the site themselves.",
       },
       {
         q: "Can you add a page for each service?",
@@ -494,7 +494,7 @@ export const industryPages: ContentPageData[] = [
       },
       {
         q: "Which platform is best for a cleaning business?",
-        a: "WordPress is best if you want many service pages and a blog for SEO. Wix Studio is a good choice if you want to edit the site yourself without help.",
+        a: "WordPress is best if you want many service pages and a blog for SEO. Squarespace is a good choice if you want to edit the site yourself without help.",
       },
       {
         q: "Will my website show up on Google?",

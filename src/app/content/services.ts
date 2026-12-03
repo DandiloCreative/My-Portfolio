@@ -2,12 +2,250 @@ import type { ContentPageData } from "./types";
 
 export const servicePages: ContentPageData[] = [
   {
+    path: "/services/ai-web-development",
+    kind: "service",
+    label: "AI Web Development",
+    title: "AI Web Development Services for Businesses | Dandilo Digitals",
+    description:
+      "AI web development for businesses worldwide: AI chat assistants on your own content, smart search, document tools and automations in a custom web app. From $2,500.",
+    eyebrow: "AI Web Development",
+    h1: "AI Web Development: Add Useful AI to Your Website or App",
+    intro: [
+      "In short: Dandilo Digitals builds AI features into websites and web apps, such as chat assistants that answer from your own content, smart search, document and email tools, and automations that save your team time. We connect trusted AI models (OpenAI, Anthropic Claude or Google Gemini) to a full stack app we build around your business. Custom development starts from $2,500, with a fixed quote, and you own the code.",
+      "AI is most useful when it does one clear job well, with your own information behind it and a person checking the results that matter. We start from the task you want to save time on, not from the technology.",
+    ],
+    sections: [
+      {
+        heading: "What can AI do on a business website or app?",
+        bullets: [
+          "AI chat assistant that answers customer questions from your own pages, prices and FAQs, and hands over to a person when it should",
+          "Smart search that understands what people mean, across your products, articles or help pages",
+          "Document and email tools that summarise, sort and pull details out of messages, forms and PDFs",
+          "Lead qualification and draft replies inside your CRM, sent only after your team approves them",
+          "Content helpers for product descriptions, listings or reports, with a person reviewing before anything goes live",
+          "Internal assistants that find answers in your team's documents and procedures",
+        ],
+      },
+      {
+        heading: "How do you build AI features?",
+        paragraphs: [
+          "We build a full stack web app (React or Next.js on the front, NestJS, Express.js, Laravel or Django on the back) and connect it to an AI model through its official API. For assistants that answer from your content, we index your own pages and documents so the answers stay grounded in your information rather than guesses.",
+          "Every feature includes limits and checks: what the AI may and may not answer, a clear route to a person, logging so you can review what it said, and spending caps so API costs stay predictable.",
+        ],
+      },
+      {
+        heading: "Is my data safe with AI?",
+        paragraphs: [
+          "We send the AI model only the information a task needs, keep your data in your own database and accounts, and use business API settings that don't use your data to train public models. For European and UK businesses we plan for GDPR from the start. We'll explain where your data goes before anything is built.",
+        ],
+      },
+      {
+        heading: "What does AI web development cost?",
+        paragraphs: [
+          "Custom development starts from $2,500. A focused AI feature, such as an assistant on your website or a document tool, is usually the quickest kind of build; larger AI products are delivered in phases. AI model usage is billed by the provider in your name, usually by how much it's used, and we estimate it with you before launch.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can you add an AI chatbot to my existing website?",
+        a: "Usually, yes. We can add an AI assistant that answers from your own content to most websites, including WordPress, Shopify and custom-coded sites, with a clear way for visitors to reach a person.",
+      },
+      {
+        q: "Which AI models do you use?",
+        a: "We work with the official APIs from OpenAI, Anthropic (Claude) and Google (Gemini), and choose based on the task, quality and running cost.",
+      },
+      {
+        q: "Will the AI make things up?",
+        a: "Any AI model can get things wrong, so we ground answers in your own content, limit what it can answer, show sources where useful and keep a person in the loop for anything important.",
+      },
+      {
+        q: "How much does it cost to run AI features each month?",
+        a: "It depends on how much they're used. Most small business features cost a modest amount in API fees, billed by the provider in your name, and we set spending limits so there are no surprises.",
+      },
+      {
+        q: "Do I own the AI app you build?",
+        a: "Yes. The code, the database and the accounts are yours, and you can change AI providers later without rebuilding everything.",
+      },
+      {
+        q: "Do you work with businesses outside the US?",
+        a: "Yes. We're a remote full stack team working with businesses in the US, UK, Canada, Europe and worldwide.",
+      },
+    ],
+    related: ["/services/web-app-development", "/services/full-stack-web-development", "/services/custom-crm-development", "/blog/custom-web-app-cost", "/pricing"],
+  },
+  {
+    path: "/services/web-app-development",
+    kind: "service",
+    label: "Web App Development",
+    title: "Custom Web App Development for Small Businesses | Dandilo Digitals",
+    description:
+      "Custom web app development: SaaS products, customer portals, booking systems, CRMs and dashboards, built full stack with React, Next.js and NestJS. From $2,500.",
+    eyebrow: "Web App Development",
+    h1: "Custom Web App Development, Built Full Stack",
+    intro: [
+      "In short: Dandilo Digitals designs and builds custom web apps for small businesses and startups worldwide: SaaS products, customer portals, booking systems, CRMs and internal dashboards. We handle the whole stack, from the screens people use to the database and integrations behind them. Custom development starts from $2,500 with a fixed quote, and you own the code.",
+      "A web app is a website people log in to and get things done in. If you're running your business on spreadsheets and several tools that don't talk to each other, or you have a product idea to launch, a custom web app puts it in one place.",
+    ],
+    sections: [
+      {
+        heading: "What web apps do you build?",
+        bullets: [
+          "SaaS products and first versions (MVPs) with sign-up, subscriptions and an admin area",
+          "Customer portals where clients log in to see orders, documents, bookings or progress",
+          "Booking and scheduling systems with reminders and payments",
+          "Custom CRMs connected to your website, with leads, inbox and follow-ups",
+          "Internal tools and dashboards that replace spreadsheets and manual reports",
+          "AI features such as assistants, smart search and document tools",
+        ],
+      },
+      {
+        heading: "Which technology do you use?",
+        paragraphs: [
+          "We build with React, Next.js and TypeScript on the front end; NestJS, Express.js, Laravel or Django on the back end; PostgreSQL or MySQL for data; and Tailwind CSS for the design. We pick the stack that suits your project and any systems you already use, and the same back end can later power a mobile app.",
+        ],
+      },
+      {
+        heading: "How much does a web app cost and how long does it take?",
+        paragraphs: [
+          "Custom development starts from $2,500. A simple tool usually takes about 4 to 8 weeks, a portal or CRM about 6 to 12 weeks, and a full SaaS product about 3 to 6 months, delivered in phases so you can start using it sooner. Every phase has a fixed quote before work starts.",
+        ],
+      },
+      {
+        heading: "Example: our own agency CRM",
+        paragraphs: [
+          "We run Dandilo Digitals on a web app we built ourselves: every website enquiry becomes a lead, a contact and an inbox conversation automatically, with alerts, automatic replies, visitor analytics, team roles and monthly reports. It's built with React, TypeScript, NestJS, Prisma and PostgreSQL.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What's the difference between a website and a web app?",
+        a: "A website mainly shows information and collects enquiries. A web app lets people log in and do things: book, order, manage data or use your service. That extra logic is why apps take longer and cost more.",
+      },
+      {
+        q: "How much does a custom web app cost?",
+        a: "Custom development with Dandilo Digitals starts from $2,500. The price depends on the screens, user types and integrations you need, and you get a fixed quote before work starts.",
+      },
+      {
+        q: "Can you build an MVP for my startup?",
+        a: "Yes. We help you choose the smallest version worth launching, build it full stack and plan the next phases once real users are on it.",
+      },
+      {
+        q: "Can the web app also work as a mobile app?",
+        a: "Yes. We can make it installable on phones as a progressive web app, or build iOS and Android apps that use the same back end.",
+      },
+      {
+        q: "Who owns the code?",
+        a: "You do. The code, the database and the hosting accounts are in your name, with documentation so any developer can continue the work.",
+      },
+      {
+        q: "Do you look after the app after launch?",
+        a: "Yes. Our Care Plan starts from $99 a month for updates, backups, security monitoring and small changes, and new features are quoted as you need them.",
+      },
+    ],
+    related: ["/services/ai-web-development", "/services/mobile-app-development", "/services/custom-crm-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app"],
+  },
+  {
+    path: "/services/mobile-app-development",
+    kind: "service",
+    label: "Mobile App Development",
+    title: "Mobile App Development for iOS and Android | Dandilo Digitals",
+    description:
+      "Mobile app design and development for iOS and Android from one codebase with React Native, plus the back end, admin dashboard and app store launch.",
+    eyebrow: "Mobile App Development",
+    h1: "Mobile App Design and Development for iOS and Android",
+    intro: [
+      "In short: Dandilo Digitals designs and builds mobile apps for iOS and Android from one codebase using React Native, together with the back end, the admin dashboard and the app store launch. You see and approve the app design before we build it, you get a fixed quote, and you own the code.",
+      "Because we're a full stack team, your app, your website and your back office can share one back end and one database, so bookings, orders and customers stay in sync everywhere.",
+    ],
+    gallery: [
+      {
+        src: "/work/app-design-travel.webp",
+        small: "/work/app-design-travel-600.webp",
+        alt: "Travel booking app design: welcome screen and destination search with popular destinations",
+        caption: "Travel booking app design: onboarding, destination search, categories and saved trips.",
+        width: 1000,
+        height: 914,
+      },
+      {
+        src: "/work/app-design-car-rental.webp",
+        small: "/work/app-design-car-rental-600.webp",
+        alt: "Luxury car rental app design: welcome screen and nearby cars with daily prices",
+        caption: "Luxury car rental app design: sign-in, nearby cars with daily prices, filters and bookings.",
+        width: 1000,
+        height: 1250,
+      },
+    ],
+    sections: [
+      {
+        heading: "What mobile apps do you build?",
+        bullets: [
+          "Booking and rental apps with search, availability, payments and reminders",
+          "Customer apps for your business: orders, loyalty, account and notifications",
+          "Marketplace and listing apps with profiles, reviews and messaging",
+          "Field and staff apps for jobs, checklists, photos and signatures",
+          "Companion apps for an existing web app or SaaS product",
+        ],
+      },
+      {
+        heading: "Which technology do you use for mobile apps?",
+        paragraphs: [
+          "We build with React Native and TypeScript, so one codebase runs on both iOS and Android. The back end uses NestJS, Express.js, Laravel or Django with a PostgreSQL or MySQL database, and the same back end can serve your website and an admin dashboard. If an installable web app (PWA) is enough for your users, we'll tell you, because it costs less.",
+        ],
+      },
+      {
+        heading: "From design to the app stores",
+        bullets: [
+          "Design: screens and flows designed and approved before any code is written",
+          "Build: regular test builds on your own phone, so you see progress as it happens",
+          "Back end and admin: the server, database and dashboard your team uses to run the app",
+          "Launch: help with App Store and Google Play listings, screenshots and review",
+          "Support: updates for new iOS and Android versions, fixes and new features",
+        ],
+      },
+      {
+        heading: "How much does a mobile app cost?",
+        paragraphs: [
+          "Every app gets a fixed quote once we've agreed the screens and features, and larger apps are built in phases so you can launch a first version sooner. Apple and Google charge their own developer account fees, which are paid in your name.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do you build apps for both iPhone and Android?",
+        a: "Yes. We use React Native, so one codebase runs on iOS and Android, which keeps the cost lower than building two separate apps.",
+      },
+      {
+        q: "Can you design the app as well as build it?",
+        a: "Yes. We design the screens and flows first, and you approve the design before development starts.",
+      },
+      {
+        q: "Do I need a website as well as an app?",
+        a: "Usually, yes: people find you on Google and then download the app. We can build both on the same back end so customers, bookings and orders stay in sync.",
+      },
+      {
+        q: "Will you publish the app to the App Store and Google Play?",
+        a: "Yes. We prepare the builds, listings and screenshots and guide the review process. The developer accounts are in your name, so you own the app listings.",
+      },
+      {
+        q: "Who owns the app?",
+        a: "You do. The code, the back end, the database and the store accounts are yours.",
+      },
+      {
+        q: "Do you work with businesses outside the US?",
+        a: "Yes. We're a remote team working with businesses in the US, UK, Canada, Europe and worldwide.",
+      },
+    ],
+    related: ["/services/web-app-development", "/services/ai-web-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/pricing"],
+  },
+  {
     path: "/services/small-business-web-design",
     kind: "service",
     label: "Small Business Web Design",
     title: "Small Business Web Design From $300 | Dandilo Digitals",
     description:
-      "Small business websites from $300 that bring in calls, bookings and sales. Fast, mobile-friendly sites on WordPress, Shopify, Wix Studio or custom code.",
+      "Small business websites from $300 that bring in calls, bookings and sales. Fast, mobile-friendly sites on WordPress, Shopify or custom code.",
     eyebrow: "Small Business Web Design",
     h1: "Small Business Web Design That Brings In Customers",
     intro: [
@@ -31,7 +269,7 @@ export const servicePages: ContentPageData[] = [
       {
         heading: "Built on the platform that suits your business",
         paragraphs: [
-          "We build on WordPress, Shopify, Wix Studio and custom code (React and Next.js). WordPress is a great fit if you want flexibility and plan to publish content. Shopify is the best choice if you sell products online. Wix Studio suits businesses that want a polished site they can easily manage themselves. If you need something no template can do, we build it custom.",
+          "We build on WordPress, Shopify and custom code (React, Next.js and full stack web apps). WordPress is a great fit if you want flexibility and plan to publish content. Shopify is the best choice if you sell products online. Squarespace suits businesses that want a polished site they can easily manage themselves. If you need something no template can do, we build it custom.",
           "Not sure which one is right? We'll recommend the best fit during your free website audit, based on your goals and budget, not on what's easiest for us.",
         ],
       },
@@ -104,7 +342,7 @@ export const servicePages: ContentPageData[] = [
         heading: "Is WordPress right for your business?",
         paragraphs: [
           "WordPress is a strong choice if you want full control over your website, plan to publish regular content like blog posts or case studies, or need features that other builders can't handle. It's also a good fit if SEO is a big part of how you want to get customers.",
-          "If you mainly sell products, Shopify may be simpler. If you want the easiest possible editing with no maintenance, Wix Studio may suit you better. We'll give you an honest recommendation.",
+          "If you mainly sell products, Shopify may be simpler. If you want the easiest possible editing with no maintenance, Squarespace may suit you better. We'll give you an honest recommendation.",
         ],
       },
       {
@@ -209,74 +447,6 @@ export const servicePages: ContentPageData[] = [
     related: ["/blog/shopify-website-cost", "/services/ecommerce-web-design", "/blog/shopify-vs-woocommerce", "/blog/is-shopify-worth-it", "/portfolio"],
   },
   {
-    path: "/services/wix-web-designer",
-    kind: "service",
-    label: "Wix Web Designer",
-    title: "Wix Web Designer for Small Businesses From $300 | Dandilo",
-    description:
-      "Hire a Wix web designer from $300 for a polished Wix Studio website that's easy to manage. Custom Wix design, redesigns and Velo features for small businesses.",
-    eyebrow: "Wix Studio Web Design",
-    h1: "Wix Web Designer for Small Businesses",
-    intro: [
-      "Wix is a great platform if you want a professional website that's easy to update yourself, with hosting and security taken care of. But building a Wix site that looks custom, loads fast and actually brings in customers takes design experience.",
-      "As Wix Studio web designers, we build polished, mobile-friendly Wix websites that look nothing like a template and are simple for you to manage after launch.",
-    ],
-    sections: [
-      {
-        heading: "Our Wix web design services",
-        bullets: [
-          "Custom Wix Studio website design",
-          "Redesigns of existing Wix websites",
-          "Wix online stores and booking setups",
-          "Custom features with Velo (Wix's coding platform), such as dynamic pages and databases",
-          "Mobile layout fine-tuning so your site looks right on every phone",
-          "SEO setup: page titles, descriptions, headings and image alt text",
-          "Training so you can make edits yourself",
-        ],
-      },
-      {
-        heading: "Why choose Wix Studio?",
-        paragraphs: [
-          "Wix Studio gives you design freedom without the upkeep of a self-hosted website. There are no plugins to update and no server to manage. It's a good fit for service businesses, portfolios, restaurants, salons and local businesses that want a beautiful site they can edit with confidence.",
-          "If you need advanced features or plan to scale a large online store, WordPress or Shopify might suit you better, and we'll tell you honestly.",
-        ],
-      },
-      {
-        heading: "Already have a Wix site that isn't working?",
-        paragraphs: [
-          "Many Wix sites are built quickly from a template and never updated. We can redesign your existing site, improve the mobile layout, speed it up and rewrite key pages so visitors understand what you do and how to contact you.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        q: "How much does a Wix web designer cost?",
-        a: "Our Wix Studio websites start from $300 for a starter site and $899 for a full business website. Your Wix plan is paid to Wix separately.",
-      },
-      {
-        q: "Is Wix good for SEO?",
-        a: "Yes. Wix has solid built-in SEO tools. What matters most is setting up page titles, descriptions, headings and content properly, which we do for every site.",
-      },
-      {
-        q: "Can you redesign my current Wix website?",
-        a: "Yes. We can redesign your existing Wix site without starting from scratch, or rebuild it in Wix Studio for more design control.",
-      },
-      {
-        q: "Will I be able to edit my Wix site after launch?",
-        a: "Yes. That's one of Wix's biggest strengths. We'll show you how to update text, images and pages yourself.",
-      },
-      {
-        q: "What's the difference between Wix and Wix Studio?",
-        a: "Wix Studio is Wix's platform for professional designers. It gives more control over layouts on every screen size, which is why we build on it. You still edit your site with the easy Wix editor.",
-      },
-      {
-        q: "How long does a Wix website take?",
-        a: "A starter Wix site usually takes about 1 to 2 weeks and a full business website about 2 to 4 weeks, depending on the number of pages and how quickly your text and photos are ready.",
-      },
-    ],
-    related: ["/blog/wix-studio-vs-wix", "/blog/website-builder-vs-web-designer", "/blog/wix-vs-wordpress-vs-shopify"],
-  },
-  {
     path: "/services/ecommerce-web-design",
     kind: "service",
     label: "Ecommerce Web Design",
@@ -288,7 +458,7 @@ export const servicePages: ContentPageData[] = [
     intro: [
       "In short: Dandilo Digitals builds online stores on Shopify, WooCommerce and Wix from $1,250 (Online Store), with a fixed quote and a design you approve before we build.",
       "An online store has one job: make it easy for people to find what they want and buy it. Confusing navigation, slow pages or a complicated checkout cost you sales every day.",
-      "We design and build ecommerce websites on Shopify, WordPress (WooCommerce) and Wix that are easy to shop, look trustworthy and work beautifully on phones.",
+      "We design and build ecommerce websites on Shopify and WordPress (WooCommerce) that are easy to shop, look trustworthy and work beautifully on phones.",
     ],
     sections: [
       {
@@ -452,7 +622,7 @@ export const servicePages: ContentPageData[] = [
     faqs: [
       {
         q: "Can the landing page be added to my existing website?",
-        a: "Yes. We can build landing pages on your current platform (WordPress, Shopify or Wix) or as a standalone page.",
+        a: "Yes. We can build landing pages on your current platform (WordPress, Shopify or Squarespace) or as a standalone page.",
       },
       {
         q: "Do you set up tracking for ads?",
@@ -545,7 +715,7 @@ export const servicePages: ContentPageData[] = [
         a: "Both are easy to edit and suit small businesses. Squarespace is known for polished, simple designs, while Wix offers more apps and layout freedom. We work with both and will recommend the better fit.",
       },
     ],
-    related: ["/services/wix-web-designer", "/services/website-redesign", "/blog/wix-vs-wordpress-vs-shopify"],
+    related: ["/services/small-business-web-design", "/services/website-redesign", "/blog/wix-vs-wordpress-vs-shopify"],
   },
   {
     path: "/services/gohighlevel-website-design",
@@ -577,7 +747,7 @@ export const servicePages: ContentPageData[] = [
         heading: "Who GoHighLevel is for",
         paragraphs: [
           "GoHighLevel is ideal for service businesses that live on leads: contractors, med spas, dentists, coaches, real estate agents and marketing agencies. If you run ads and need every lead followed up fast, it's a strong choice.",
-          "If you mainly need a beautiful brochure website, WordPress, Wix Studio or Squarespace may be simpler. We'll recommend the best fit.",
+          "If you mainly need a beautiful brochure website, WordPress or Squarespace may be simpler. We'll recommend the best fit.",
         ],
       },
     ],
@@ -615,7 +785,7 @@ export const servicePages: ContentPageData[] = [
     label: "Website Maintenance & Care Plans",
     title: "Website Maintenance Packages From $99/Month | Dandilo Digitals",
     description:
-      "Website maintenance from $99 a month: updates, backups, security monitoring, speed checks and small changes for WordPress, Shopify, Wix and custom sites.",
+      "Website maintenance from $99 a month: updates, backups, security monitoring, speed checks and small changes for WordPress, Shopify, Squarespace and custom sites.",
     eyebrow: "Website Maintenance",
     h1: "Website Maintenance and Care Plans for Small Businesses",
     intro: [
@@ -638,7 +808,7 @@ export const servicePages: ContentPageData[] = [
       {
         heading: "Platforms we maintain",
         paragraphs: [
-          "We look after WordPress and WooCommerce, Shopify, Wix Studio, Squarespace, GoHighLevel and custom-coded websites (React, Next.js, Laravel and more), including sites we didn't build. We start with a quick health check and fix anything urgent.",
+          "We look after WordPress and WooCommerce, Shopify, Squarespace, GoHighLevel and custom-coded websites (React, Next.js, Laravel and more), including sites we didn't build. We start with a quick health check and fix anything urgent.",
         ],
       },
       {
@@ -670,7 +840,7 @@ export const servicePages: ContentPageData[] = [
       },
       {
         q: "Which platforms do you maintain?",
-        a: "WordPress and WooCommerce, Shopify, Wix Studio, Squarespace, GoHighLevel and custom-coded websites built with React, Next.js, Laravel and more.",
+        a: "WordPress and WooCommerce, Shopify, Squarespace, GoHighLevel and custom-coded websites built with React, Next.js, Laravel and more.",
       },
       {
         q: "What happens first when I sign up?",
@@ -693,7 +863,7 @@ export const servicePages: ContentPageData[] = [
     label: "Bespoke & Custom Web Design",
     title: "Bespoke Web Design From $899 | Custom Websites | Dandilo",
     description:
-      "Bespoke web design from $899, built around your brand and customers, not a template. Custom websites on WordPress, Shopify, Wix Studio or fully custom code.",
+      "Bespoke web design from $899, built around your brand and customers, not a template. Custom websites on WordPress, Shopify or fully custom code.",
     eyebrow: "Bespoke Web Design",
     h1: "Bespoke, Custom Web Design Built Around Your Business",
     intro: [
@@ -708,7 +878,7 @@ export const servicePages: ContentPageData[] = [
           "Page structure and copy planned around what your customers need to know",
           "Layouts designed for mobile first, then desktop",
           "Custom features where you need them: booking, quotes, calculators, portals",
-          "Built on the right platform for you: WordPress, Shopify, Wix Studio, Squarespace or custom code",
+          "Built on the right platform for you: WordPress, Shopify, Squarespace or custom code",
         ],
       },
       {
@@ -747,7 +917,7 @@ export const servicePages: ContentPageData[] = [
       },
       {
         q: "Which platform will my bespoke website be built on?",
-        a: "It depends on what you need. We build bespoke designs on WordPress, Shopify and Wix Studio, or in custom code when you need features those platforms can't handle well. We'll explain our recommendation.",
+        a: "It depends on what you need. We build bespoke designs on WordPress and Shopify, or in custom code when you need features those platforms can't handle well. We'll explain our recommendation.",
       },
       {
         q: "Will I own my bespoke website?",

@@ -51,7 +51,7 @@ const platformLogos = [
   { name: "WordPress", color: "#21759B", position: "top-[10%] left-0 sm:left-[5%] md:-left-[10%]" },
   { name: "Full Stack Developer", color: "#38bdf8", position: "top-[20%] right-0 sm:right-[5%] md:-right-[15%]" },
   { name: "Shopify", color: "#FFFFFF", position: "bottom-[20%] left-0 sm:left-[5%] md:-left-[15%]" },
-  { name: "Wix", color: "#0C6EFC", position: "bottom-[10%] right-0 sm:right-[5%] md:-right-[10%]" },
+  { name: "AI Web Apps", color: "#22d3ee", position: "bottom-[10%] right-0 sm:right-[5%] md:-right-[10%]" },
 ];
 
 export function Hero() {
