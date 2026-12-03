@@ -4,8 +4,8 @@
   "date": "2026-11-18"
  },
  "/blog": {
-  "hash": "3fc4d687ea0f8be0",
-  "date": "2026-12-02"
+  "hash": "9b26287b2dd25b6a",
+  "date": "2026-12-03"
  },
  "/blog/auto-repair-shop-website-must-haves": {
   "hash": "8649fc56ea9630f9",
@@ -18,6 +18,10 @@
  "/blog/choose-tech-stack-nextjs-laravel-django-nestjs": {
   "hash": "0501738854868668",
   "date": "2026-11-19"
+ },
+ "/blog/cleaning-business-website-must-haves": {
+  "hash": "e12ac784f3950ed0",
+  "date": "2026-12-02"
  },
  "/blog/contractor-website-must-haves": {
   "hash": "84435da0f5f5db03",
@@ -196,8 +200,8 @@
   "date": "2026-12-02"
  },
  "/industries/cleaning-company-web-design": {
-  "hash": "bfface4678e07608",
-  "date": "2026-12-02"
+  "hash": "07f15d4df633ef5b",
+  "date": "2026-12-03"
  },
  "/industries/contractor-web-design": {
   "hash": "00638860a1b97eab",
@@ -228,8 +232,8 @@
   "date": "2026-12-02"
  },
  "/platforms": {
-  "hash": "28fcf899802e01da",
-  "date": "2026-12-02"
+  "hash": "d850b8d200b4d69b",
+  "date": "2026-12-03"
  },
  "/portfolio": {
   "hash": "53a0df698758ef39",
@@ -248,8 +252,8 @@
   "date": "2026-11-14"
  },
  "/services": {
-  "hash": "ad677f618ec93573",
-  "date": "2026-12-02"
+  "hash": "c893b3df4589c74f",
+  "date": "2026-12-03"
  },
  "/services/backend-development": {
   "hash": "0acc3237fac7806b",
@@ -276,8 +280,8 @@
   "date": "2026-11-26"
  },
  "/services/enterprise-web-development": {
-  "hash": "ac882d2905ca956e",
-  "date": "2026-12-02"
+  "hash": "0e2211e784f11240",
+  "date": "2026-12-03"
  },
  "/services/expressjs-development": {
   "hash": "04a9c6a040d011d4",
@@ -288,8 +292,8 @@
   "date": "2026-11-20"
  },
  "/services/full-stack-web-development": {
-  "hash": "76cc6f36398a2d43",
-  "date": "2026-12-02"
+  "hash": "6e8b57ab08a45eb9",
+  "date": "2026-12-03"
  },
  "/services/gohighlevel-website-design": {
   "hash": "35d7b76eddacd141",
@@ -399,6 +403,10 @@
   "hash": "058387706b837f92",
   "date": "2026-11-23"
  },
+ "/web-design-maryland": {
+  "hash": "88e7c66a90f803bc",
+  "date": "2026-12-03"
+ },
  "/web-design-massachusetts": {
   "hash": "c281275edd1c1fb4",
   "date": "2026-11-30"
@@ -444,8 +452,8 @@
   "date": "2026-11-23"
  },
  "/web-design-usa": {
-  "hash": "8fc08e7bb77a7c82",
-  "date": "2026-12-02"
+  "hash": "706d0b1d049961a3",
+  "date": "2026-12-03"
  },
  "/web-design-vancouver": {
   "hash": "c6bfbe3859b27398",

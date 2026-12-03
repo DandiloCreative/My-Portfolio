@@ -99,7 +99,7 @@ export const devPages: ContentPageData[] = [
         a: "Yes. The code, the database and the hosting accounts are yours, and we hand over documentation so any developer can continue the work.",
       },
     ],
-    related: [...STACK_LINKS, "/services/custom-crm-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/web-designer-vs-web-developer", "/pricing"],
+    related: [...STACK_LINKS, "/services/custom-crm-development", "/blog/custom-web-app-cost", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/web-designer-vs-web-developer", "/pricing"],
   },
   {
     path: "/services/frontend-development",
@@ -547,7 +547,7 @@ export const devPages: ContentPageData[] = [
         a: "A focused portal or internal tool often takes 6 to 12 weeks. Larger systems are delivered in phases, so you start using the first parts sooner.",
       },
     ],
-    related: ["/services/custom-crm-development", "/services/full-stack-web-development", "/services/nextjs-development", "/services/nestjs-development", "/services/laravel-development", "/services/django-development", "/pricing"],
+    related: ["/services/custom-crm-development", "/services/full-stack-web-development", "/services/nextjs-development", "/services/nestjs-development", "/services/laravel-development", "/services/django-development", "/blog/custom-web-app-cost", "/pricing"],
   },
   {
     path: "/services/custom-crm-development",

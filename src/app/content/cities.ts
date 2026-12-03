@@ -1761,4 +1761,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
   },
+  {
+    path: "/web-design-maryland",
+    kind: "service",
+    label: "Web Design in Maryland",
+    areaServed: ["Maryland"],
+    areaServedType: "State",
+    title: "Web Design for Maryland Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Maryland small businesses in Baltimore, Bethesda, Annapolis and Frederick, from biotech and healthcare to Chesapeake seafood. From $300.",
+    eyebrow: "Maryland",
+    h1: "Affordable Web Design for Maryland Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Maryland small businesses from $300, working remotely and scheduling calls in Eastern time. You see and approve a design before we build, and you own the finished site.",
+      "Maryland small businesses include biotech and health-services firms along the I-270 corridor and around Baltimore, government contractors and cybersecurity firms near Fort Meade and Washington, DC, professional and financial services, Chesapeake Bay seafood and watermen, Eastern Shore farms, and tourism and rental businesses in Ocean City, Annapolis and Deep Creek Lake. We design and build websites for businesses across Maryland, including Baltimore, Bethesda, Rockville, Annapolis, Frederick, Columbia and Silver Spring. We're a remote team, not a local studio, so you don't pay for a downtown office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Maryland businesses",
+        bullets: [
+          "Biotech, clinic, dental and wellness websites with clear service pages and online booking",
+          "Government-contractor and professional services websites that explain capabilities, certifications and how to get in touch",
+          "Trades and home services websites with quote forms, service areas and your licence details shown clearly",
+          "Seafood, restaurant, farm-market and brewery websites with menus, seasonal items, events and online ordering",
+          "Rental, marina and attraction websites for Ocean City, the Bay and western Maryland, with galleries and direct booking",
+          "Online stores for Maryland makers and retailers, built on Shopify or WooCommerce",
+          "Accountant, lawyer and adviser websites that build trust before the first call",
+        ],
+      },
+      {
+        heading: "Contractors and professional firms near Washington, DC",
+        paragraphs: [
+          "Many Maryland firms sell to government agencies and larger contractors. Buyers in that world check a website quickly and carefully, so the site should say plainly what you do, who you serve and how to contact you, with any certifications or contract vehicles you hold shown accurately.",
+          "We build clear capability pages, short contact forms and fast, accessible pages. We only publish facts you give us, and we never add claims about clients or results you can't back up.",
+        ],
+      },
+      {
+        heading: "Visitor and seasonal businesses",
+        paragraphs: [
+          "Ocean City, Annapolis, the Chesapeake Bay and Deep Creek Lake bring visitors who search on their phones, often while travelling. A website for a rental, charter, restaurant or attraction should load fast, show rates and hours clearly, and let guests book or enquire in a few taps.",
+          "We build the pages visitors search for, such as rooms or rentals, things to do nearby, getting there and FAQs. We can't give legal advice on short-term rental or licensing rules, which differ by county and town, so check local requirements before you list.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Maryland has a data breach notification law and a consumer privacy law, the Maryland Online Data Privacy Act, whose thresholds are based on how many Maryland residents' personal data a business handles. Whether it applies to you depends on your size and the data you collect, so ask your lawyer.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, send enquiries securely to your email or CRM, use https everywhere, and keep logins, updates and backups in order. We can't give legal advice, so check with a professional before relying on any rule.",
+        ],
+      },
+      {
+        heading: "Selling online from Maryland",
+        paragraphs: [
+          "Maryland charges a single statewide sales tax and does not add separate local sales taxes, but some items are taxed differently, so an online store still needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Home improvement licences on your website",
+        paragraphs: [
+          "Maryland licenses home improvement contractors through the Maryland Home Improvement Commission, and other trades such as electricians and plumbers have their own licensing. Which rules apply depends on your trade and the work you do, and advertising rules can include showing your licence number.",
+          "We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also includes a clear privacy policy and follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Maryland?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Baltimore, Annapolis or Bethesda?",
+        a: "No. We're a remote team and work with Maryland businesses online, with calls scheduled to suit Eastern time.",
+      },
+      {
+        q: "Can you build a website for a government contractor or professional firm?",
+        a: "Yes. We build clear capability pages, short contact forms and fast, accessible pages. We only show certifications and details you give us. Contract and procurement rules are a question for your own advisers.",
+      },
+      {
+        q: "Can you build a booking website for a rental, charter or attraction?",
+        a: "Yes. We build rental and attraction websites with photo galleries, rates, availability and a booking or enquiry form. Short-term rental rules differ by county and town, so check local requirements, as we can't give legal advice.",
+      },
+      {
+        q: "Can you show my licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
+  },
 ];
