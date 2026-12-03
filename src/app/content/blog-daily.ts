@@ -4,6 +4,122 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/real-estate-agent-website-must-haves",
+    kind: "blog",
+    label: "Real Estate Agent Website Checklist",
+    title: "What a Real Estate Agent Website Needs (Checklist)",
+    description:
+      "Real estate agent or small brokerage? A plain checklist of what your website needs so local buyers and sellers trust you, call you and book a conversation.",
+    eyebrow: "Checklist",
+    h1: "What a Real Estate Agent Website Needs to Win Buyers and Sellers",
+    date: "2026-12-03",
+    readMinutes: 6,
+    intro: [
+      "In short: a real estate agent website works when a buyer or seller can see who you are, which area you know, how you help and how to reach you, all within a few seconds on their phone. Most people judge an agent by the website before they ever pick up the phone.",
+      "Many agents rely on a brokerage profile page or social media, and then wonder why leads go to someone else. A website you own is the one place where you control the message, the reviews and the next step. This checklist covers what to put on it.",
+    ],
+    sections: [
+      {
+        heading: "What should my homepage say first?",
+        paragraphs: [
+          "Say who you help and where, in one plain line. For example: \"Helping first-time buyers and sellers in Bristol.\" Put a call button and a \"Talk to me\" button beside it.",
+          "Add a clear photo of you. People hire a person, and a real, friendly photo does more than a stock image of a house.",
+        ],
+      },
+      {
+        heading: "How do I show that I know my area?",
+        paragraphs: [
+          "Local knowledge is what buyers and sellers are paying for. Show it with pages about the neighbourhoods or towns you work in.",
+        ],
+        bullets: [
+          "Write a short page for each main area: what it is like, the type of homes, schools and transport nearby.",
+          "Only use facts you can stand behind, and say where figures come from.",
+          "Mention the areas you do not cover, so visitors do not waste time.",
+          "Update these pages at least once a year.",
+        ],
+      },
+      {
+        heading: "What should I offer buyers?",
+        paragraphs: [
+          "Buyers want to know how you will make a stressful process simpler. Explain your steps in plain English: first chat, search, viewings, offers, closing or completion.",
+          "A simple guide for first-time buyers, or a short page on what to prepare before talking to an agent, gives visitors a reason to contact you early.",
+        ],
+      },
+      {
+        heading: "What should I offer sellers?",
+        paragraphs: [
+          "Sellers want proof you can sell their home. Show how you price, market and communicate, and what happens after they call you.",
+        ],
+        bullets: [
+          "Explain how you work out a price, without promising a figure.",
+          "Show how you market a home: photos, listing sites, open houses.",
+          "Offer a clear next step, such as a free valuation or a home value chat.",
+          "Show homes you have sold only if you have permission to share them.",
+        ],
+      },
+      {
+        heading: "What about listings and property search?",
+        paragraphs: [
+          "Listings are the part agents worry about most. Many agents link to their brokerage or MLS feed, and some use a search widget. Either can work, but check that the widget loads fast and looks right on a phone.",
+          "If you have a few current listings, a simple page with good photos, the price, key details and a contact button is often enough. Rules on how listings and fair housing wording must be shown differ by country and state, so check with your brokerage or regulator.",
+        ],
+      },
+      {
+        heading: "What builds trust?",
+        paragraphs: [
+          "Trust decides who gets the call. Use real things that visitors can check.",
+        ],
+        bullets: [
+          "Real reviews from past clients, with their permission, or a link to your Google reviews.",
+          "Your licence or registration details where your local rules ask for them.",
+          "A short story about you and how you work.",
+          "A real phone number, email, and your brokerage name.",
+        ],
+      },
+      {
+        heading: "How do I get found on Google?",
+        paragraphs: [
+          "Most agent searches are local. Claim your Google Business Profile and keep your name, phone and address identical everywhere. Our guide on getting your business on Google Maps shows the steps.",
+          "On your website, give each area and each main service its own page with a clear title. Write for people, not for repeated phrases. Make sure the site loads quickly on a phone, because many buyers browse on the go.",
+        ],
+      },
+      {
+        heading: "Want a website that brings in buyers and sellers?",
+        paragraphs: [
+          "If your site is missing some of the above, you do not have to start again. Request a free website audit and we will tell you plainly what to fix first. Or contact us to talk through a new site: the Starter plan from $300 suits a simple one-page profile, and the Business plan from $899 gives you a full site with area and service pages.",
+          "You can also see how we approach this on our real estate web design page.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a real estate agent need their own website?",
+        a: "A brokerage profile page helps, but you do not control it and it looks the same as every other agent. Your own website lets you show your area knowledge, reviews and personality, and it stays yours if you change brokerage.",
+      },
+      {
+        q: "How much does a real estate agent website cost?",
+        a: "A simple one-page site starts from $300 with Dandilo Digitals (Starter), and a full multi-page site starts from $899 (Business). Prices elsewhere vary widely depending on pages and features.",
+      },
+      {
+        q: "What pages does a real estate agent website need?",
+        a: "A homepage, an about page, a page for buyers, a page for sellers, area or neighbourhood pages, a reviews section and a contact page. Our guide on what pages a small business website needs goes into more detail.",
+      },
+      {
+        q: "Do I need property search on my site?",
+        a: "Not always. Some agents link to their brokerage search or add a widget, and others show a few featured listings. Pick what you can keep accurate and fast, and check your local listing rules.",
+      },
+      {
+        q: "How do I get more leads from my agent website?",
+        a: "Make the next step obvious: a call button, a short contact form and an offer such as a free valuation or buyer chat. Add reviews and area pages, and claim your Google Business Profile.",
+      },
+    ],
+    related: [
+      "/industries/real-estate-web-design",
+      "/blog/how-to-get-your-business-on-google-maps",
+      "/blog/what-pages-does-a-small-business-website-need",
+    ],
+  },
+  {
     path: "/blog/cleaning-business-website-must-haves",
     kind: "blog",
     label: "Cleaning Business Website Checklist",
