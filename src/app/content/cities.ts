@@ -1868,4 +1868,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
   },
+  {
+    path: "/web-design-pennsylvania",
+    kind: "service",
+    label: "Web Design in Pennsylvania",
+    areaServed: ["Pennsylvania"],
+    areaServedType: "State",
+    title: "Web Design for Pennsylvania Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Pennsylvania small businesses in Pittsburgh, Harrisburg, Lancaster, Allentown and the Poconos, from healthcare to tourism. From $300.",
+    eyebrow: "Pennsylvania",
+    h1: "Affordable Web Design for Pennsylvania Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Pennsylvania small businesses from $300, working remotely and scheduling calls in Eastern time. You see and approve a design before we build, and you own the finished site.",
+      "Pennsylvania small businesses include healthcare and university-linked firms in Pittsburgh, manufacturers and suppliers across the state, farms and food producers around Lancaster, trades and home services, breweries and wineries, and tourism and rental businesses in the Poconos, Hershey and Lake Erie. We design and build websites for businesses across Pennsylvania, including Pittsburgh, Harrisburg, Lancaster, Allentown, Erie, Scranton and State College. If you're in Philadelphia, see our Philadelphia page. We're a remote team, not a local studio, so you don't pay for a downtown office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Pennsylvania businesses",
+        bullets: [
+          "Clinic, dental and wellness websites with clear service pages and online booking",
+          "Manufacturer and supplier websites that show products, capabilities and a simple request-a-quote form",
+          "Trades and home services websites with quote forms, service areas and your registration details shown clearly",
+          "Farm, market, brewery, winery and restaurant websites with menus, seasonal items, events and online ordering",
+          "Rental, resort and attraction websites for the Poconos, Lancaster County and Lake Erie, with galleries and direct booking",
+          "Online stores for Pennsylvania makers and retailers, built on Shopify or WooCommerce",
+          "Accountant, lawyer and adviser websites that build trust before the first call",
+        ],
+      },
+      {
+        heading: "Manufacturers, suppliers and trades",
+        paragraphs: [
+          "Many Pennsylvania firms sell to other businesses, often by referral or by a buyer searching for a specific part, service or capability. A website for that kind of company should say plainly what you make or do, which industries you serve and how to ask for a quote.",
+          "We build clear product and capability pages, short quote forms and fast, accessible pages that work on a phone in the workshop or on site. We only publish facts you give us, and we never add claims about clients or results you can't back up.",
+        ],
+      },
+      {
+        heading: "Visitor and seasonal businesses",
+        paragraphs: [
+          "The Poconos, Lancaster County, Hershey and Lake Erie bring visitors who search on their phones, often while travelling. A website for a rental, restaurant, farm stand or attraction should load fast, show rates and hours clearly, and let guests book or enquire in a few taps.",
+          "We build the pages visitors search for, such as rooms or rentals, things to do nearby, getting there and FAQs. We can't give legal advice on short-term rental or licensing rules, which differ by municipality, so check local requirements before you list.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Pennsylvania has a data breach notification law that can require a business to notify affected residents if certain personal information is exposed. Whether and how it applies to you depends on the data you hold, so ask your lawyer.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, send enquiries securely to your email or CRM, use https everywhere, and keep logins, updates and backups in order. We can't give legal advice, so check with a professional before relying on any rule.",
+        ],
+      },
+      {
+        heading: "Selling online from Pennsylvania",
+        paragraphs: [
+          "Pennsylvania charges a state sales tax, and some areas, such as Philadelphia and Allegheny County, add a local rate. Some items, including many clothing items, are treated differently, so an online store still needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Contractor registration on your website",
+        paragraphs: [
+          "Pennsylvania's Home Improvement Consumer Protection Act requires many home improvement contractors to register with the Attorney General's office, and the registration number is generally expected in advertising and contracts. Some trades and some towns have their own licences too, and the rules depend on your work, so check with the relevant office.",
+          "We show the registration or licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also includes a clear privacy policy and follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Pennsylvania?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Pittsburgh, Harrisburg or Lancaster?",
+        a: "No. We're a remote team and work with Pennsylvania businesses online, with calls scheduled to suit Eastern time.",
+      },
+      {
+        q: "Can you build a website for a manufacturer or supplier?",
+        a: "Yes. We build clear product and capability pages, short quote forms and fast, accessible pages. We only show certifications and details you give us.",
+      },
+      {
+        q: "Can you build a booking website for a rental, farm stay or attraction?",
+        a: "Yes. We build rental and attraction websites with photo galleries, rates, availability and a booking or enquiry form. Short-term rental rules differ by municipality, so check local requirements, as we can't give legal advice.",
+      },
+      {
+        q: "Can you show my contractor registration number on my website?",
+        a: "Yes. Send us your registration or licence details and we add them to your footer and contact page. Which ones you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-philadelphia", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
+  },
 ];

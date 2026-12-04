@@ -324,7 +324,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "You should. With us, the code, the database and the hosting accounts are in your name, and you get documentation so any developer can continue the work.",
       },
     ],
-    related: ["/services/custom-crm-development", "/blog/how-long-does-it-take-to-build-a-web-app", "/services/full-stack-web-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/pricing"],
+    related: ["/services/web-app-development", "/services/ai-web-development", "/services/custom-crm-development", "/blog/how-long-does-it-take-to-build-a-web-app", "/services/full-stack-web-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/pricing"],
   },
   {
     path: "/blog/auto-repair-shop-website-must-haves",
@@ -2179,7 +2179,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "Our custom development starts from $2,500. The final price depends on features, user types and integrations, and you get a fixed quote before work starts.",
       },
     ],
-    related: ["/services/full-stack-web-development", "/services/enterprise-web-development", "/services/custom-crm-development", "/blog/custom-web-app-cost", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/how-long-does-it-take-to-build-a-website"],
+    related: ["/services/web-app-development", "/services/mobile-app-development", "/services/full-stack-web-development", "/services/enterprise-web-development", "/services/custom-crm-development", "/blog/custom-web-app-cost", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/how-long-does-it-take-to-build-a-website"],
   },
   {
     path: "/blog/dandilo-digitals-vs-fiverr-upwork-freelancers",
