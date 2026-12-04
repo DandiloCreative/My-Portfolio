@@ -4,6 +4,113 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/do-i-need-website-maintenance",
+    kind: "blog",
+    label: "Website Maintenance Guide",
+    title: "Do I Need Website Maintenance? What It Includes",
+    description:
+      "Website maintenance explained for small business owners: what it includes, what happens if you skip it, typical costs and how to choose a care plan.",
+    eyebrow: "Guide",
+    h1: "Do I Need Website Maintenance? What It Includes and What It Costs",
+    date: "2026-12-04",
+    readMinutes: 6,
+    intro: [
+      "In short: yes, almost every business website needs some maintenance. Software gets updates, security fixes appear, backups need checking and small things quietly break. You can do it yourself, but someone has to do it, or the site slowly becomes slower, less secure and less trustworthy.",
+      "Many owners pay for a website, launch it and never think about it again. That works for a while. This guide explains what maintenance actually covers, what can go wrong without it, what it typically costs and how to decide who should do it.",
+    ],
+    sections: [
+      {
+        heading: "What does website maintenance include?",
+        paragraphs: [
+          "Maintenance is the regular, boring work that keeps a site healthy. It is not a redesign and it is not marketing. A good routine covers these jobs:",
+        ],
+        bullets: [
+          "Updates: your platform, theme, plugins and apps need updates, especially security ones.",
+          "Backups: a recent copy of your site that you can restore if something breaks.",
+          "Security checks: watching for malware, suspicious logins and out-of-date software.",
+          "Uptime and speed checks: making sure the site is online and loads quickly on a phone.",
+          "Forms and links: testing that your contact form still sends and that links are not broken.",
+          "Small content changes: updated hours, prices, photos or a new team member.",
+          "Renewals: your domain name, SSL certificate (the padlock) and hosting.",
+        ],
+      },
+      {
+        heading: "What happens if I skip it?",
+        paragraphs: [
+          "Often nothing, for months. Then something fails at the worst time. Common problems include a contact form that stopped sending enquiries, an expired domain or certificate that shows a scary warning to visitors, or an old plugin that lets someone break into the site.",
+          "The cost of fixing a problem after it happens is usually higher than the cost of preventing it. The bigger risk is quiet: a broken form can lose you customers for weeks before anyone notices.",
+        ],
+      },
+      {
+        heading: "Does every type of website need the same amount?",
+        paragraphs: [
+          "No. The amount of work depends on how your site is built.",
+        ],
+        bullets: [
+          "WordPress: needs the most attention, because the core, theme and plugins all update separately and are common targets for attacks.",
+          "Website builders like Wix or Squarespace: the platform handles most updates, but you still need to check forms, content, apps and renewals.",
+          "Shopify: the platform is looked after, but apps, theme changes, products and checkout need regular checking.",
+          "Custom-coded sites: fewer moving parts, but dependencies, hosting and security still need updates over time.",
+        ],
+      },
+      {
+        heading: "How often should maintenance happen?",
+        paragraphs: [
+          "As a simple rule: security updates and backups should be monthly at the very least, and weekly for busy WordPress or online store sites. Checking that your forms work and your site loads well is worth doing monthly. Domain, hosting and certificate renewals should be tracked with calendar reminders so none are missed.",
+          "Set a recurring reminder. Even ten minutes a month looking at your site on your phone, sending a test enquiry and checking your opening hours catches many problems early.",
+        ],
+      },
+      {
+        heading: "Should I do it myself or pay for a care plan?",
+        paragraphs: [
+          "Doing it yourself is fine if you are comfortable logging in, taking backups and updating software, and you will actually do it every month. The honest question is not whether you can, but whether you will, and whether you will know what to do when an update breaks something.",
+          "A care plan makes sense if your website brings in customers, you have no time, or you are not technical. You pay a fixed monthly fee and someone else is responsible. Typical market prices for small business maintenance range from around $30 to $300 a month, depending on the platform and what is included. Always ask what is covered and what costs extra.",
+        ],
+      },
+      {
+        heading: "What should I ask before buying a care plan?",
+        bullets: [
+          "Are backups included, and how often are they taken and tested?",
+          "Who fixes it if the site goes down or gets hacked, and is that included in the price?",
+          "How many small content changes are included each month?",
+          "How quickly will you reply to a support request?",
+          "Do I own my website, domain and content, and can I leave at any time?",
+          "Is there a long contract, or can I cancel with notice?",
+        ],
+      },
+      {
+        heading: "How Dandilo Digitals can help",
+        paragraphs: [
+          "Our Care Plan is $99 a month and covers updates and backups, security monitoring, small content changes each month and priority support. You can read the details on our website maintenance service page, and see the one-off packages on our pricing page.",
+          "Not sure whether your site needs help? Request a free website audit and we will tell you what we see in plain English, with no pressure. Or contact us and tell us about your site.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does website maintenance cost?",
+        a: "Typical market prices for small business sites range from about $30 to $300 a month, depending on the platform, size of the site and what is included. Our Care Plan at Dandilo Digitals is $99 a month.",
+      },
+      {
+        q: "Can I maintain my website myself?",
+        a: "Yes, if you are comfortable updating software, taking backups and checking forms every month. The key is doing it regularly and knowing what to do if an update breaks something.",
+      },
+      {
+        q: "Does Wix or Squarespace need maintenance?",
+        a: "Much less, because the platform handles updates and hosting. You still need to check your forms, apps, content and domain renewal, and keep your business details up to date.",
+      },
+      {
+        q: "What happens if my website gets hacked?",
+        a: "You will usually need to restore a clean backup, remove the problem, change passwords and update the software that was exploited. Having recent backups and monitoring makes this far faster and cheaper to fix.",
+      },
+      {
+        q: "Is website maintenance the same as SEO?",
+        a: "No. Maintenance keeps your site secure, fast and working. SEO is the work of helping people find it on Google. A healthy, fast site supports good SEO, but they are separate jobs.",
+      },
+    ],
+    related: ["/services/website-maintenance", "/pricing", "/blog/small-business-website-security"],
+  },
+  {
     path: "/blog/real-estate-agent-website-must-haves",
     kind: "blog",
     label: "Real Estate Agent Website Checklist",
