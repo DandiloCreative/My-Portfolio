@@ -4,8 +4,8 @@
   "date": "2026-12-03"
  },
  "/blog": {
-  "hash": "8dea84309309e2d0",
-  "date": "2026-12-03"
+  "hash": "fcfa53e8d65bcfb0",
+  "date": "2026-12-05"
  },
  "/blog/auto-repair-shop-website-must-haves": {
   "hash": "481a8fc8a6f51c53",
@@ -38,6 +38,10 @@
  "/blog/do-i-need-a-website-for-my-business": {
   "hash": "95ba6d86776f4065",
   "date": "2026-12-03"
+ },
+ "/blog/do-i-need-website-maintenance": {
+  "hash": "0117518a614b7a7a",
+  "date": "2026-12-04"
  },
  "/blog/eu-small-business-website-checklist": {
   "hash": "d7a54ac9a19651d8",
@@ -236,8 +240,8 @@
   "date": "2026-12-03"
  },
  "/platforms": {
-  "hash": "4933407a24acf316",
-  "date": "2026-12-04"
+  "hash": "3417fe48549bd3a0",
+  "date": "2026-12-05"
  },
  "/portfolio": {
   "hash": "08e6c62c1b5053c0",
@@ -256,8 +260,8 @@
   "date": "2026-12-03"
  },
  "/services": {
-  "hash": "7b5db767053e8a10",
-  "date": "2026-12-04"
+  "hash": "0fbf19925402bcf3",
+  "date": "2026-12-05"
  },
  "/services/ai-web-development": {
   "hash": "163337cb42003da7",
@@ -280,8 +284,8 @@
   "date": "2026-12-03"
  },
  "/services/django-development": {
-  "hash": "bfff0e73b6387212",
-  "date": "2026-12-03"
+  "hash": "58e54efce35b8e5c",
+  "date": "2026-12-05"
  },
  "/services/ecommerce-web-design": {
   "hash": "10be3033d910d3c5",
@@ -300,8 +304,8 @@
   "date": "2026-12-03"
  },
  "/services/full-stack-web-development": {
-  "hash": "ae3dc0507317be37",
-  "date": "2026-12-03"
+  "hash": "8b3d72934f78799d",
+  "date": "2026-12-05"
  },
  "/services/gohighlevel-website-design": {
   "hash": "86c50fa2d265cea3",
@@ -312,20 +316,20 @@
   "date": "2026-12-03"
  },
  "/services/laravel-development": {
-  "hash": "563c5431de99ce21",
-  "date": "2026-12-03"
+  "hash": "e8c1117d8ba53bea",
+  "date": "2026-12-05"
  },
  "/services/mobile-app-development": {
   "hash": "1973c0d36a87acac",
   "date": "2026-12-03"
  },
  "/services/nestjs-development": {
-  "hash": "4d7c76fe7e73b89e",
-  "date": "2026-12-03"
+  "hash": "af86837068ec4603",
+  "date": "2026-12-05"
  },
  "/services/nextjs-development": {
-  "hash": "bfb1e67edff4af20",
-  "date": "2026-12-03"
+  "hash": "13890751dac49b8d",
+  "date": "2026-12-05"
  },
  "/services/python-development": {
   "hash": "073c95a1a1b25570",
@@ -427,6 +431,10 @@
   "hash": "b8205bffacf5fd71",
   "date": "2026-12-03"
  },
+ "/web-design-minnesota": {
+  "hash": "690822be95455fd5",
+  "date": "2026-12-05"
+ },
  "/web-design-new-jersey": {
   "hash": "5b9aecbd40cbe853",
   "date": "2026-12-03"
@@ -468,8 +476,8 @@
   "date": "2026-12-03"
  },
  "/web-design-usa": {
-  "hash": "8d0d4c6b4b302002",
-  "date": "2026-12-04"
+  "hash": "2f439260ad5d181a",
+  "date": "2026-12-05"
  },
  "/web-design-vancouver": {
   "hash": "8e664dd43dd08096",

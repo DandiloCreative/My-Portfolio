@@ -29,6 +29,7 @@ export const devPages: ContentPageData[] = [
     eyebrow: "Full Stack Development",
     h1: "Full Stack Web Development: Frontend and Backend, Built Together",
     intro: [
+      "In short: Dandilo Digitals builds full stack web apps, portals, dashboards and booking systems, both the screens your users see and the servers, database and logins behind them. Custom development starts from $2,500 with a fixed quote after we scope it, and you own the code.",
       "Some projects need more than a website builder: a customer portal, a booking system, a dashboard, an internal tool or a web app with logins and payments. That takes a full stack team, people who build both what your users see (the frontend) and the servers, databases and APIs behind it (the backend).",
       "Dandilo Digitals is a full stack web development agency. We design and build the whole thing, from the first screen to the database, so you deal with one team and get one product that works.",
     ],
@@ -239,6 +240,7 @@ export const devPages: ContentPageData[] = [
     eyebrow: "Next.js Development",
     h1: "Next.js Development for Fast, SEO-Friendly Websites and Apps",
     intro: [
+      "In short: Dandilo Digitals builds fast, search-friendly websites and web apps with Next.js. Custom development starts from $2,500 with a fixed quote after we scope it, and you own the code and accounts.",
       "Next.js is the React framework used by companies that need speed and good Google rankings. Pages load fast, search engines can read everything, and the same codebase can power a website and a full web app.",
       "We build Next.js websites and applications with TypeScript and Tailwind CSS, deployed on Vercel or your own servers.",
     ],
@@ -299,6 +301,7 @@ export const devPages: ContentPageData[] = [
     eyebrow: "NestJS Development",
     h1: "NestJS Development for Structured Node.js Backends",
     intro: [
+      "In short: Dandilo Digitals builds APIs and backends with NestJS, structured, typed and ready to grow, for web apps, mobile apps and integrations. Custom development starts from $2,500 with a fixed quote after we scope it, and you own the code.",
       "NestJS and Express.js are the most popular ways to build backends in Node.js. Express is lightweight and flexible; NestJS adds structure, TypeScript and built-in patterns that keep large APIs clean as they grow.",
       "We build Node.js backends and REST APIs with NestJS and Express.js in TypeScript, connected to MySQL or PostgreSQL. Our own CRM runs on NestJS.",
     ],
@@ -359,6 +362,7 @@ export const devPages: ContentPageData[] = [
     eyebrow: "Laravel & PHP",
     h1: "Laravel Development: PHP Web Applications on MySQL",
     intro: [
+      "In short: Dandilo Digitals builds business applications, portals and APIs with Laravel, which runs on almost any hosting. Custom development starts from $2,500 with a fixed quote after we scope it, and you own the code.",
       "Laravel is the most popular PHP framework. It's reliable, quick to build with and runs on almost any hosting, which makes it a great choice for business applications, portals and APIs.",
       "We build and maintain Laravel applications in PHP with MySQL, from new projects to upgrades of older Laravel and PHP code.",
     ],
@@ -419,6 +423,7 @@ export const devPages: ContentPageData[] = [
     eyebrow: "Django Development",
     h1: "Django Development: Python Web Applications and APIs",
     intro: [
+      "In short: Dandilo Digitals builds secure web applications with Django, including admin panels, user accounts and data-heavy tools. Custom development starts from $2,500 with a fixed quote after we scope it, and you own the code.",
       "Django is a Python framework built for getting serious web applications to market quickly and securely. It comes with an admin panel, user accounts and strong security out of the box.",
       "We build Django web applications and REST APIs in Python, on PostgreSQL or MySQL, and connect them to modern React or Next.js frontends.",
     ],

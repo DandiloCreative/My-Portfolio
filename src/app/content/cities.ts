@@ -1975,4 +1975,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/web-design-philadelphia", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
   },
+  {
+    path: "/web-design-minnesota",
+    kind: "service",
+    label: "Web Design in Minnesota",
+    areaServed: ["Minnesota"],
+    areaServedType: "State",
+    title: "Web Design for Minnesota Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Minnesota small businesses in Minneapolis, St. Paul, Rochester, Duluth and lake country, from clinics to resorts. From $300.",
+    eyebrow: "Minnesota",
+    h1: "Affordable Web Design for Minnesota Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Minnesota small businesses from $300, working remotely and scheduling calls in Central time. You see and approve a design before we build, and you own the finished site.",
+      "Minnesota small businesses include health care and medical technology firms around Rochester and the Twin Cities, food and agriculture businesses, professional services, trades and home services, and cabins, resorts, outfitters and restaurants in lake country and along Lake Superior. We design and build websites for businesses across Minnesota, including Minneapolis, St. Paul, Rochester, Duluth, Bloomington and St. Cloud. We're a remote team, not a local studio, so you don't pay for a downtown office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Minnesota businesses",
+        bullets: [
+          "Clinic, dental, therapy and wellness websites with clear service pages and online booking",
+          "Small manufacturer and supplier websites that show capabilities and a simple request-a-quote form",
+          "Trades and home services websites with quote forms, service areas and your licence details shown clearly",
+          "Cabin, resort, outfitter and guide websites with galleries, rates, availability and direct booking",
+          "Farm, market, brewery, bakery and restaurant websites with menus, seasonal items, events and online ordering",
+          "Online stores for Minnesota makers and retailers, built on Shopify or WooCommerce",
+          "Accountant, lawyer and adviser websites that build trust before the first call",
+        ],
+      },
+      {
+        heading: "Lake country and seasonal businesses",
+        paragraphs: [
+          "Minnesota's lakes, the North Shore and the northern woods bring visitors in short seasons, such as fishing, boating, summer cabins and winter sports. Most of them search on a phone and compare several places in a few minutes.",
+          "A website for a cabin, resort or outfitter should load fast, show rates, dates and what's included, and let guests book or enquire in a few taps. We build the pages visitors search for, such as rentals, things to do nearby, getting there and FAQs, and we can set up seasonal banners you can change yourself. We can't give legal advice on short-term rental or licensing rules, which differ by city and county, so check local requirements before you list.",
+        ],
+      },
+      {
+        heading: "Health care and professional services",
+        paragraphs: [
+          "Health care is a major employer in Minnesota, and many small clinics, therapists and wellness businesses rely on new patients finding them online. Their websites need plain service pages, clear contact and booking options, and careful handling of personal details.",
+          "We keep health-related forms short, avoid asking for sensitive details you don't need, and send enquiries securely to your email or CRM. If you handle patient records, check with your lawyer which health privacy rules apply to you, as we can't give legal advice.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Minnesota has a consumer data privacy law and a data breach notification law. The privacy law is aimed mainly at businesses that handle a large amount of personal data and has exemptions, so many small businesses fall outside it, but whether it applies to you depends on the data you hold. Ask your lawyer.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site. We can't give legal advice, so check with a professional before relying on any rule.",
+        ],
+      },
+      {
+        heading: "Selling online from Minnesota",
+        paragraphs: [
+          "Minnesota charges a state sales tax, and some cities and areas add local taxes. Some items, including most clothing, are treated differently, so an online store still needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Contractor licensing on your website",
+        paragraphs: [
+          "Minnesota requires many residential building and remodeling contractors to be licensed through the state Department of Labor and Industry, and some trades have their own licences too. The rules depend on your work, so check with the relevant office.",
+          "We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Minnesota?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Minneapolis, Rochester or Duluth?",
+        a: "No. We're a remote team and work with Minnesota businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a booking website for a cabin, resort or outfitter?",
+        a: "Yes. We build rental and guide websites with photo galleries, rates, availability and a booking or enquiry form. Short-term rental rules differ by city and county, so check local requirements, as we can't give legal advice.",
+      },
+      {
+        q: "Can you build a website for a clinic or therapist?",
+        a: "Yes. We build clear service pages, online booking and short, secure contact forms. If you handle patient records, ask your lawyer which health privacy rules apply, as we can't give legal advice.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+  },
 ];
