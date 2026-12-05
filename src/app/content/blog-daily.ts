@@ -4,6 +4,123 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/law-firm-website-must-haves",
+    kind: "blog",
+    label: "Law Firm Website Checklist",
+    title: "What a Law Firm Website Needs (Checklist)",
+    description:
+      "A practical checklist for small law firm websites: practice area pages, attorney bios, clear contact options, trust signals, mobile speed and local search.",
+    eyebrow: "Checklist",
+    h1: "What a Law Firm Website Needs to Win Clients (Checklist)",
+    date: "2026-12-05",
+    readMinutes: 6,
+    intro: [
+      "In short: a law firm website needs to answer three questions in seconds. What do you handle, are you credible, and how do I contact you right now? Most people searching for a lawyer are stressed and in a hurry. They scan, compare two or three firms and call the one that feels clear and trustworthy.",
+      "This checklist is for solo attorneys and small firms. It covers the pages, content and technical basics that help a site turn visitors into enquiries. It is general web advice, not legal or ethics advice, so check your local bar's rules on advertising before you publish.",
+    ],
+    sections: [
+      {
+        heading: "1. Say what you do and where, above the fold",
+        paragraphs: [
+          "The top of your homepage should state your main practice areas and your location in plain words, for example 'Family law in Austin' or 'Immigration solicitors in Leeds'. Avoid vague lines like 'Justice. Integrity. Excellence.' on their own.",
+          "Put a clear call button and phone number in the same view, so a visitor never has to hunt for how to reach you.",
+        ],
+      },
+      {
+        heading: "2. Give each practice area its own page",
+        paragraphs: [
+          "One page listing every service is hard for people and for Google to understand. A separate page for each area you want clients in works far better.",
+        ],
+        bullets: [
+          "Explain who the service is for and the common situations you help with.",
+          "Describe how the process usually works, in simple steps and plain language.",
+          "Answer the questions clients ask on the first call.",
+          "Mention the cities or regions you serve, naturally, not in a long keyword list.",
+          "End each page with one clear next step: call, book or send a message.",
+        ],
+      },
+      {
+        heading: "3. Show the real people behind the firm",
+        paragraphs: [
+          "Clients hire a person, not a logo. Add a page for each attorney with a good, recent photo, areas of practice, qualifications, bar admissions or regulatory details where required, and a short, human bio.",
+          "A friendly line about how you like to work, such as how quickly you reply, helps a nervous visitor feel safe picking up the phone.",
+        ],
+      },
+      {
+        heading: "4. Make contacting you easy and low pressure",
+        bullets: [
+          "A phone number that is tappable on mobile, in the header of every page.",
+          "A short contact form: name, email or phone, and a box for a few details.",
+          "Office hours, address, parking or transit notes and a map link.",
+          "Online booking for consultations if you offer them, so people can choose a time without waiting.",
+          "A note on how fast you usually reply, only if you can keep that promise.",
+        ],
+        paragraphs: [
+          "Remind visitors not to include sensitive or confidential details in the first message. A short line under the form is enough. Also test the form every month, because a broken form quietly loses enquiries.",
+        ],
+      },
+      {
+        heading: "5. Build trust without exaggerating",
+        paragraphs: [
+          "Trust signals matter more for law firms than for most businesses. Use only what is true and allowed in your area.",
+        ],
+        bullets: [
+          "Real client reviews from your Google Business Profile, shown only where your rules permit.",
+          "Membership of your bar association or professional bodies.",
+          "Publications, talks or community work you can prove.",
+          "A clear privacy policy and a plain disclaimer that the website is general information, not legal advice.",
+        ],
+      },
+      {
+        heading: "6. Be fast and easy on a phone",
+        paragraphs: [
+          "Many people search for a lawyer from a phone, often at an awkward moment. If the site is slow, cluttered or hard to tap, they go back and choose the next result.",
+          "Use compressed images, readable text, big buttons and as few pop-ups as possible. Run your site on your own phone and ask a friend who is not in law to find your phone number. If it takes more than a few seconds, simplify.",
+        ],
+      },
+      {
+        heading: "7. Set up for local search",
+        paragraphs: [
+          "Most firms win clients from their local area. Claim and complete your Google Business Profile, keep your name, address and phone number identical everywhere, and add your practice areas and photos. Our guide on getting your business on Google Maps walks through the steps.",
+          "On your site, add a page for each office or main city, with real details about how you help people there. Useful, honest content beats copied text every time.",
+        ],
+      },
+      {
+        heading: "Ready to check your own site?",
+        paragraphs: [
+          "If you are not sure how your firm's website measures up, we offer a free website audit at /free-website-audit. We look at your pages, speed and contact flow and send practical suggestions, with no pressure. You can also reach us any time at /contact to talk about a new site or a redesign.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What pages should a law firm website have?",
+        a: "At minimum: a homepage, one page per practice area, attorney profiles, an about page, a contact page, a privacy policy and a disclaimer. Add a blog or FAQ page if you have time to keep it useful and accurate.",
+      },
+      {
+        q: "How much does a law firm website cost?",
+        a: "Typical market prices vary widely, from a few hundred dollars for a simple site to several thousand for a custom build. At Dandilo Digitals, our Business website is $899 and a Custom build starts at $2,500. See the pricing page for details.",
+      },
+      {
+        q: "Should my law firm use WordPress or a custom site?",
+        a: "Both can work. WordPress is flexible and familiar but needs regular updates and security care. A custom or lighter build can be faster and have fewer moving parts. We compare the two in our law firm guide linked below.",
+      },
+      {
+        q: "Do I need a blog on my law firm website?",
+        a: "Not required. A few accurate, helpful articles that answer real client questions can help over time, but outdated or thin posts can hurt trust. Only publish what you can keep current.",
+      },
+      {
+        q: "Are there rules about law firm advertising online?",
+        a: "Yes, bar associations and regulators have rules about advertising, testimonials and claims, and they differ by state, province and country. Check your local rules before publishing, and ask your regulator if unsure.",
+      },
+    ],
+    related: [
+      "/industries/law-firm-web-design",
+      "/blog/wordpress-vs-custom-website-law-firm",
+      "/pricing",
+    ],
+  },
+  {
     path: "/blog/do-i-need-website-maintenance",
     kind: "blog",
     label: "Website Maintenance Guide",
