@@ -2082,4 +2082,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
+  {
+    path: "/web-design-missouri",
+    kind: "service",
+    label: "Web Design in Missouri",
+    areaServed: ["Missouri"],
+    areaServedType: "State",
+    title: "Web Design for Missouri Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Missouri small businesses in Kansas City, St. Louis, Springfield, Columbia and the Ozarks, from trades to resorts. From $300.",
+    eyebrow: "Missouri",
+    h1: "Affordable Web Design for Missouri Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Missouri small businesses from $300, working remotely and scheduling calls in Central time. You see and approve a design before we build, and you own the finished site.",
+      "Missouri small businesses include logistics and distribution firms, manufacturers and suppliers, health care and bioscience companies, farms and food producers, trades and home services, and tourism businesses in Branson, the Lake of the Ozarks and the Ozark hills. We design and build websites for businesses across Missouri, including Kansas City, St. Louis, Springfield, Columbia and Jefferson City. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Missouri businesses",
+        bullets: [
+          "Trades and home services websites with quote forms, service areas and your licence details shown clearly",
+          "Manufacturer, supplier and logistics websites that show capabilities and a simple request-a-quote form",
+          "Clinic, dental, therapy and wellness websites with clear service pages and online booking",
+          "Resort, cabin, show venue and attraction websites with galleries, rates, availability and direct booking",
+          "Farm, market, winery, brewery, barbecue and restaurant websites with menus, events and online ordering",
+          "Online stores for Missouri makers and retailers, built on Shopify or WooCommerce",
+          "Accountant, lawyer, insurance and real estate websites that build trust before the first call",
+        ],
+      },
+      {
+        heading: "Branson, the Lake of the Ozarks and seasonal visitors",
+        paragraphs: [
+          "Branson and the Lake of the Ozarks draw visitors for shows, lakes, boating and family trips, mostly in warmer months. Most of them search on a phone and compare several places in a few minutes.",
+          "A website for a rental, resort, boat business or attraction should load fast, show rates, dates and what's included, and let guests book or enquire in a few taps. We build the pages visitors search for, such as rooms and rentals, things to do nearby, getting there and FAQs, and we can add seasonal banners you can change yourself. Short-term rental and licensing rules differ by city and county, and we can't give legal advice, so check local requirements before you list.",
+        ],
+      },
+      {
+        heading: "Kansas City and St. Louis: two different markets",
+        paragraphs: [
+          "Kansas City and St. Louis are Missouri's two largest metro areas, and customers in each tend to search for businesses near their own part of the city. The Kansas City area also crosses into Kansas, so a service business there may serve customers in both states.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in either city.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Missouri has a data breach notification law, and other privacy rules may apply depending on your industry, your customers and the data you hold. Which rules apply to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Missouri",
+        paragraphs: [
+          "Missouri charges a state sales tax, and cities and other local areas add their own. An online store still needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Contractor licensing on your website",
+        paragraphs: [
+          "Licensing for contractors and trades in Missouri depends on the trade and often on the city or county you work in, so requirements can differ from one place to the next. Check with the relevant local or state office.",
+          "We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Missouri?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Kansas City or St. Louis?",
+        a: "No. We're a remote team and work with Missouri businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a booking website for a resort, rental or attraction?",
+        a: "Yes. We build rental and attraction websites with photo galleries, rates, availability and a booking or enquiry form. Short-term rental rules differ by city and county, so check local requirements, as we can't give legal advice.",
+      },
+      {
+        q: "Should I make a separate page for each town I serve?",
+        a: "Usually no. Near-identical town pages can look like spam to search engines. One strong page per service, plus a clear list of the areas you cover, works better. We only add a dedicated page when it has genuinely different content.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade and location, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+  },
 ];

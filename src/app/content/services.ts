@@ -855,7 +855,7 @@ export const servicePages: ContentPageData[] = [
         a: "If your site runs on WordPress or uses plugins and apps, yes: updates fix security holes and keep things working. On Wix or Squarespace the platform handles updates, but you still need someone to keep content, forms and SEO in good shape.",
       },
     ],
-    related: ["/blog/small-business-website-security", "/blog/why-is-my-website-slow", "/blog/small-business-website-hosting-and-email", "/pricing", "/services/wordpress-web-design"],
+    related: ["/blog/small-business-website-security", "/blog/do-i-need-website-maintenance", "/blog/why-is-my-website-slow", "/blog/small-business-website-hosting-and-email", "/pricing", "/services/wordpress-web-design"],
   },
   {
     path: "/services/bespoke-web-design",

@@ -307,7 +307,7 @@ export const industryPages: ContentPageData[] = [
         a: "Most law firm websites take 2 to 6 weeks, depending on the number of pages and how quickly your text and photos are ready.",
       },
     ],
-    related: ["/services/wordpress-web-design", "/services/small-business-web-design", "/blog/how-to-choose-a-web-designer"],
+    related: ["/services/wordpress-web-design", "/services/small-business-web-design", "/blog/how-to-choose-a-web-designer", "/blog/law-firm-website-must-haves"],
   },
   {
     path: "/industries/nonprofit-web-design",

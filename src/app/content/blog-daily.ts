@@ -961,7 +961,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "It depends on the cause. Image and plugin clean-ups are often quick, while a slow theme or hosting move takes more work. Ask for a clear quote after a short review of your site.",
       },
     ],
-    related: ["/services/website-maintenance", "/pricing", "/blog/why-is-my-website-not-showing-up-on-google"],
+    related: ["/services/website-maintenance", "/blog/do-i-need-website-maintenance", "/pricing", "/blog/why-is-my-website-not-showing-up-on-google"],
   },
   {
     path: "/blog/online-booking-for-small-business-website",
@@ -2313,7 +2313,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "Yes. A secure client portal is usually built in custom code or provided by your practice management software and linked from your website.",
       },
     ],
-    related: ["/industries/law-firm-web-design", "/services/wordpress-web-design", "/services/bespoke-web-design", "/blog/wix-vs-custom-website"],
+    related: ["/industries/law-firm-web-design", "/blog/law-firm-website-must-haves", "/services/wordpress-web-design", "/services/bespoke-web-design", "/blog/wix-vs-custom-website"],
   },
   {
     path: "/blog/how-long-does-it-take-to-build-a-web-app",
