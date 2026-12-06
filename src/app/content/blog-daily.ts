@@ -4,6 +4,118 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/gym-fitness-studio-website-must-haves",
+    kind: "blog",
+    label: "Gym & Fitness Studio Website Checklist",
+    title: "What a Gym or Fitness Studio Website Needs",
+    description:
+      "A practical checklist for gym, yoga, pilates and trainer websites: class schedule, clear pricing, trial offers, booking, real photos, mobile speed and local search.",
+    eyebrow: "Checklist",
+    h1: "What a Gym or Fitness Studio Website Needs to Fill Classes (Checklist)",
+    date: "2026-12-06",
+    readMinutes: 6,
+    intro: [
+      "In short: a fitness website has one job. It should help a nervous first-timer feel welcome, understand what you offer and book a trial class or visit in a couple of taps. If it does that, it fills your classes. If it hides the schedule or the prices, people go to the next studio on the map.",
+      "This checklist is for gyms, yoga and pilates studios, personal trainers, martial arts schools and small boutique studios. It covers the pages, features and habits that matter most, without jargon or filler.",
+    ],
+    sections: [
+      {
+        heading: "1. Tell people who you are for, in one line",
+        paragraphs: [
+          "Your homepage should say what you offer, who it suits and where you are. 'Small-group strength classes for beginners in Leeds' tells a visitor more than 'Transform your life'.",
+          "Many people are afraid of looking out of place in a gym. A friendly line such as 'All levels welcome' only helps if it is true, so back it up with how you actually coach beginners.",
+        ],
+      },
+      {
+        heading: "2. Show the class timetable on the site",
+        paragraphs: [
+          "The schedule is the most visited page on most fitness sites. Make it easy to find, easy to read on a phone and always up to date.",
+        ],
+        bullets: [
+          "Show class name, day, time, length, coach and level.",
+          "Let people filter by day or class type if you have many classes.",
+          "Add a 'book' button next to each class, not just a phone number.",
+          "Do not use a photo of a printed timetable. It is slow, blurry and Google cannot read it.",
+          "Update it the same day anything changes, including holidays.",
+        ],
+      },
+      {
+        heading: "3. Be clear about prices and memberships",
+        paragraphs: [
+          "Hidden prices make visitors suspicious. You do not need to list every special deal, but show your main options: drop-in, class packs, monthly membership and personal training.",
+          "State what is included, how long any contract lasts and how to cancel or pause. Plain terms build trust and cut down on awkward conversations at the front desk.",
+        ],
+      },
+      {
+        heading: "4. Make the first step small and obvious",
+        paragraphs: [
+          "Joining a studio feels like a big commitment. A low-risk first step makes it easy to say yes.",
+        ],
+        bullets: [
+          "A trial class, a free first visit or an intro session, if you offer one.",
+          "One main button on every page, such as 'Book a trial class'.",
+          "A short form asking only for name, contact details and goal.",
+          "A line explaining what to bring and what happens on the first day.",
+          "A fast reply to every enquiry. A form that sits unanswered for days loses the lead.",
+        ],
+      },
+      {
+        heading: "5. Use real photos and meet the coaches",
+        paragraphs: [
+          "Stock photos of perfect bodies can make beginners feel worse. Use real pictures of your space, your classes and your coaches, with the permission of anyone shown.",
+          "Add a short profile for each coach: their qualifications, their style and a friendly detail or two. People book a coach they feel comfortable with. Compress images so the page still loads quickly.",
+        ],
+      },
+      {
+        heading: "6. Add online booking and payments if you can",
+        paragraphs: [
+          "Booking classes by phone or message takes your time and puts off people who browse at night. A booking system on your site, linked to your schedule and payments, solves both. Our guide to online booking for small business websites explains what to look for.",
+          "Whatever tool you pick, test the whole journey on a phone: choose a class, book, pay and receive a confirmation. Fix anything that feels clumsy.",
+        ],
+      },
+      {
+        heading: "7. Make it fast on a phone and easy to find locally",
+        paragraphs: [
+          "Most people look up a studio from their phone, often on the move. Keep pages light, text readable and buttons large. Put your address, a map link, parking or transport notes and opening hours where people can see them.",
+          "Claim and complete your Google Business Profile with the same name, address and phone number as on your site. Add photos and ask happy members for reviews, in line with each platform's rules. Never invent or buy reviews.",
+        ],
+      },
+      {
+        heading: "Want a second opinion on your studio site?",
+        paragraphs: [
+          "If you are not sure how your fitness website measures up, ask for our free website audit at /free-website-audit. We look at your schedule, speed and contact flow and send practical suggestions with no pressure. If you are ready for a new site or a refresh, get in touch at /contact.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What pages should a gym or fitness studio website have?",
+        a: "A homepage, a class schedule, pricing or memberships, a page for each main class type or service, a coaches page, a contact and location page, and a clear way to book a trial. Add an FAQ page if new members often ask the same questions.",
+      },
+      {
+        q: "Should my fitness studio use a booking system?",
+        a: "If you run timed classes or sessions, usually yes. It saves admin time and lets people book at any hour. Pick a tool that shows your live schedule, takes payments and sends reminders, and test it on a phone first.",
+      },
+      {
+        q: "How much does a fitness studio website cost?",
+        a: "Typical market prices range from a few hundred dollars for a simple site to several thousand for a custom build with booking and memberships. At Dandilo Digitals, our Business website is $899 and a Custom build starts at $2,500. See the pricing page for details.",
+      },
+      {
+        q: "Do I need a website if I already have Instagram?",
+        a: "Social media is great for showing your community, but a website gives you your own address, a clear schedule, prices, booking and a place Google can list. Most studios do best with both working together.",
+      },
+      {
+        q: "Should I show my prices online?",
+        a: "Showing your main prices usually builds trust and saves time on enquiries. If you offer custom packages, show a starting point and explain how to get a quote.",
+      },
+    ],
+    related: [
+      "/blog/online-booking-for-small-business-website",
+      "/services/small-business-web-design",
+      "/pricing",
+    ],
+  },
+  {
     path: "/blog/law-firm-website-must-haves",
     kind: "blog",
     label: "Law Firm Website Checklist",
