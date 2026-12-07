@@ -868,7 +868,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "You can still have your own simple site with your work, your services, and a link to book with you. Check your rental agreement about using the salon's name and address.",
       },
     ],
-    related: ["/blog/online-booking-for-small-business-website", "/services/small-business-web-design", "/pricing"],
+    related: ["/blog/online-booking-for-small-business-website", "/blog/gym-fitness-studio-website-must-haves", "/services/small-business-web-design", "/pricing"],
   },
   {
     path: "/blog/contractor-website-must-haves",
@@ -1171,7 +1171,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "Put it on your website as well. Your site is the one place you control, and Google can send people there directly. Link to it from your social profiles.",
       },
     ],
-    related: ["/services/small-business-web-design", "/pricing", "/blog/what-pages-does-a-small-business-website-need", "/blog/salon-website-must-haves"],
+    related: ["/services/small-business-web-design", "/pricing", "/blog/what-pages-does-a-small-business-website-need", "/blog/salon-website-must-haves", "/blog/gym-fitness-studio-website-must-haves"],
   },
   {
     path: "/blog/how-to-hire-a-web-designer-remotely",

@@ -2189,4 +2189,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
+  {
+    path: "/web-design-indiana",
+    kind: "service",
+    label: "Web Design in Indiana",
+    areaServed: ["Indiana"],
+    areaServedType: "State",
+    title: "Web Design for Indiana Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Indiana small businesses in Indianapolis, Fort Wayne, Evansville, South Bend and Bloomington, from manufacturers to trades. From $300.",
+    eyebrow: "Indiana",
+    h1: "Affordable Web Design for Indiana Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Indiana small businesses from $300, working remotely and scheduling calls to suit Eastern or Central time. You see and approve a design before we build, and you own the finished site.",
+      "Indiana small businesses include manufacturers and suppliers, trucking and logistics firms, life science and health care companies, farms and agribusiness, trades and home services, and shops, restaurants and attractions in college towns and small cities. We design and build websites for businesses across Indiana, including Indianapolis, Fort Wayne, Evansville, South Bend, Bloomington and Carmel. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Indiana businesses",
+        bullets: [
+          "Manufacturer, fabricator and supplier websites that show capabilities, certifications and a simple request-a-quote form",
+          "Trucking, logistics and warehouse websites with clear service areas and contact routes",
+          "Trades and home services websites with quote forms, service areas and your licence details shown clearly",
+          "Clinic, dental, therapy and wellness websites with clear service pages and online booking",
+          "Farm, market, restaurant, brewery and winery websites with menus, events and online ordering",
+          "Online stores for Indiana makers and retailers, built on Shopify or WooCommerce",
+          "Accountant, lawyer, insurance and real estate websites that build trust before the first call",
+        ],
+      },
+      {
+        heading: "Manufacturers and B2B suppliers",
+        paragraphs: [
+          "Indiana has a large base of manufacturers and suppliers, and many of their buyers are other businesses. Those buyers often check a website before they ask for a quote, looking for what you make, the materials and tolerances you work with, your certifications and how to reach a real person.",
+          "We build clear pages for each product or capability, a spec and equipment section, a short quote form that asks for the details you need, and fast-loading pages that work on a phone in a plant or on a truck. We only publish certifications and customer names you give us permission to show.",
+        ],
+      },
+      {
+        heading: "Indianapolis, Fort Wayne, Evansville and the college towns",
+        paragraphs: [
+          "Indianapolis is the state's largest market, with Fort Wayne, Evansville and South Bend each serving their own regions, and college towns such as Bloomington and West Lafayette serving a mix of students, staff and families. Customers in each place usually search for businesses near them.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these cities.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Indiana has a data breach notification law and a consumer data privacy law, and other rules may apply depending on your industry, your customers and the data you hold. The privacy law is aimed mainly at businesses that handle large amounts of personal data, so many small businesses fall outside it. Whether it applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Indiana",
+        paragraphs: [
+          "Indiana charges a single statewide sales tax and, as far as we know, cities and counties don't add their own sales tax. An online store still needs its tax settings checked by your accountant before launch, including what you sell and where your customers are. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zones and licensing on your website",
+        paragraphs: [
+          "Most of Indiana is on Eastern time, while some counties in the northwest, near Chicago, and the southwest, near Evansville, are on Central time. If you take bookings or show opening hours, we make sure the times are clear for your customers.",
+          "Licensing for contractors and trades in Indiana depends on the trade, and some requirements are set by the state and others by the city or county you work in. Check with the relevant office. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Indiana?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Indianapolis or Fort Wayne?",
+        a: "No. We're a remote team and work with Indiana businesses online, with calls scheduled to suit your time zone.",
+      },
+      {
+        q: "Can you build a website for a manufacturer or supplier?",
+        a: "Yes. We build manufacturer and supplier websites with product or capability pages, a quote request form and clear contact details. We only show certifications and customer names you have permission to publish.",
+      },
+      {
+        q: "Should I make a separate page for each town I serve?",
+        a: "Usually no. Near-identical town pages can look like spam to search engines. One strong page per service, plus a clear list of the areas you cover, works better. We only add a dedicated page when it has genuinely different content.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade and location, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/small-business-website-security", "/blog/what-pages-does-a-small-business-website-need", "/pricing"],
+  },
 ];
