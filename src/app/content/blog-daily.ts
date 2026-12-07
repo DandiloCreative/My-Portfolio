@@ -4,6 +4,125 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/what-to-prepare-before-building-a-website",
+    kind: "blog",
+    label: "What to Prepare Before Building a Website",
+    title: "What to Prepare Before Your Website Is Built",
+    description:
+      "Hiring a web designer? Here is what to gather first: logo, photos, text, services, prices, accounts and examples, so your small business website launches faster.",
+    eyebrow: "Checklist",
+    h1: "What to Prepare Before a Web Designer Builds Your Website",
+    date: "2026-12-07",
+    readMinutes: 7,
+    intro: [
+      "In short: most website delays are not caused by design or code. They happen because the text, photos or logins are not ready. If you gather a few things before the project starts, your site is usually finished sooner, costs less back-and-forth and looks better.",
+      "You do not need to be organised or technical. This checklist is for busy owners who have said yes to a new website and now wonder what the designer will ask for. Do what you can, and tell your designer about the rest.",
+    ],
+    sections: [
+      {
+        heading: "1. Decide what the website is for",
+        paragraphs: [
+          "Before anything else, write one sentence: what should a visitor do after visiting? Call you, book, request a quote, buy something or visit your shop. This single goal shapes every page.",
+          "If you have more than one goal, rank them. A site that tries to do five things equally usually does none of them well.",
+        ],
+      },
+      {
+        heading: "2. Collect your brand basics",
+        paragraphs: [
+          "Your designer needs to know how your business should look and sound. If you already have these, send them early.",
+        ],
+        bullets: [
+          "Your logo, ideally as a high-quality file (not a screenshot or a photo of a card).",
+          "Brand colours and fonts, if you have chosen any.",
+          "Your exact business name, address, phone number and opening hours, written the way you want them shown.",
+          "If you have no logo yet, say so. A simple one can be made, but it adds a little time.",
+        ],
+      },
+      {
+        heading: "3. List your services and prices",
+        paragraphs: [
+          "Write down what you sell, in plain words, the way customers describe it. Add a line or two about each service: who it is for, what is included and roughly how long it takes.",
+          "Prices are your choice. Many owners show starting prices or ranges because it saves time on enquiries from people who cannot afford you. If you prefer not to show prices, explain how a customer should ask for a quote.",
+        ],
+      },
+      {
+        heading: "4. Gather real photos",
+        paragraphs: [
+          "Real photos of your work, your place and your team usually build more trust than stock images. Phone photos are fine if they are sharp, well lit and taken landscape for most uses.",
+        ],
+        bullets: [
+          "Your premises, your products or your finished jobs.",
+          "A friendly photo of you or your team, with permission from anyone shown.",
+          "Before-and-after shots, if they suit your trade and the customer agrees.",
+          "Send the original files, not versions saved from WhatsApp or social media, which are compressed.",
+        ],
+      },
+      {
+        heading: "5. Write the words, or agree who will",
+        paragraphs: [
+          "Text is the most common cause of delay. Decide early whether you will write it, your designer will write it, or you will send rough notes to be tidied up.",
+          "Rough notes are fine. Answer these questions in your own words: what do you do, who do you help, why should someone choose you, what happens after they contact you, and what are the common questions you hear every week. That alone is most of a good homepage and FAQ.",
+        ],
+      },
+      {
+        heading: "6. Show proof you can share",
+        paragraphs: [
+          "Reviews, certifications, memberships and the number of years you have been trading all help. Only use reviews that are real and that you have permission to show, and keep the wording exactly as the customer wrote it.",
+          "Do not invent or inflate anything. A few honest reviews are better than a long list that visitors do not believe.",
+        ],
+      },
+      {
+        heading: "7. Sort out your accounts and logins",
+        paragraphs: [
+          "Your website sits on a few accounts that should belong to you. Find out what you already have and who has access.",
+        ],
+        bullets: [
+          "Your domain name: where it was bought and who is the registered owner.",
+          "Current website hosting or builder login, if you have an existing site.",
+          "Your Google Business Profile, Facebook page and Instagram, if you want them linked.",
+          "Email accounts you want to keep using.",
+          "Any booking, payment or newsletter tools you already pay for.",
+        ],
+      },
+      {
+        heading: "8. Collect examples you like and dislike",
+        paragraphs: [
+          "Send three or four websites you like and say why. 'Clear menu' or 'big photos' is more useful than 'modern'. Include one you dislike too. It helps your designer avoid it.",
+          "Competitors are worth a look, but the goal is to stand out in a useful way, not to copy them.",
+        ],
+      },
+      {
+        heading: "Ready to start? Get a free website audit",
+        paragraphs: [
+          "If you are not sure where you stand, we are happy to help. Ask for a free website audit at /free-website-audit and we will tell you plainly what is working and what to fix. Or get in touch through /contact and tell us about your business. Dandilo Digitals builds websites for small businesses in the US, UK and Canada, and you can see our packages at /pricing.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need to write all my website text myself?",
+        a: "No. Many owners send rough notes or answer a short list of questions, and the designer turns them into clear copy. Agree who is responsible for the text at the start so it does not hold up the launch.",
+      },
+      {
+        q: "What if I do not have a logo or professional photos?",
+        a: "You can still start. A simple logo can be created, and clear phone photos work well for many businesses. Tell your designer early so the time is planned in.",
+      },
+      {
+        q: "Who should own my domain name and hosting?",
+        a: "You should. Ask for the domain to be registered in your name and keep a record of the login, even if your designer manages it for you. That way you can always move or update your site.",
+      },
+      {
+        q: "How much does it cost to have a website built?",
+        a: "It depends on the size and features. At Dandilo Digitals a Starter website is $300, a Business website is $899 and an Online Store is $1,250. See the pricing page for what each includes.",
+      },
+      {
+        q: "How long does it take to get everything ready?",
+        a: "For most small businesses, a few days to a week if you set aside a little time. The text and photos usually take the longest.",
+      },
+    ],
+    related: ["/pricing", "/blog/what-pages-does-a-small-business-website-need", "/services/small-business-web-design"],
+  },
+  {
     path: "/blog/gym-fitness-studio-website-must-haves",
     kind: "blog",
     label: "Gym & Fitness Studio Website Checklist",
