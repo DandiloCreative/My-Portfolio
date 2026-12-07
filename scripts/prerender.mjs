@@ -206,7 +206,7 @@ console.log(`prerender: sitemap.xml with ${indexed.length} pages and ${imageCoun
 > Dandilo Digitals (dandilodigitals.com) is a web design and development agency for small businesses in the US, UK, Canada, Europe and worldwide. We're a full stack team: we build AI features, custom web apps (SaaS products, portals, CRMs and dashboards), iOS and Android apps, and WordPress, Shopify, Squarespace, GoHighLevel and custom-coded websites designed to win calls, bookings and sales. Every project can start with a free website audit.
 
 - Website: ${SITE_URL}
-- Email: hello@dandilodigitals.com
+- Email: dandilodigitals@gmail.com
 - WhatsApp / phone: +1 224-620-0930
 - LinkedIn: https://www.linkedin.com/company/145417818
 - Facebook: https://web.facebook.com/profile.php?id=61576876557950
