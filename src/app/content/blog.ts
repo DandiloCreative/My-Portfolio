@@ -392,7 +392,7 @@ export const blogPosts: ContentPageData[] = [
         a: "Yes. Location matters less than live work, clear written terms and good communication. Check their portfolio and reviews and agree payment in stages. Dandilo Digitals is a remote team working with small businesses in the US, UK and Canada.",
       },
     ],
-    related: ["/pricing", "/blog/small-business-website-cost", "/reviews", "/blog/how-to-hire-a-web-designer-remotely"],
+    related: ["/pricing", "/blog/small-business-website-cost", "/reviews", "/blog/how-to-hire-a-web-designer-remotely", "/blog/what-to-prepare-before-building-a-website"],
   },
   {
     path: "/blog/small-business-website-cost",

@@ -1613,7 +1613,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "You'll still pay your domain and hosting or platform fees. If you want us to handle updates, backups and security, our Care Plan starts from $99 per month.",
       },
     ],
-    related: ["/services/website-redesign", "/blog/website-redesign-checklist", "/blog/small-business-website-cost", "/blog/signs-your-website-is-losing-customers"],
+    related: ["/services/website-redesign", "/blog/website-redesign-checklist", "/blog/small-business-website-cost", "/blog/signs-your-website-is-losing-customers", "/blog/what-to-prepare-before-building-a-website"],
   },
   {
     path: "/blog/how-to-get-your-business-on-google-maps",
@@ -2052,7 +2052,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "Most small business websites take 2 to 6 weeks. A simple Starter site can be ready in about 1 to 2 weeks, depending on how quickly the content and feedback come in.",
       },
     ],
-    related: ["/blog/website-builder-vs-web-designer", "/blog/small-business-website-cost", "/blog/facebook-page-vs-website", "/services/small-business-web-design"],
+    related: ["/blog/website-builder-vs-web-designer", "/blog/small-business-website-cost", "/blog/facebook-page-vs-website", "/services/small-business-web-design", "/blog/what-to-prepare-before-building-a-website"],
   },
   {
     path: "/blog/how-to-choose-a-domain-name",

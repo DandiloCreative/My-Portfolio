@@ -2296,4 +2296,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/small-business-website-security", "/blog/what-pages-does-a-small-business-website-need", "/pricing"],
   },
+  {
+    path: "/web-design-wisconsin",
+    kind: "service",
+    label: "Web Design in Wisconsin",
+    areaServed: ["Wisconsin"],
+    areaServedType: "State",
+    title: "Web Design for Wisconsin Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Wisconsin small businesses in Milwaukee, Madison, Green Bay, Appleton and Eau Claire, from manufacturers to tourism. From $300.",
+    eyebrow: "Wisconsin",
+    h1: "Affordable Web Design for Wisconsin Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Wisconsin small businesses from $300, working remotely and scheduling calls to suit Central time. You see and approve a design before we build, and you own the finished site.",
+      "Wisconsin small businesses include manufacturers and metal fabricators, dairy, cheese and farm businesses, breweries and restaurants, health care and insurance firms, trades and home services, and resorts, cabins and attractions in tourist areas. We design and build websites for businesses across Wisconsin, including Milwaukee, Madison, Green Bay, Appleton, Eau Claire and La Crosse. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Wisconsin businesses",
+        bullets: [
+          "Manufacturer, fabricator and supplier websites that show capabilities and a simple request-a-quote form",
+          "Dairy, cheese, farm stand and farmers market websites with product pages, seasonal updates and online ordering",
+          "Brewery, restaurant, supper club and cafe websites with menus, events and reservations",
+          "Resort, cabin, campground and outfitter websites with online booking and clear seasonal information",
+          "Trades and home services websites with quote forms, service areas and your licence details shown clearly",
+          "Clinic, dental, insurance and accountant websites that build trust before the first call",
+          "Online stores for Wisconsin makers and retailers, built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Manufacturers, farms and food producers",
+        paragraphs: [
+          "Wisconsin has a long tradition of manufacturing and of dairy and food production. Buyers, whether other businesses or shoppers, usually look at a website before they call, checking what you make, how to order and whether a real person will answer.",
+          "We build clear pages for each product or capability, a short quote or order form that asks for the details you need, and fast pages that work on a phone in a shop or on a farm. Food producers can add a simple online store, with shipping options you choose. We only publish certifications and customer names you give us permission to show.",
+        ],
+      },
+      {
+        heading: "Milwaukee, Madison, Green Bay and the Northwoods",
+        paragraphs: [
+          "Milwaukee and Madison are the largest markets, with Green Bay, Appleton, Eau Claire and La Crosse serving their own regions. Tourist areas such as Door County, the Wisconsin Dells and the northern lakes have businesses that depend on seasonal visitors, who usually search and book on their phones before they travel.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. For seasonal businesses we make opening dates, rates and booking easy to update. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Wisconsin has a data breach notification law, and other rules may apply depending on your industry, your customers and the data you hold. If you have customers in other states or countries, their laws can apply too. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Wisconsin",
+        paragraphs: [
+          "Sales tax in Wisconsin can include local taxes on top of the state tax, depending on where the sale is made, and what you sell can change how it is taxed. An online store needs its tax settings checked by your accountant before launch, including where your customers are. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licensing on your website",
+        paragraphs: [
+          "Wisconsin is on Central time. If you take bookings or show opening hours, we make sure the times are clear, which matters for visitors travelling from other time zones.",
+          "Licensing for contractors and trades in Wisconsin depends on the trade, and some credentials are issued by the state while others are set by your city or county. Check with the relevant office. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Wisconsin?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Milwaukee or Madison?",
+        a: "No. We're a remote team and work with Wisconsin businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a website for a resort, cabin or seasonal business?",
+        a: "Yes. We build websites with online booking, clear rates and opening dates, photo galleries and a simple way for you to update seasonal information.",
+      },
+      {
+        q: "Should I make a separate page for each town I serve?",
+        a: "Usually no. Near-identical town pages can look like spam to search engines. One strong page per service, plus a clear list of the areas you cover, works better. We only add a dedicated page when it has genuinely different content.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade and location, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+  },
 ];
