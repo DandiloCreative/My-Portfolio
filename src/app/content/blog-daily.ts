@@ -4,6 +4,103 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/website-accessibility-for-small-business",
+    kind: "blog",
+    label: "Website Accessibility for Small Business",
+    title: "Is Your Small Business Website Accessible?",
+    description:
+      "Website accessibility explained for small business owners: what it means, why it helps customers and sales, simple fixes you can check today, and what to ask a designer.",
+    eyebrow: "Checklist",
+    h1: "Website Accessibility for Small Businesses: A Plain-English Checklist",
+    date: "2026-12-08",
+    readMinutes: 7,
+    intro: [
+      "In short: an accessible website is one that people can use whatever their eyesight, hearing, movement or device. It is not a special extra for a few visitors. Clear text, good contrast, labelled forms and a site that works with a keyboard also make the site easier for everyone, including a customer squinting at a phone in bright sun.",
+      "Many owners only hear about accessibility when a designer mentions it or a letter arrives. This guide explains it without jargon, shows what you can check yourself in ten minutes, and tells you what to ask for before you pay for a new site.",
+    ],
+    sections: [
+      {
+        heading: "What website accessibility actually means",
+        paragraphs: [
+          "Accessibility means people with different needs can read, navigate and use your site. That includes people who are blind or have low vision, people who are deaf or hard of hearing, people who cannot use a mouse, and people with conditions that make busy pages hard to follow.",
+          "It also covers everyday situations: a broken wrist, a cracked screen, a noisy bus, an older relative who needs bigger text. The widely used reference is called WCAG (Web Content Accessibility Guidelines). You do not need to read it. A good designer works from it.",
+        ],
+      },
+      {
+        heading: "Why it matters for a small business",
+        paragraphs: [
+          "The first reason is simple: a customer who cannot use your site goes to a competitor. The second is that the same habits that help accessibility, such as clear headings, readable text and fast pages, also help visitors and search engines understand your site.",
+          "There is also a legal side. Rules differ by country, for example the Americans with Disabilities Act in the US, the Equality Act in the UK and provincial rules such as AODA in Ontario, Canada. How they apply to a specific business varies, so this is not legal advice. If you are worried, ask a qualified professional in your area.",
+        ],
+      },
+      {
+        heading: "Ten-minute checks you can do yourself",
+        paragraphs: ["Open your own site and try these. None needs special software."],
+        bullets: [
+          "Zoom the page to 200%. Can you still read everything without text overlapping or hiding?",
+          "Press the Tab key repeatedly. Can you reach every link, menu and button, and can you see where you are?",
+          "Look at your text colours. Is light grey text on a white background hard to read? Then it is hard for customers too.",
+          "Check your photos. Do important images have a short description (alt text) saying what they show?",
+          "Try your contact form. Does every box have a visible label, not only faint hint text that disappears?",
+          "View it on your phone. Are buttons big enough to tap without hitting the wrong one?",
+        ],
+      },
+      {
+        heading: "Common problems on small business sites",
+        paragraphs: [
+          "Most issues are ordinary design choices rather than hard technical faults. They are also usually fixable without rebuilding the whole site.",
+        ],
+        bullets: [
+          "Low-contrast text, especially on photos or coloured buttons.",
+          "Links that just say \"click here\" or \"read more\" with no clue where they go.",
+          "Images of text, such as a menu or price list saved as a picture, which screen readers cannot read.",
+          "Videos without captions, or sliders that move too fast to read.",
+          "Pop-ups that cannot be closed with the keyboard.",
+          "Headings used for size rather than structure, so the page has no clear outline.",
+        ],
+      },
+      {
+        heading: "What to ask your web designer",
+        paragraphs: [
+          "When you hire someone, ask plainly: will the site follow WCAG guidelines, and how will you test it? A good answer mentions checking contrast, keyboard use, heading order, alt text, form labels and a screen reader test on key pages.",
+          "Be wary of anyone who promises that a single plugin or overlay widget will make a site fully compliant. Add-ons can help in small ways, but real accessibility comes from how the pages are built. Also ask who fixes things later, because new pages and photos can bring new problems.",
+        ],
+      },
+      {
+        heading: "Fixing an existing site versus rebuilding",
+        paragraphs: [
+          "If your current site is reasonably built, many fixes are quick: stronger colours, better labels, descriptive link text and alt text. These can often be done as a small job or as part of regular care.",
+          "If the site relies on a heavy template with sliders, pop-ups and text inside images, a redesign may be cheaper than patching it. Our prices are on the pricing page: Redesign starts at $300, and a Care Plan is $99/month if you want someone keeping the site in good shape.",
+        ],
+      },
+      {
+        heading: "Want us to look at your site?",
+        paragraphs: [
+          "If you are not sure where your site stands, we can look at it with you. Request a free website audit at /free-website-audit and we will point out the clearest problems in plain English, including readability and mobile use. Or reach out through /contact and tell us what you need.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does my small business really need an accessible website?",
+        a: "It is good practice for any business, because it widens who can use your site. Legal duties depend on your country, region and type of business, so check with a qualified professional if you are unsure. Either way, readable, easy-to-use pages help every customer.",
+      },
+      {
+        q: "Can an accessibility plugin or overlay fix my site?",
+        a: "Not on its own. Widgets can add helpful options for some visitors, but they do not repair underlying problems like poor headings, missing labels or low contrast. The reliable fix is building and testing the pages properly.",
+      },
+      {
+        q: "How much does it cost to make a website accessible?",
+        a: "It depends on the current site. Small fixes can be quick and inexpensive, while a poorly built template may be better replaced. Ask for a clear quote after the designer has reviewed your pages.",
+      },
+      {
+        q: "What is alt text and do I need it?",
+        a: "Alt text is a short written description of an image, read aloud by screen readers and shown if the image fails to load. Add it to photos that carry meaning, such as products or your work, and keep it brief and honest.",
+      },
+    ],
+    related: ["/free-website-audit", "/pricing", "/blog/website-redesign-checklist"],
+  },
+  {
     path: "/blog/what-to-prepare-before-building-a-website",
     kind: "blog",
     label: "What to Prepare Before Building a Website",
