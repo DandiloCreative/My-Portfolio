@@ -260,7 +260,7 @@
   "date": "2026-12-07"
  },
  "/platforms": {
-  "hash": "cca10ea09e179da8",
+  "hash": "5aa3c9da46bfae06",
   "date": "2026-12-09"
  },
  "/portfolio": {
@@ -280,7 +280,7 @@
   "date": "2026-12-07"
  },
  "/services": {
-  "hash": "eb04e5e2de12fbea",
+  "hash": "e856125000cbfbba",
   "date": "2026-12-09"
  },
  "/services/ai-web-development": {
@@ -376,8 +376,8 @@
   "date": "2026-12-07"
  },
  "/services/small-business-web-design": {
-  "hash": "ae6f7ec7a837029a",
-  "date": "2026-12-07"
+  "hash": "060e1050d4cd69bf",
+  "date": "2026-12-09"
  },
  "/services/squarespace-web-design": {
   "hash": "8a4f4b46144fbc26",
@@ -495,6 +495,10 @@
   "hash": "d801c4bb79154ef8",
   "date": "2026-12-07"
  },
+ "/web-design-oregon": {
+  "hash": "d4ba9a7ebb06ebd9",
+  "date": "2026-12-09"
+ },
  "/web-design-pennsylvania": {
   "hash": "29cb6d0499c396eb",
   "date": "2026-12-07"
@@ -520,8 +524,8 @@
   "date": "2026-12-07"
  },
  "/web-design-usa": {
-  "hash": "9015afb2cadf9064",
-  "date": "2026-12-08"
+  "hash": "1b791dadee8c56ad",
+  "date": "2026-12-09"
  },
  "/web-design-vancouver": {
   "hash": "b041555fc9aa61de",

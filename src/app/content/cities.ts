@@ -2403,4 +2403,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
+  {
+    path: "/web-design-oregon",
+    kind: "service",
+    label: "Web Design in Oregon",
+    areaServed: ["Oregon"],
+    areaServedType: "State",
+    title: "Web Design for Oregon Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Oregon small businesses in Portland, Eugene, Salem, Bend and Medford, from craft food and wine to outdoor brands and trades. From $300.",
+    eyebrow: "Oregon",
+    h1: "Affordable Web Design for Oregon Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Oregon small businesses from $300, working remotely and scheduling calls to suit Pacific time. You see and approve a design before we build, and you own the finished site.",
+      "Oregon small businesses include craft breweries, wineries and food makers, outdoor and apparel brands, farms and nurseries, trades and home services, tech and software firms, health and wellness practices, and lodges, rentals and guides serving visitors to the coast, the mountains and the high desert. We design and build websites for businesses across Oregon, including Portland, Eugene, Salem, Bend and Medford. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Oregon businesses",
+        bullets: [
+          "Brewery, distillery, winery, cafe and food maker websites with menus, events, tasting bookings and online ordering",
+          "Outdoor, apparel and gear brand websites with online stores built on Shopify or WooCommerce",
+          "Farm, nursery and farm stand websites with product pages, seasonal updates and pickup or delivery options",
+          "Lodge, vacation rental, guide and outfitter websites with online booking and clear seasonal information",
+          "Trades and home services websites with quote forms, service areas and your licence details shown clearly",
+          "Clinic, studio and wellness practice websites with online booking and clear service pages",
+          "Software, design and consulting firm websites that explain what you do and make it easy to get in touch",
+        ],
+      },
+      {
+        heading: "Craft food, drink and outdoor brands",
+        paragraphs: [
+          "Oregon is known for craft beer, wine, food makers and outdoor brands, and customers usually look at a website before they visit, order or buy. They want to see what you make, where to find it and how to get it.",
+          "We build clear product and menu pages, tasting and event listings, and online stores with shipping options you choose. Pages are fast on a phone, which is how most visitors browse on the road or at a trailhead. We only publish awards, certifications and customer names you give us permission to show.",
+        ],
+      },
+      {
+        heading: "Portland, Eugene, Salem, Bend and Medford",
+        paragraphs: [
+          "Portland is the largest market, with Eugene, Salem, Bend and Medford each serving their own regions. Coastal towns, the Columbia Gorge and the Cascades have businesses that depend on seasonal visitors, who usually search and book on their phones before they travel.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. For seasonal businesses we make opening dates, rates and booking easy to update. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Oregon has a data breach notification law and a consumer privacy law. Whether the privacy law applies depends on the size of your business and the amount of personal data you handle, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Oregon",
+        paragraphs: [
+          "Oregon does not have a state sales tax, but if you sell to customers in other states, their sales tax rules may apply to your orders. An online store needs its tax settings checked by your accountant before launch, including where your customers are. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licensing on your website",
+        paragraphs: [
+          "Most of Oregon is on Pacific time, with a small part of the east on Mountain time. If you take bookings or show opening hours, we make sure the times are clear, which matters for visitors travelling from other time zones.",
+          "Construction contractors in Oregon are generally licensed through a state board, and other trades and professions have their own rules. Check with the relevant office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Oregon?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Portland or Bend?",
+        a: "No. We're a remote team and work with Oregon businesses online, with calls scheduled to suit Pacific time.",
+      },
+      {
+        q: "Can you build an online store for my brewery, winery or outdoor brand?",
+        a: "Yes. We build online stores on Shopify or WooCommerce with product pages, shipping options and secure checkout. Rules on shipping alcohol vary, so check what applies to you before you sell.",
+      },
+      {
+        q: "Should I make a separate page for each town I serve?",
+        a: "Usually no. Near-identical town pages can look like spam to search engines. One strong page per service, plus a clear list of the areas you cover, works better. We only add a dedicated page when it has genuinely different content.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade and location, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+  },
 ];

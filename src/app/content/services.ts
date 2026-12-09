@@ -309,8 +309,16 @@ export const servicePages: ContentPageData[] = [
         q: "Will I own my website?",
         a: "Yes. You own your website and everything we build for it, and your domain stays in your name.",
       },
+      {
+        q: "What do I need to give you to get started?",
+        a: "Your business name, what you sell or do, any logo and photos you have, and a few examples of websites you like. Don't worry if you don't have all of it: we can help you put the text together, and a free prototype shows you the direction before you commit. Our guide on what to prepare before a website is built has a full checklist.",
+      },
+      {
+        q: "Are domain and email included in the price?",
+        a: "Our prices cover design and building the website. A domain name usually costs about $10 to $20 a year and is registered in your name, and a business email address is usually a few dollars a month per person through Google Workspace or Microsoft 365. We tell you exactly what you'll pay, and to whom, in your written quote.",
+      },
     ],
-    related: ["/services/website-redesign", "/blog/small-business-website-examples", "/blog/website-builder-vs-web-designer", "/blog/small-business-website-cost"],
+    related: ["/services/website-redesign", "/blog/what-to-prepare-before-building-a-website", "/blog/small-business-website-examples", "/blog/website-builder-vs-web-designer", "/blog/small-business-website-cost"],
   },
   {
     path: "/services/wordpress-web-design",
