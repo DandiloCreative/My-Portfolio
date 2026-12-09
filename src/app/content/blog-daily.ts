@@ -876,7 +876,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "You should. With us, the code, the database and the hosting accounts are in your name, and you get documentation so any developer can continue the work.",
       },
     ],
-    related: ["/services/web-app-development", "/services/ai-web-development", "/services/custom-crm-development", "/blog/how-long-does-it-take-to-build-a-web-app", "/services/full-stack-web-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/pricing"],
+    related: ["/services/web-app-development", "/services/ai-web-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/blog/how-long-does-it-take-to-build-a-web-app", "/services/full-stack-web-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/pricing"],
   },
   {
     path: "/blog/auto-repair-shop-website-must-haves",

@@ -552,7 +552,7 @@ export const devPages: ContentPageData[] = [
         a: "A focused portal or internal tool often takes 6 to 12 weeks. Larger systems are delivered in phases, so you start using the first parts sooner.",
       },
     ],
-    related: ["/services/custom-crm-development", "/services/full-stack-web-development", "/services/nextjs-development", "/services/nestjs-development", "/services/laravel-development", "/services/django-development", "/blog/custom-web-app-cost", "/pricing"],
+    related: ["/services/custom-crm-development", "/services/custom-dashboard-development", "/services/full-stack-web-development", "/services/nextjs-development", "/services/nestjs-development", "/services/laravel-development", "/services/django-development", "/blog/custom-web-app-cost", "/pricing"],
   },
   {
     path: "/services/custom-crm-development",
@@ -637,7 +637,97 @@ export const devPages: ContentPageData[] = [
         a: "Yes. We're a remote team and build for small businesses in the US, UK, Canada, Europe and worldwide, with calls scheduled in your time zone. For European businesses we plan for GDPR from the start, such as collecting only the data you need.",
       },
     ],
-    related: ["/services/enterprise-web-development", "/services/full-stack-web-development", "/services/nestjs-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app", "/web-design-worldwide", "/pricing"],
+    related: ["/services/enterprise-web-development", "/services/full-stack-web-development", "/services/nestjs-development", "/services/custom-dashboard-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app", "/web-design-worldwide", "/pricing"],
+  },
+  {
+    path: "/services/custom-dashboard-development",
+    kind: "service",
+    label: "Custom Dashboard Development",
+    title: "Custom Dashboard and Internal Tool Development | Dandilo Digitals",
+    description:
+      "Custom dashboards, admin panels and internal tools that replace spreadsheets and manual reports, with live data from the systems you use. From $2,500.",
+    eyebrow: "Dashboards & Internal Tools",
+    h1: "Custom Dashboard and Internal Tool Development",
+    intro: [
+      "In short: Dandilo Digitals builds custom dashboards, admin panels and internal tools that pull your data into one place and show your team what's happening without anyone building a report by hand. Custom development starts from $2,500, a focused dashboard or internal tool usually takes about 4 to 8 weeks, you get a fixed quote first, and you own the code and the data. We work remotely with businesses worldwide.",
+      "If your team copies numbers between spreadsheets every week, logs into five tools to answer one question, or runs part of the business from a shared sheet that keeps breaking, a custom dashboard or internal tool is usually the fix.",
+    ],
+    sections: [
+      {
+        heading: "What can a custom dashboard or internal tool do?",
+        bullets: [
+          "Reporting dashboards: sales, leads, bookings, orders or stock on one screen, updated automatically",
+          "Admin panels: manage customers, products, bookings or content behind your website or app",
+          "Internal tools: replace a fragile spreadsheet with a proper app for quotes, jobs, approvals or stock",
+          "Client portals: let your customers log in to see their projects, documents, invoices or results",
+          "Alerts and scheduled reports: emails when a number goes above or below a limit, and weekly or monthly summaries",
+          "AI features where they help: summaries of the week's numbers, plain-English questions about your data, or sorting incoming requests",
+          "Team logins with roles, so each person sees and changes only what they should",
+        ],
+      },
+      {
+        heading: "Where does the data come from?",
+        paragraphs: [
+          "A dashboard is only as useful as the data behind it. We connect to the systems you already use through their APIs or exports, such as your website and CRM, payment tools like Stripe, accounting software, Shopify or WooCommerce, Google Analytics and Google Sheets, then store the results in a PostgreSQL or MySQL database so reports load fast and keep their history. If a tool has no API, we'll tell you early and suggest the best workaround.",
+        ],
+      },
+      {
+        heading: "Example: our own CRM dashboard",
+        paragraphs: [
+          "Our agency runs on a CRM and dashboard we built ourselves. It shows new leads, where they came from, which pages visitors read before getting in touch, the pipeline value and monthly reports, all from data collected automatically from our website. Your dashboard would be designed around your numbers and your team, not a copy of ours.",
+        ],
+      },
+      {
+        heading: "Custom dashboard or a tool like Power BI, Looker Studio or Retool?",
+        paragraphs: [
+          "Ready-made tools are a good first step. Looker Studio is free for Google data, Power BI suits teams already on Microsoft, and low-code builders like Retool get internal tools running quickly. A custom build makes sense when you need customers or partners to log in, per-user fees keep growing, you need actions as well as charts (approve, assign, invoice), or the dashboard needs to be part of your own product.",
+          "If a ready-made tool is enough for what you need, we'll say so.",
+        ],
+      },
+      {
+        heading: "How much does a custom dashboard cost and how long does it take?",
+        paragraphs: [
+          "Custom development starts from $2,500. A focused reporting dashboard or internal tool with a few screens usually takes about 4 to 8 weeks; tools with many data sources, customer logins or complex permissions are built in phases. You get a fixed quote for each phase before work starts, and hosting is billed by the provider in your name, often $10 to $100 a month for a small business tool.",
+        ],
+      },
+      {
+        heading: "How we build it",
+        bullets: [
+          "Discovery: which decisions the dashboard should help with, which numbers matter and where they live today",
+          "Plan: screens, data sources, refresh times and permissions, agreed in writing with a fixed quote",
+          "Build: React, Next.js and TypeScript for the screens, NestJS or Node.js for the API, with regular demos using your real data",
+          "Launch: testing against your existing reports, team training and handover documents",
+          "Support: a care plan for fixes, new reports and new data sources as you grow",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a custom dashboard cost?",
+        a: "With Dandilo Digitals, custom development starts from $2,500. The price depends on how many data sources, screens and user roles you need, and you get a fixed quote before work starts.",
+      },
+      {
+        q: "How long does it take to build an internal tool or admin dashboard?",
+        a: "A focused dashboard or internal tool usually takes about 4 to 8 weeks. Larger tools are delivered in phases so your team can start using the first part sooner.",
+      },
+      {
+        q: "Should I use Power BI or Looker Studio instead?",
+        a: "If you only need charts for your own team from data those tools already connect to, they're a good, cheaper choice. A custom dashboard is better when customers need to log in, you need actions as well as reports, or per-user fees are adding up.",
+      },
+      {
+        q: "Can you replace our spreadsheets with a proper app?",
+        a: "Yes. That's one of the most common internal tool projects. We import your existing data, keep what works about the spreadsheet and add logins, checks, history and reports.",
+      },
+      {
+        q: "Can the dashboard include AI?",
+        a: "Yes, where it helps. Common examples are written summaries of your numbers, asking questions about your data in plain English, and sorting incoming requests. We only add AI where it saves real time.",
+      },
+      {
+        q: "Who owns the dashboard and the data?",
+        a: "You do. The code, the database and the hosting accounts are in your name, and we hand over documentation so any developer can continue the work.",
+      },
+    ],
+    related: ["/services/custom-crm-development", "/services/web-app-development", "/services/ai-web-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/pricing"],
   },
   {
     path: "/services/expressjs-development",

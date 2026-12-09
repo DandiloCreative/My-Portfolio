@@ -72,7 +72,7 @@ export const servicePages: ContentPageData[] = [
         a: "Yes. We're a remote full stack team working with businesses in the US, UK, Canada, Europe and worldwide.",
       },
     ],
-    related: ["/services/web-app-development", "/services/full-stack-web-development", "/services/custom-crm-development", "/blog/custom-web-app-cost", "/pricing"],
+    related: ["/services/web-app-development", "/services/full-stack-web-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/blog/custom-web-app-cost", "/pricing"],
   },
   {
     path: "/services/web-app-development",
@@ -144,7 +144,7 @@ export const servicePages: ContentPageData[] = [
         a: "Yes. Our Care Plan starts from $99 a month for updates, backups, security monitoring and small changes, and new features are quoted as you need them.",
       },
     ],
-    related: ["/services/ai-web-development", "/services/mobile-app-development", "/services/custom-crm-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app"],
+    related: ["/services/ai-web-development", "/services/mobile-app-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app"],
   },
   {
     path: "/services/mobile-app-development",

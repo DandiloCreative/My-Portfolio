@@ -4,8 +4,8 @@
   "date": "2026-12-07"
  },
  "/blog": {
-  "hash": "807bb66dc7e5d876",
-  "date": "2026-12-07"
+  "hash": "fd33997f5e5fca5c",
+  "date": "2026-12-09"
  },
  "/blog/auto-repair-shop-website-must-haves": {
   "hash": "e2e7ba41ec28a17c",
@@ -28,8 +28,8 @@
   "date": "2026-12-07"
  },
  "/blog/custom-web-app-cost": {
-  "hash": "fc17f927b64f8cc5",
-  "date": "2026-12-07"
+  "hash": "495b41a842407219",
+  "date": "2026-12-09"
  },
  "/blog/dandilo-digitals-vs-fiverr-upwork-freelancers": {
   "hash": "05810b479baf8b05",
@@ -155,6 +155,10 @@
   "hash": "360a5aacd583de7a",
   "date": "2026-12-07"
  },
+ "/blog/website-accessibility-for-small-business": {
+  "hash": "4e58c939c4d45543",
+  "date": "2026-12-08"
+ },
  "/blog/website-builder-vs-web-designer": {
   "hash": "993224ae3ba4d17a",
   "date": "2026-12-07"
@@ -252,8 +256,8 @@
   "date": "2026-12-07"
  },
  "/platforms": {
-  "hash": "da43d9dd9d62b534",
-  "date": "2026-12-08"
+  "hash": "7ec3324252992272",
+  "date": "2026-12-09"
  },
  "/portfolio": {
   "hash": "5855370bc88af72e",
@@ -272,12 +276,12 @@
   "date": "2026-12-07"
  },
  "/services": {
-  "hash": "cb52599b088a5c08",
-  "date": "2026-12-08"
+  "hash": "29109f21ae49d6e9",
+  "date": "2026-12-09"
  },
  "/services/ai-web-development": {
-  "hash": "6e3094cda643cce2",
-  "date": "2026-12-07"
+  "hash": "17907543f79951fd",
+  "date": "2026-12-09"
  },
  "/services/backend-development": {
   "hash": "fcf058fad8d0463a",
@@ -292,8 +296,12 @@
   "date": "2026-12-07"
  },
  "/services/custom-crm-development": {
-  "hash": "09d78e787d271037",
-  "date": "2026-12-07"
+  "hash": "2e196aa6c2580f49",
+  "date": "2026-12-09"
+ },
+ "/services/custom-dashboard-development": {
+  "hash": "3f25972081a38ecd",
+  "date": "2026-12-09"
  },
  "/services/django-development": {
   "hash": "96d66b89b684d3ef",
@@ -304,8 +312,8 @@
   "date": "2026-12-07"
  },
  "/services/enterprise-web-development": {
-  "hash": "b06b9bf9d02d1a2f",
-  "date": "2026-12-07"
+  "hash": "4b86b9472d16b0d9",
+  "date": "2026-12-09"
  },
  "/services/expressjs-development": {
   "hash": "69fcb571d49422b7",
@@ -368,8 +376,8 @@
   "date": "2026-12-07"
  },
  "/services/web-app-development": {
-  "hash": "aaa069d1fea079b8",
-  "date": "2026-12-07"
+  "hash": "dff679c617a538cb",
+  "date": "2026-12-09"
  },
  "/services/website-maintenance": {
   "hash": "8b856df050ec285a",
