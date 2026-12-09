@@ -452,11 +452,11 @@ export const servicePages: ContentPageData[] = [
     label: "Ecommerce Web Design",
     title: "Ecommerce Web Design From $1,250 | Dandilo Digitals",
     description:
-      "Online stores from $1,250 on Shopify, WooCommerce and Wix. Clear product pages, payments and shipping set up, and a simple checkout that turns browsers into buyers.",
+      "Online stores from $1,250 on Shopify and WooCommerce. Clear product pages, payments and shipping set up, and a simple checkout that turns browsers into buyers.",
     eyebrow: "Ecommerce Web Design",
     h1: "Ecommerce Web Design That Turns Browsers Into Buyers",
     intro: [
-      "In short: Dandilo Digitals builds online stores on Shopify, WooCommerce and Wix from $1,250 (Online Store), with a fixed quote and a design you approve before we build.",
+      "In short: Dandilo Digitals builds online stores on Shopify and WooCommerce from $1,250 (Online Store), with a fixed quote and a design you approve before we build.",
       "An online store has one job: make it easy for people to find what they want and buy it. Confusing navigation, slow pages or a complicated checkout cost you sales every day.",
       "We design and build ecommerce websites on Shopify and WordPress (WooCommerce) that are easy to shop, look trustworthy and work beautifully on phones.",
     ],
@@ -470,12 +470,13 @@ export const servicePages: ContentPageData[] = [
           "Category navigation and search that help customers find products fast",
           "Payment, shipping and tax setup",
           "Email capture, abandoned cart and marketing integrations",
+          "SEO, AEO and GEO built in from launch, so Google and AI assistants can find and recommend your products",
         ],
       },
       {
         heading: "Choosing the right ecommerce platform",
         paragraphs: [
-          "Shopify is usually the best choice for stores that want an all-in-one platform with hosting, security and payments included. WooCommerce suits businesses that already use WordPress or need more flexibility. Wix works well for smaller catalogs and businesses that want simple management.",
+          "Shopify is usually the best choice for stores that want an all-in-one platform with hosting, security and payments included. WooCommerce suits businesses that already use WordPress or need more flexibility. For a small catalog, Squarespace can also work well.",
           "We'll help you pick the platform that fits your products, budget and plans for growth.",
         ],
       },
@@ -483,7 +484,7 @@ export const servicePages: ContentPageData[] = [
     faqs: [
       {
         q: "Which ecommerce platform do you recommend?",
-        a: "For most small businesses selling products online, Shopify is the simplest and most reliable. But WooCommerce and Wix are great in the right situations. We'll recommend the best fit during your free audit.",
+        a: "For most small businesses selling products online, Shopify is the simplest and most reliable. But WooCommerce is great in the right situations. We'll recommend the best fit during your free audit.",
       },
       {
         q: "Can you improve my existing online store?",
@@ -510,7 +511,215 @@ export const servicePages: ContentPageData[] = [
         a: "Yes. Most online shoppers browse on a phone, so we design product pages, the cart and checkout mobile-first and test them on phones, tablets and desktops.",
       },
     ],
-    related: ["/services/shopify-website-design", "/blog/shopify-website-cost", "/blog/shopify-vs-woocommerce", "/portfolio"],
+    related: ["/services/shopify-website-design", "/services/ecommerce-seo", "/services/ecommerce-geo", "/blog/shopify-website-cost", "/blog/shopify-vs-woocommerce", "/portfolio"],
+  },
+  {
+    path: "/services/ecommerce-seo",
+    kind: "service",
+    label: "Ecommerce SEO",
+    title: "Ecommerce SEO for Shopify and WooCommerce Stores | Dandilo Digitals",
+    description:
+      "Ecommerce SEO for online store owners: product and category pages, technical fixes, product schema and Google Merchant Center. SEO Setup from $600.",
+    eyebrow: "Ecommerce SEO",
+    h1: "Ecommerce SEO That Brings Shoppers to Your Products",
+    intro: [
+      "In short: Dandilo Digitals helps online store owners get found on Google for the products they sell. We fix the technical problems that hold stores back, rewrite product and category pages around what shoppers search for, add product structured data and set up Google Merchant Center so your products can show in free Shopping listings. Our SEO Setup starts from $600, you get a fixed quote after a free audit, and we work with Shopify and WooCommerce stores worldwide.",
+      "Most stores lose search traffic to the same handful of problems: product pages copied from the supplier, category pages with no text, duplicate URLs from filters and variants, and slow pages on phones. Fixing those is usually worth more than any amount of blogging.",
+    ],
+    sections: [
+      {
+        heading: "What does ecommerce SEO include?",
+        bullets: [
+          "Keyword research for products and categories: the exact words shoppers type, including model numbers, sizes and \"best\" and \"near me\" searches",
+          "Category (collection) pages written to rank, with helpful intros, filters that don't create duplicate pages and clear internal links",
+          "Product pages with unique titles, descriptions, image alt text and answers to common questions, instead of the manufacturer's copy",
+          "Technical SEO: crawl errors, duplicate and thin pages, canonical tags, redirects for old products, sitemaps and page speed on phones",
+          "Product structured data (schema) for price, stock, reviews, shipping and returns, so Google can show rich results",
+          "Google Merchant Center setup and product feed fixes, for free listings in Google Shopping",
+          "Google Search Console and Analytics set up, so you can see which searches bring sales",
+        ],
+      },
+      {
+        heading: "Shopify and WooCommerce SEO",
+        paragraphs: [
+          "Shopify handles a lot for you, but it also creates duplicate product URLs inside collections, fixed URL folders like /products/ and /collections/, and themes whose markup varies in quality. WooCommerce gives more control but depends on the right plugins, a fast host and careful settings. We know the quirks of both and fix them without breaking your store.",
+        ],
+      },
+      {
+        heading: "How long does ecommerce SEO take to work?",
+        paragraphs: [
+          "Technical fixes and Merchant Center listings can show results within weeks. Rankings for competitive product and category searches usually take three to six months or more, depending on your competition and how much work the store needs. Nobody can honestly guarantee a #1 ranking, and we won't.",
+        ],
+      },
+      {
+        heading: "SEO, AEO and GEO: how they fit together",
+        paragraphs: [
+          "SEO gets your store ranking in Google's normal results. AEO (answer engine optimisation) makes your pages the source for direct answers, such as Google's AI Overviews and featured snippets. GEO (generative engine optimisation) helps AI assistants like ChatGPT, Gemini, Copilot and Perplexity recommend your products. They build on the same foundations, so we plan all three together.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does ecommerce SEO cost?",
+        a: "Our SEO Setup starts from $600 and covers keyword research, on-page SEO for your key pages, Search Console and Analytics, and Google Merchant Center. Larger catalogues and ongoing monthly work are quoted after a free audit.",
+      },
+      {
+        q: "Do you do SEO for Shopify stores?",
+        a: "Yes. We fix Shopify's duplicate URL and theme issues, write collection and product pages, check product schema and connect your store to Google Merchant Center.",
+      },
+      {
+        q: "Should I write a blog for my online store?",
+        a: "Only after the product and category pages are in good shape. Buying guides and comparisons can help, but the pages that make money usually need the work first.",
+      },
+      {
+        q: "Can you fix product descriptions copied from the supplier?",
+        a: "Yes. We rewrite your best-selling and highest-value products first, with unique descriptions that answer what shoppers want to know, then give you a template for the rest.",
+      },
+      {
+        q: "Will SEO show my products in Google Shopping?",
+        a: "Free product listings in Google Shopping come from Google Merchant Center, which is included in our SEO Setup. Paid Shopping ads are a separate service.",
+      },
+      {
+        q: "Do you guarantee rankings?",
+        a: "No. No honest agency can, because Google decides. We tell you what we'll do, show you the results in Search Console and focus on the searches that bring sales.",
+      },
+    ],
+    related: ["/services/ecommerce-aeo", "/services/ecommerce-geo", "/blog/seo-aeo-geo-for-online-stores", "/services/ecommerce-web-design", "/services/shopify-website-design", "/pricing"],
+  },
+  {
+    path: "/services/ecommerce-aeo",
+    kind: "service",
+    label: "Ecommerce AEO",
+    title: "AEO for Online Stores: Answer Engine Optimisation | Dandilo Digitals",
+    description:
+      "Answer engine optimisation for online stores: make your product and category pages the answer in Google AI Overviews, featured snippets and voice search.",
+    eyebrow: "Answer Engine Optimisation",
+    h1: "AEO for Online Stores: Be the Answer Shoppers See First",
+    intro: [
+      "In short: AEO (answer engine optimisation) means shaping your store's pages so search engines can lift a clear answer from them, in Google's AI Overviews, featured snippets, \"People also ask\" boxes and voice assistants. For an online store, that means product and category pages that answer shoppers' real questions in plain language, backed by structured data. Dandilo Digitals does this as part of our SEO Setup, from $600, with a fixed quote after a free audit.",
+      "More and more searches end with an answer on the results page. If that answer comes from your store, you get the trust and often the click. If it comes from a competitor or a marketplace, you don't.",
+    ],
+    sections: [
+      {
+        heading: "What does AEO for an online store involve?",
+        bullets: [
+          "Finding the questions shoppers ask before buying: sizing, materials, compatibility, delivery times, returns and \"which one is best for…\"",
+          "Answer-first copy: a short, direct answer at the top of category pages and buying guides, then the detail",
+          "Product FAQs on each key product page, written from real customer questions and support emails",
+          "Structured data: Product, Offer, review, shipping and return policy markup, plus FAQ and breadcrumb markup where it fits",
+          "Comparison and \"best for\" content that helps shoppers choose between your own products",
+          "Clear, consistent facts everywhere: prices, stock, delivery and return policy the same on every page and in your Merchant Center feed",
+        ],
+      },
+      {
+        heading: "Why does AEO matter for ecommerce?",
+        paragraphs: [
+          "Google's AI Overviews and AI Mode summarise answers from pages they trust and pull product details from Google's Shopping data. Voice assistants read out a single answer. In both cases there's only room for one or two sources, so pages that answer clearly and carry correct structured data have a real advantage over pages that bury the answer under marketing copy.",
+        ],
+      },
+      {
+        heading: "AEO vs SEO",
+        paragraphs: [
+          "SEO is about ranking in the list of results. AEO is about being the answer itself. They share the same foundations, a fast, crawlable site with useful content, so AEO is best added on top of solid ecommerce SEO rather than instead of it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is AEO in ecommerce?",
+        a: "AEO, or answer engine optimisation, is making your store's pages easy for search engines and AI to quote as a direct answer, for example in Google's AI Overviews, featured snippets and voice search.",
+      },
+      {
+        q: "Is AEO different from SEO?",
+        a: "It builds on SEO. SEO helps you rank in the results; AEO helps your page become the answer shown above or instead of them. Most of the work, like clear content and structured data, helps both.",
+      },
+      {
+        q: "Do product FAQs help with AEO?",
+        a: "Yes, when they answer real questions shoppers ask, such as sizing, compatibility or delivery. They give search engines short, clear answers to show, and they also reduce returns and support emails.",
+      },
+      {
+        q: "Does my Shopify theme already have the right schema?",
+        a: "Many themes include basic product markup, but it's often missing reviews, shipping or return details, or it conflicts with an app. We test your pages and fill the gaps.",
+      },
+      {
+        q: "How much does AEO cost?",
+        a: "AEO is part of our SEO Setup, from $600. Stores that need many product FAQs or guides written get a fixed quote after a free audit.",
+      },
+      {
+        q: "How do I know if AEO is working?",
+        a: "We track the questions you're targeting, whether your pages appear in AI Overviews and featured snippets for them, and the clicks they bring in Google Search Console.",
+      },
+    ],
+    related: ["/services/ecommerce-seo", "/services/ecommerce-geo", "/blog/seo-aeo-geo-for-online-stores", "/services/ecommerce-web-design", "/pricing"],
+  },
+  {
+    path: "/services/ecommerce-geo",
+    kind: "service",
+    label: "Ecommerce GEO",
+    title: "Ecommerce GEO: Get Recommended by ChatGPT and AI | Dandilo Digitals",
+    description:
+      "Generative engine optimisation for ecommerce: help ChatGPT, Gemini, Copilot and Perplexity find, trust and recommend your store and products.",
+    eyebrow: "Generative Engine Optimisation",
+    h1: "GEO for Online Stores: Get Your Products Recommended by AI",
+    intro: [
+      "In short: GEO (generative engine optimisation) is the work that makes AI assistants like ChatGPT, Google Gemini, Microsoft Copilot and Perplexity more likely to mention and recommend your store when shoppers ask them what to buy. It combines clean product data and feeds, pages AI can read and quote, and trust signals from outside your site such as reviews and mentions. Dandilo Digitals starts it with our SEO Setup, from $600, with a fixed quote after a free audit.",
+      "Shoppers now ask AI assistants questions like \"what's the best waterproof hiking boot under $150?\" and get a short list of products back. If your store isn't in the data those assistants use, you're not on the list.",
+    ],
+    sections: [
+      {
+        heading: "Where do AI assistants get product recommendations?",
+        bullets: [
+          "Search indexes: ChatGPT search and Copilot draw heavily on Bing, and Gemini and Google's AI Mode on Google, so being indexed and well-ranked in both matters",
+          "Product data: Google uses Merchant Center feeds, Microsoft has its own Merchant Center, and ChatGPT and Perplexity show shopping results built from merchant and web product data",
+          "Reviews and mentions: review sites, marketplaces, Reddit, YouTube, \"best of\" articles and press about your brand",
+          "Your own pages: clear product facts, comparisons and answers that an AI can quote accurately",
+        ],
+      },
+      {
+        heading: "What does ecommerce GEO include?",
+        bullets: [
+          "An AI visibility check: we ask ChatGPT, Gemini, Copilot and Perplexity the questions your customers ask and record who gets recommended",
+          "Google and Microsoft Merchant Center feeds set up and cleaned up: titles, attributes, GTINs, prices, stock and images",
+          "Bing Webmaster Tools and Google Search Console, so both indexes can crawl every product",
+          "Product and category pages rewritten with specific, quotable facts: materials, sizes, use cases and who each product is for",
+          "Structured data and an llms.txt file that describe your store, policies and best sellers in plain language",
+          "A plan to earn reviews and mentions: review requests after purchase, listings on relevant comparison sites and outreach to niche publications",
+        ],
+      },
+      {
+        heading: "What GEO can and can't do",
+        paragraphs: [
+          "No one controls what an AI assistant says, and anyone promising guaranteed ChatGPT placement is guessing. What you can control is whether the assistants can find your products, understand them correctly and see other people vouching for them. We repeat the AI visibility check every month so you can see what's changing.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is GEO for ecommerce?",
+        a: "GEO, or generative engine optimisation, is improving your product data, pages and reputation so AI assistants like ChatGPT, Gemini, Copilot and Perplexity are more likely to recommend your store and products.",
+      },
+      {
+        q: "How do I get my products to show up in ChatGPT?",
+        a: "Make sure your store is indexed by Bing as well as Google, keep your product data complete and consistent, make product pages specific and easy to quote, and build reviews and mentions on other sites. OpenAI also accepts product feeds from merchants.",
+      },
+      {
+        q: "Is GEO different from AEO?",
+        a: "They overlap. AEO focuses on being the direct answer in search results like Google's AI Overviews. GEO focuses on being recommended inside AI chat assistants, which also depends on reviews and mentions beyond your own site.",
+      },
+      {
+        q: "Do I still need SEO if I do GEO?",
+        a: "Yes. AI assistants lean on search indexes and on the same signals SEO builds, so good ecommerce SEO is the foundation for GEO.",
+      },
+      {
+        q: "How much does GEO cost?",
+        a: "We start with our SEO Setup, from $600, which includes the AI visibility check and Merchant Center work. Ongoing monthly GEO work is quoted after a free audit.",
+      },
+      {
+        q: "How long before AI assistants mention my store?",
+        a: "It varies. Feed and indexing fixes can show up within weeks, while reviews and mentions build over months. We track it monthly so you can see the trend.",
+      },
+    ],
+    related: ["/services/ecommerce-seo", "/services/ecommerce-aeo", "/blog/seo-aeo-geo-for-online-stores", "/services/ai-web-development", "/services/shopify-website-design", "/pricing"],
   },
   {
     path: "/services/website-redesign",

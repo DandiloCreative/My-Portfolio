@@ -65,6 +65,7 @@ export const pricingPackages: PricingPackage[] = [
       "Google Search Console and Analytics",
       "Google Merchant Center setup",
     ],
+    link: "/services/ecommerce-seo",
   },
   {
     name: "Care Plan",

@@ -4,6 +4,95 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/seo-aeo-geo-for-online-stores",
+    kind: "blog",
+    label: "SEO vs AEO vs GEO for Online Stores",
+    title: "SEO vs AEO vs GEO for Online Stores: What's the Difference?",
+    description:
+      "SEO, AEO and GEO explained for ecommerce store owners: what each one means, how Google AI Overviews and ChatGPT pick products, and what to fix first.",
+    eyebrow: "Guide",
+    h1: "SEO vs AEO vs GEO: What Online Store Owners Need to Know",
+    date: "2026-12-09",
+    readMinutes: 7,
+    intro: [
+      "In short: SEO (search engine optimisation) gets your store ranking in Google and Bing results. AEO (answer engine optimisation) makes your pages the direct answer in places like Google's AI Overviews, featured snippets and voice search. GEO (generative engine optimisation) helps AI assistants such as ChatGPT, Gemini, Copilot and Perplexity recommend your products. All three rest on the same foundation: a fast store with complete product data and pages that clearly answer shoppers' questions.",
+      "Here's how each one works for an online store, how they differ, and the order to tackle them in if your time or budget is limited.",
+    ],
+    sections: [
+      {
+        heading: "What is SEO for an online store?",
+        paragraphs: [
+          "Ecommerce SEO is the work that helps your product and category pages rank when people search for what you sell. It covers technical health (crawling, duplicate URLs, speed), keyword-led category and product pages, internal links and product structured data. It's still where most store traffic from search comes from.",
+        ],
+      },
+      {
+        heading: "What is AEO for an online store?",
+        paragraphs: [
+          "AEO focuses on questions. Shoppers ask \"is merino wool itchy?\" or \"what size bike do I need for my height?\", and search engines increasingly show one answer at the top. AEO means answering those questions clearly on your pages, usually with a short direct answer first, product FAQs and the right schema, so your store becomes the source that's quoted.",
+        ],
+      },
+      {
+        heading: "What is GEO for an online store?",
+        paragraphs: [
+          "GEO is about AI assistants that recommend products in a conversation. They draw on search indexes (Bing for ChatGPT search and Copilot, Google for Gemini), on product data from merchant feeds and the web, and on what other people say about you in reviews, forums, videos and articles. GEO work makes sure your products are in that data, described correctly and backed by real reviews and mentions.",
+        ],
+      },
+      {
+        heading: "SEO vs AEO vs GEO at a glance",
+        bullets: [
+          "Goal: SEO wins a ranking, AEO wins the answer box, GEO wins a mention in an AI recommendation",
+          "Where it shows: SEO in the list of results, AEO in AI Overviews, snippets and voice, GEO in ChatGPT, Gemini, Copilot and Perplexity",
+          "Main levers: SEO uses technical fixes, keywords and links; AEO uses answer-first content, FAQs and schema; GEO uses product feeds, quotable facts, reviews and mentions",
+          "How to measure: SEO in Search Console rankings and clicks; AEO by checking which answers show your pages; GEO by asking the AI assistants your customers' questions every month",
+        ],
+      },
+      {
+        heading: "What should a store owner fix first?",
+        bullets: [
+          "1. Technical basics: every product indexed in Google and Bing, no duplicate pages, fast on phones",
+          "2. Product data: complete Google Merchant Center (and Microsoft Merchant Center) feeds with correct prices, stock, GTINs and images",
+          "3. Category and best-selling product pages: unique copy, clear facts and a short FAQ",
+          "4. Structured data: product, price, stock, reviews, shipping and returns",
+          "5. Reviews: ask every customer, and display them on product pages",
+          "6. Mentions: get listed in relevant comparison and \"best of\" articles in your niche",
+        ],
+      },
+      {
+        heading: "Can I do it myself?",
+        paragraphs: [
+          "Yes, much of it. Search Console, Bing Webmaster Tools and Merchant Center are free, and you know your customers' questions better than anyone. Where stores usually need help is technical fixes, schema, feed errors and rewriting large catalogues. Our SEO Setup starts from $600 and covers keyword research, on-page SEO for key pages, Search Console and Analytics, and Merchant Center.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the difference between SEO, AEO and GEO?",
+        a: "SEO helps you rank in search results, AEO helps your page become the direct answer in places like Google's AI Overviews, and GEO helps AI assistants like ChatGPT recommend your brand and products.",
+      },
+      {
+        q: "Is SEO dead because of AI?",
+        a: "No. AI assistants and AI Overviews draw on search indexes and the same quality signals SEO builds, so SEO is now the foundation for AEO and GEO rather than a replacement for them.",
+      },
+      {
+        q: "How do AI assistants choose which products to recommend?",
+        a: "They combine search results, product data from merchant feeds and the web, and what reviews, forums and articles say. Complete product data and real reviews make a store much more likely to be included.",
+      },
+      {
+        q: "Do I need separate agencies for SEO, AEO and GEO?",
+        a: "No. They overlap so much that it's best to plan them together. One plan that fixes your store, your product data and your content covers all three.",
+      },
+      {
+        q: "Does Shopify do SEO automatically?",
+        a: "Shopify handles some basics, like sitemaps and editable titles, but it doesn't write your content, fix duplicate collection URLs or keep your product data complete. Those still need work.",
+      },
+      {
+        q: "How much does ecommerce SEO, AEO and GEO cost?",
+        a: "With Dandilo Digitals, it starts with our SEO Setup from $600. Larger catalogues and ongoing monthly work are quoted after a free audit.",
+      },
+    ],
+    related: ["/services/ecommerce-seo", "/services/ecommerce-aeo", "/services/ecommerce-geo", "/services/ecommerce-web-design", "/blog/shopify-vs-woocommerce", "/pricing"],
+  },
+  {
     path: "/blog/website-accessibility-for-small-business",
     kind: "blog",
     label: "Website Accessibility for Small Business",

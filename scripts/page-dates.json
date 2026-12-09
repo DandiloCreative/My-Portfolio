@@ -4,7 +4,7 @@
   "date": "2026-12-07"
  },
  "/blog": {
-  "hash": "fd33997f5e5fca5c",
+  "hash": "f374c99e09080c29",
   "date": "2026-12-09"
  },
  "/blog/auto-repair-shop-website-must-haves": {
@@ -118,6 +118,10 @@
  "/blog/salon-website-must-haves": {
   "hash": "c4970cc0a7b73a93",
   "date": "2026-12-07"
+ },
+ "/blog/seo-aeo-geo-for-online-stores": {
+  "hash": "9c95b7420d8f6e92",
+  "date": "2026-12-09"
  },
  "/blog/shopify-vs-woocommerce": {
   "hash": "65c2c2367be04091",
@@ -256,7 +260,7 @@
   "date": "2026-12-07"
  },
  "/platforms": {
-  "hash": "7ec3324252992272",
+  "hash": "cca10ea09e179da8",
   "date": "2026-12-09"
  },
  "/portfolio": {
@@ -264,8 +268,8 @@
   "date": "2026-12-07"
  },
  "/pricing": {
-  "hash": "1488f30154698228",
-  "date": "2026-12-07"
+  "hash": "c1f5f1e4afe88d55",
+  "date": "2026-12-09"
  },
  "/privacy": {
   "hash": "f779f6fd31add679",
@@ -276,7 +280,7 @@
   "date": "2026-12-07"
  },
  "/services": {
-  "hash": "29109f21ae49d6e9",
+  "hash": "eb04e5e2de12fbea",
   "date": "2026-12-09"
  },
  "/services/ai-web-development": {
@@ -307,9 +311,21 @@
   "hash": "96d66b89b684d3ef",
   "date": "2026-12-07"
  },
+ "/services/ecommerce-aeo": {
+  "hash": "511e03f628f36aff",
+  "date": "2026-12-09"
+ },
+ "/services/ecommerce-geo": {
+  "hash": "1aaa446bd5772b8c",
+  "date": "2026-12-09"
+ },
+ "/services/ecommerce-seo": {
+  "hash": "373bc59ce56b9429",
+  "date": "2026-12-09"
+ },
  "/services/ecommerce-web-design": {
-  "hash": "9ac9246928c51f4b",
-  "date": "2026-12-07"
+  "hash": "8a1a7273ad219007",
+  "date": "2026-12-09"
  },
  "/services/enterprise-web-development": {
   "hash": "4b86b9472d16b0d9",
