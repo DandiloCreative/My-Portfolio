@@ -92,15 +92,17 @@ export const About = memo(function About() {
             ))}
           </ul>
           <a
-            href={FIVERR_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/contact"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white rounded-full px-8 py-4 font-bold uppercase tracking-wide shadow-[0_0_20px_rgba(124,58,237,0.4)] transition-all no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400"
           >
-            Hire Us on Fiverr
-            <ExternalLink className="w-5 h-5" aria-hidden="true" />
-            <span className="sr-only">(opens in a new tab)</span>
+            Get a Free Quote
           </a>
+          <p className="mt-4 text-sm text-zinc-400">
+            Prefer Fiverr?{" "}
+            <a href={FIVERR_URL} target="_blank" rel="noopener noreferrer" className="text-violet-300 hover:text-white inline-flex items-center gap-1">
+              Hire us there <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" /><span className="sr-only">(opens in a new tab)</span>
+            </a>
+          </p>
         </motion.div>
       </div>
     </section>

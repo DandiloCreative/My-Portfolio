@@ -118,9 +118,9 @@ export function LeadForm({ formName, submitLabel, idPrefix, variant = "contact",
 
       {!isPopup && <div className={`grid gap-5 ${isAudit ? "" : "sm:grid-cols-2"}`}>
         {!isAudit && (
-          <Field id={id("platform")} label="Platform">
-            <select id={id("platform")} name="platform" className={selectClass} value={data.platform} onChange={set("platform")} required>
-              <option value="" disabled className="bg-zinc-900">Choose one</option>
+          <Field id={id("platform")} label="Platform (optional)">
+            <select id={id("platform")} name="platform" className={selectClass} value={data.platform} onChange={set("platform")}>
+              <option value="" className="bg-zinc-900">Not sure yet</option>
               {PLATFORMS.map(([value, label]) => (
                 <option key={value} value={value} className="bg-zinc-900">{label}</option>
               ))}
@@ -137,7 +137,7 @@ export function LeadForm({ formName, submitLabel, idPrefix, variant = "contact",
         </Field>
       </div>}
 
-      <Field id={id("message")} label={isAudit ? "What would you like to improve? (optional)" : isPopup ? "Tell us about your project (optional)" : "Tell us about your project"}>
+      <Field id={id("message")} label={isAudit ? "What would you like to improve? (optional)" : "Tell us about your project (optional)"}>
         <Textarea
           id={id("message")}
           name="message"
@@ -145,7 +145,6 @@ export function LeadForm({ formName, submitLabel, idPrefix, variant = "contact",
           placeholder={isAudit ? "E.g. more enquiries, faster site, better on mobile…" : "What you need, any deadline, and anything else we should know"}
           value={data.message}
           onChange={set("message")}
-          required={!isAudit && !isPopup}
           className="bg-white/5 border-white/10 text-white placeholder-zinc-600 focus:border-violet-500/50 focus:ring-violet-500/30 rounded-xl resize-none p-4"
         />
       </Field>

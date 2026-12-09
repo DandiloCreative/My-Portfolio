@@ -6,7 +6,7 @@ import { LeadForm } from "./LeadForm";
 // Closing it (X, Escape or tapping outside) hides it for a day; sending the form hides it for good.
 // Add ?popup=1 to any page address to see it again after 3 seconds (for testing).
 const FORCE = typeof location !== "undefined" && new URLSearchParams(location.search).get("popup") === "1";
-const SHOW_AFTER_MS = FORCE ? 3_000 : 12_000;
+const SHOW_AFTER_MS = FORCE ? 3_000 : 45_000;
 const DISMISS_KEY = "dd_popup_dismissed_at";
 const SENT_KEY = "dd_popup_sent";
 const HIDE_FOR_MS = 24 * 60 * 60 * 1000;

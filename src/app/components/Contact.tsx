@@ -36,9 +36,9 @@ export function Contact({ isPage = false }: { isPage?: boolean }) {
           className="text-center mb-20 will-change-transform"
         >
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-cyan-400 font-semibold tracking-wider uppercase text-sm mb-4 block">Connect</span>
-          <Heading className="text-4xl md:text-5xl font-bold mb-6 text-white tracking-tight">Get Your Free Website Review</Heading>
+          <Heading className="text-4xl md:text-5xl font-bold mb-6 text-white tracking-tight">Get a Free Quote</Heading>
           <p className="text-lg md:text-xl text-zinc-200 max-w-2xl mx-auto font-light leading-relaxed">
-            Ready to architect your vision? Let's discuss requirements and scale.
+            Tell us what you need. We'll reply with honest advice and a fixed price, with no obligation.
           </p>
         </motion.div>
 
@@ -51,7 +51,7 @@ export function Contact({ isPage = false }: { isPage?: boolean }) {
             className="will-change-transform"
           >
             <Card className="p-8 md:p-10 bg-white/[0.02] border border-white/10 backdrop-blur-2xl rounded-[2rem] shadow-[0_0_50px_rgba(0,0,0,0.5)]">
-              <LeadForm formName="Contact form" submitLabel="Get Your Free Website Review" idPrefix="contact" />
+              <LeadForm formName="Contact form" submitLabel="Get My Free Quote" idPrefix="contact" />
             </Card>
           </motion.div>
 
@@ -63,7 +63,7 @@ export function Contact({ isPage = false }: { isPage?: boolean }) {
             transition={{ duration: 0.6 }}
           >
             <div>
-              <h3 className="text-3xl font-bold mb-8 text-white tracking-tight">Direct Comms</h3>
+              <h3 className="text-3xl font-bold mb-8 text-white tracking-tight">Prefer to talk directly?</h3>
               <div className="space-y-8">
                 <motion.div
                   className="flex items-center gap-6 group cursor-pointer will-change-transform"
@@ -73,7 +73,7 @@ export function Contact({ isPage = false }: { isPage?: boolean }) {
                     <Mail className="w-6 h-6 text-violet-400" />
                   </div>
                   <div>
-                    <p className="text-zinc-500 font-light text-sm mb-1 uppercase tracking-wider">Email Inquiry</p>
+                    <p className="text-zinc-500 font-light text-sm mb-1 uppercase tracking-wider">Email</p>
                     <a href="mailto:dandilodigitals@gmail.com" className="text-xl text-zinc-200 font-medium group-hover:text-white transition-colors">
                       dandilodigitals@gmail.com
                     </a>
@@ -103,9 +103,9 @@ export function Contact({ isPage = false }: { isPage?: boolean }) {
                     <MapPin className="w-6 h-6 text-indigo-400" />
                   </div>
                   <div>
-                    <p className="text-zinc-500 font-light text-sm mb-1 uppercase tracking-wider">Operating Base</p>
+                    <p className="text-zinc-500 font-light text-sm mb-1 uppercase tracking-wider">Where we work</p>
                     <p className="text-xl text-zinc-200 font-medium transition-colors">
-                      Global Remote Distribution
+                      Remote team for the US, UK, Canada, Europe and worldwide
                     </p>
                   </div>
                 </motion.div>
@@ -121,12 +121,12 @@ export function Contact({ isPage = false }: { isPage?: boolean }) {
             >
               <Card className="p-8 bg-gradient-to-br from-violet-600/10 to-transparent border-white/10 rounded-3xl relative overflow-hidden backdrop-blur-xl">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-violet-500/20 blur-3xl rounded-full"></div>
-                <h4 className="text-2xl font-bold mb-4 text-white tracking-tight relative z-10">Dandilo Advantage</h4>
+                <h4 className="text-2xl font-bold mb-4 text-white tracking-tight relative z-10">Why work with us</h4>
                 <ul className="space-y-3 text-zinc-400 font-light relative z-10 text-lg">
-                  <li className="flex items-center gap-3"><span className="text-violet-400">✦</span> 8+ Years Full-Stack Expertise</li>
-                  <li className="flex items-center gap-3"><span className="text-violet-400">✦</span> Highly Optimized Architectures</li>
-                  <li className="flex items-center gap-3"><span className="text-violet-400">✦</span> Dedicated Support Pipelines</li>
-                  <li className="flex items-center gap-3"><span className="text-violet-400">✦</span> Elite Performance Metrics</li>
+                  <li className="flex items-center gap-3"><span className="text-violet-400">✦</span> A fixed quote before any work starts</li>
+                  <li className="flex items-center gap-3"><span className="text-violet-400">✦</span> You approve the design before we build</li>
+                  <li className="flex items-center gap-3"><span className="text-violet-400">✦</span> You own your website, code and accounts</li>
+                  <li className="flex items-center gap-3"><span className="text-violet-400">✦</span> Support after launch from $99 a month</li>
                 </ul>
               </Card>
             </motion.div>

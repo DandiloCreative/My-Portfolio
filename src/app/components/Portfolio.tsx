@@ -217,24 +217,10 @@ export function Portfolio({ isPage = false }: { isPage?: boolean }) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-20px" }}
           transition={{ duration: 0.7, delay: 0.1 }}
-          className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-20 will-change-transform"
+          className="hidden"
         >
-          {portfolioStats.map((stat, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true, margin: "-20px" }}
-              transition={{ delay: i * 0.08, duration: 0.5 }}
-              className="will-change-transform"
-            >
-              <StatCounter
-                value={stat.value}
-                suffix={stat.suffix}
-                label={stat.label}
-                delay={i * 0.1}
-              />
-            </motion.div>
+          {false && portfolioStats.map((stat, i) => (
+            <StatCounter key={i} value={stat.value} suffix={stat.suffix} label={stat.label} delay={i * 0.1} />
           ))}
         </motion.div>
 
@@ -286,16 +272,6 @@ export function Portfolio({ isPage = false }: { isPage?: boolean }) {
                         {tag}
                       </span>
                     ))}
-                  </div>
-                  <div className="flex items-center gap-4">
-                    <div className="flex items-center gap-1.5 text-sm text-zinc-400">
-                      <Eye className="w-4 h-4" />
-                      <span>{featured.stats.views} views</span>
-                    </div>
-                    <div className="flex items-center gap-1.5 text-sm text-amber-400">
-                      <Star className="w-4 h-4 fill-amber-400" />
-                      <span>{featured.stats.rating}</span>
-                    </div>
                   </div>
                 </div>
               </div>
@@ -389,17 +365,6 @@ export function Portfolio({ isPage = false }: { isPage?: boolean }) {
                       >
                         <ExternalLink className="w-5 h-5 text-white" />
                       </motion.div>
-                    </div>
-                    {/* Stats overlay */}
-                    <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      <div className="flex items-center gap-1 text-xs text-white/80 bg-black/40 backdrop-blur-sm px-2 py-1 rounded-full">
-                        <Eye className="w-3 h-3" />
-                        <span>{project.stats.views}</span>
-                      </div>
-                      <div className="flex items-center gap-1 text-xs text-amber-400 bg-black/40 backdrop-blur-sm px-2 py-1 rounded-full">
-                        <Star className="w-3 h-3 fill-amber-400" />
-                        <span>{project.stats.rating}</span>
-                      </div>
                     </div>
                   </div>
 

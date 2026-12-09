@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef } from "react";
 import { motion, useInView } from "motion/react";
 
 export function StatsCounter() {
@@ -66,31 +66,7 @@ function StatItem({
   isVisible: boolean;
   index: number;
 }) {
-  const [count, setCount] = useState(0);
-
-  useEffect(() => {
-    if (!isVisible) {
-      setCount(0);
-      return;
-    }
-
-    const duration = 2000;
-    const steps = 60;
-    const increment = targetNumber / steps;
-    let current = 0;
-
-    const timer = setInterval(() => {
-      current += increment;
-      if (current >= targetNumber) {
-        setCount(targetNumber);
-        clearInterval(timer);
-      } else {
-        setCount(Math.floor(current));
-      }
-    }, duration / steps);
-
-    return () => clearInterval(timer);
-  }, [isVisible, targetNumber]);
+  // Shows the real number straight away: a counter caught mid-way ("76%") looked like a bad result
 
   return (
     <motion.div
@@ -100,7 +76,7 @@ function StatItem({
       transition={{ type: "spring", stiffness: 100, delay: index * 0.1 }}
     >
       <div className="text-5xl md:text-6xl font-bold bg-clip-text text-transparent bg-gradient-to-br from-white to-zinc-500 mb-3 tracking-tighter decoration-clone">
-        {count}{suffix}
+        {targetNumber}{suffix}
       </div>
       <div className="text-zinc-400 text-sm md:text-base font-light tracking-wide uppercase">
         {label}

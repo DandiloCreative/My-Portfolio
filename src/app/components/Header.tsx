@@ -1,5 +1,4 @@
 import { Menu, X, Facebook, Instagram, Linkedin } from "lucide-react";
-import { FIVERR_URL } from "../lib/fiverr";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence, useScroll, useMotionValueEvent, useMotionValue, useSpring, useTransform } from "motion/react";
 import { useNavigate, useLocation } from "react-router";
@@ -65,7 +64,7 @@ export function Header() {
     setIsScrolled(next > 0.5);
   });
 
-  const navMaxWidth = useTransform(progress, [0, 1], isMobile ? ["95vw", "60vw"] : ["78rem", "68rem"]);
+  const navMaxWidth = useTransform(progress, [0, 1], isMobile ? ["95vw", "84vw"] : ["78rem", "68rem"]);
   const pillPaddingY = useTransform(progress, [0, 1], isMobile ? [6, 2] : [8, 4]);
   const pillPaddingX = useTransform(progress, [0, 1], isMobile ? [12, 8] : [24, 16]);
   const logoHeight = useTransform(progress, [0, 1], isMobile ? [32, 22] : [40, 28]);
@@ -196,19 +195,24 @@ export function Header() {
             </motion.div>
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <a
-                href={FIVERR_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/contact"
+                onClick={(e) => goTo("contact", e)}
                 className={`flex items-center justify-center whitespace-nowrap bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 border-0 text-white hover:text-white rounded-full font-bold uppercase tracking-wider transition-all ${isScrolled ? "px-4 py-1 text-[10px]" : "px-5 py-2 text-xs"}`}
               >
-                Hire Us on Fiverr
-                <span className="sr-only"> (opens in a new tab)</span>
+                Get a Free Quote
               </a>
             </motion.div>
           </div>
 
           {/* Mobile Menu Button */}
-          <motion.div className="flex items-center gap-4 lg:hidden origin-right" style={{ scale: controlsScale }}>
+          <motion.div className="flex items-center gap-3 lg:hidden origin-right" style={{ scale: controlsScale }}>
+            <a
+              href="/contact"
+              onClick={(e) => goTo("contact", e)}
+              className="whitespace-nowrap bg-gradient-to-r from-violet-600 to-indigo-600 text-white hover:text-white rounded-full px-4 py-2 text-xs font-bold uppercase tracking-wide shadow-[0_0_14px_rgba(124,58,237,0.4)]"
+            >
+              Get a Quote
+            </a>
             <ThemeToggle />
             <button
               className="text-zinc-300 hover:text-white transition-colors p-2"
@@ -279,14 +283,11 @@ export function Header() {
                 </a>
               </div>
               <a
-                href={FIVERR_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => setIsMenuOpen(false)}
+                href="/contact"
+                onClick={(e) => goTo("contact", e)}
                 className="block w-full mt-2 bg-gradient-to-r from-violet-600 to-indigo-600 text-white hover:text-white rounded-full py-4 text-center text-lg font-semibold shadow-[0_0_20px_rgba(124,58,237,0.4)]"
               >
-                Hire Us on Fiverr
-                <span className="sr-only"> (opens in a new tab)</span>
+                Get a Free Quote
               </a>
             </motion.div>
           )}
