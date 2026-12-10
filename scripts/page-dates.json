@@ -8,7 +8,7 @@
   "date": "2026-12-10"
  },
  "/blog/ai-chatbot-for-small-business-website": {
-  "hash": "ed3477fc47f2e5d8",
+  "hash": "f73bad51c59f4571",
   "date": "2026-12-10"
  },
  "/blog/auto-repair-shop-website-must-haves": {
@@ -264,8 +264,8 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "76ebff2303b7cf04",
-  "date": "2026-12-09"
+  "hash": "93cfd7fa4eeefbdc",
+  "date": "2026-12-10"
  },
  "/portfolio": {
   "hash": "c57c504e45bc7b13",
@@ -284,11 +284,15 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "47159e948e7a140f",
-  "date": "2026-12-09"
+  "hash": "e11434664ebcc907",
+  "date": "2026-12-10"
+ },
+ "/services/ai-automation": {
+  "hash": "52730579220cbb4b",
+  "date": "2026-12-10"
  },
  "/services/ai-web-development": {
-  "hash": "ce01823d11ee97f2",
+  "hash": "787da39c9ab71e7c",
   "date": "2026-12-10"
  },
  "/services/backend-development": {

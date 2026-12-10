@@ -99,7 +99,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "It can be. Tell visitors they're talking to AI, collect only what you need, explain it in your privacy policy and choose AI providers and settings that don't use your data to train their models.",
       },
     ],
-    related: ["/services/ai-web-development", "/services/web-app-development", "/services/custom-crm-development", "/blog/custom-web-app-cost", "/pricing"],
+    related: ["/services/ai-web-development", "/services/ai-automation", "/services/web-app-development", "/services/custom-crm-development", "/blog/custom-web-app-cost", "/pricing"],
   },
   {
     path: "/blog/seo-aeo-geo-for-online-stores",

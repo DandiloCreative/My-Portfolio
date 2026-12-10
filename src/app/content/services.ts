@@ -72,7 +72,92 @@ export const servicePages: ContentPageData[] = [
         a: "Yes. We're a remote full stack team working with businesses in the US, UK, Canada, Europe and worldwide.",
       },
     ],
-    related: ["/services/web-app-development", "/blog/ai-chatbot-for-small-business-website", "/services/full-stack-web-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/blog/custom-web-app-cost", "/pricing"],
+    related: ["/services/ai-automation", "/services/web-app-development", "/blog/ai-chatbot-for-small-business-website", "/services/full-stack-web-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/blog/custom-web-app-cost", "/pricing"],
+  },
+  {
+    path: "/services/ai-automation",
+    kind: "service",
+    label: "AI Automation for Small Business",
+    title: "AI Automation Services for Small Businesses | Dandilo Digitals",
+    description:
+      "AI automation for small businesses: lead follow-up, email sorting, quotes, invoices and reports that run on their own, connected to the tools you already use.",
+    eyebrow: "AI Automation",
+    h1: "AI Automation for Small Businesses: Save Hours Every Week",
+    intro: [
+      "In short: AI automation means letting software handle the repetitive work in your business, such as replying to new enquiries, sorting emails, creating quotes and invoices, updating your CRM and sending reports, with AI reading and writing the parts that used to need a person. Dandilo Digitals builds these automations around the tools you already use, with a person approving anything important. Small automations get a fixed quote after a free call, custom AI systems start from $2,500, and you own everything we build.",
+      "Most small businesses lose hours every week copying details between emails, forms, spreadsheets and apps. The best first automation is usually the boring task your team repeats most often.",
+    ],
+    sections: [
+      {
+        heading: "What can a small business automate with AI?",
+        bullets: [
+          "Lead follow-up: every website or social media enquiry gets an instant, personal reply and lands in your CRM with a next step",
+          "Email and message sorting: AI reads incoming email, tags it (sales, support, invoice, spam) and drafts a reply for you to approve",
+          "Quotes and proposals: turn a form or call notes into a draft quote in your template",
+          "Invoices and receipts: pull the details out of PDFs and emails and send them to your accounting software",
+          "Booking and reminders: confirmations, reminders and follow-ups for appointments, with fewer no-shows",
+          "Reports: a weekly summary of sales, leads and bookings written in plain English and emailed to you",
+          "Reviews: ask happy customers for a review at the right moment and flag unhappy ones to you first",
+          "Content: first drafts of product descriptions, social posts or newsletters, checked by a person before they go out",
+        ],
+      },
+      {
+        heading: "How do you build AI automations?",
+        paragraphs: [
+          "For simple jobs we use automation platforms such as Zapier, Make or n8n to connect the tools you already have, like Gmail or Outlook, Google Sheets, your CRM, Stripe, Shopify or your booking system. When a job needs more, such as your own data, custom rules or higher volumes, we build it as part of a full stack app with React, NestJS and a PostgreSQL database, connected to AI models from OpenAI, Anthropic Claude or Google Gemini through their official APIs.",
+          "Every automation has limits and checks: a person approves anything that goes to a customer or moves money, everything is logged so you can see what happened, and spending caps keep AI costs predictable.",
+        ],
+      },
+      {
+        heading: "Example: the automations in our own CRM",
+        paragraphs: [
+          "Our agency runs on a CRM we built ourselves. When someone sends an enquiry from our website, it creates the lead and contact, alerts the team, sends the customer an automatic reply, opens a conversation in the inbox, separates sales pitches from real enquiries and adds the lead to our monthly report, all without anyone touching it. We build the same kind of automation for clients, designed around their business.",
+        ],
+      },
+      {
+        heading: "Which task should I automate first?",
+        bullets: [
+          "Pick a task that happens often, at least several times a week",
+          "Choose one that follows the same steps each time",
+          "Start where a delay costs you money, such as replying to new leads",
+          "Count the time it takes now, so you can see what the automation saves",
+          "Leave judgement calls, like pricing exceptions or complaints, with a person",
+        ],
+      },
+      {
+        heading: "What does AI automation cost?",
+        paragraphs: [
+          "Small automations that connect two or three tools get a fixed quote after a free call. Custom AI systems with their own database, dashboard or customer-facing features start from $2,500. Automation platforms and AI providers bill their usage fees to you directly, and we estimate those with you before we build. Our Care Plan, from $99 a month, keeps automations running when the tools they connect to change.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is AI automation for small business?",
+        a: "It's using software and AI to handle repetitive tasks, such as replying to enquiries, sorting email, creating quotes and sending reports, so your team spends less time on admin and more on customers.",
+      },
+      {
+        q: "How much does AI automation cost for a small business?",
+        a: "Small automations get a fixed quote after a free call. Custom AI systems with Dandilo Digitals start from $2,500. Platform and AI usage fees are billed to you by the providers and are estimated before we start.",
+      },
+      {
+        q: "Do I need to change the tools I use?",
+        a: "Usually not. We connect the tools you already have, such as Gmail, Outlook, Google Sheets, your CRM, Stripe, Shopify or your booking system, as long as they offer an integration or API.",
+      },
+      {
+        q: "Zapier, Make or n8n: which is best?",
+        a: "Zapier is the easiest and has the most integrations, Make handles more complex flows for less, and n8n can be self-hosted for more control. We recommend one based on your tools, volume and budget.",
+      },
+      {
+        q: "Will AI send things to my customers without me checking?",
+        a: "Only if you want it to. For anything important, such as quotes, refunds or complaints, the AI drafts and a person approves before it goes out.",
+      },
+      {
+        q: "Is my business data safe?",
+        a: "We send AI only the information a task needs, keep your data in your own accounts and use business API settings that don't use your data to train public models. For UK and European businesses we plan for GDPR from the start.",
+      },
+    ],
+    related: ["/services/ai-web-development", "/blog/ai-chatbot-for-small-business-website", "/services/custom-crm-development", "/services/custom-dashboard-development", "/services/web-app-development", "/pricing"],
   },
   {
     path: "/services/web-app-development",
