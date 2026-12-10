@@ -72,7 +72,7 @@ export const servicePages: ContentPageData[] = [
         a: "Yes. We're a remote full stack team working with businesses in the US, UK, Canada, Europe and worldwide.",
       },
     ],
-    related: ["/services/web-app-development", "/services/full-stack-web-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/blog/custom-web-app-cost", "/pricing"],
+    related: ["/services/web-app-development", "/blog/ai-chatbot-for-small-business-website", "/services/full-stack-web-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/blog/custom-web-app-cost", "/pricing"],
   },
   {
     path: "/services/web-app-development",

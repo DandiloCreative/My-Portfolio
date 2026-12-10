@@ -4,6 +4,104 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/ai-chatbot-for-small-business-website",
+    kind: "blog",
+    label: "AI Chatbot for a Small Business Website",
+    title: "AI Chatbot for a Small Business Website: Cost, Uses and Is It Worth It?",
+    description:
+      "Should your small business website have an AI chatbot? What it can do, what it costs to build and run, the risks, and how to add one that gives correct answers.",
+    eyebrow: "Guide",
+    h1: "AI Chatbots for Small Business Websites: What They Cost and When They're Worth It",
+    date: "2026-12-10",
+    readMinutes: 7,
+    intro: [
+      "In short: an AI chatbot is worth adding to a small business website when visitors ask the same questions again and again, enquiries arrive outside working hours, or your team spends hours answering emails a page could answer. A good one answers only from your own content, collects contact details and hands over to a person. A ready-made chatbot tool costs a monthly subscription; a custom AI assistant with Dandilo Digitals starts from $2,500, plus usage fees from the AI provider, usually modest for a small site.",
+      "A badly set up chatbot does more harm than having none: wrong prices, made-up policies and no way to reach a human. Here's what a chatbot can do, what it costs, the risks and how to get it right.",
+    ],
+    sections: [
+      {
+        heading: "What can an AI chatbot do on a small business website?",
+        bullets: [
+          "Answer common questions 24/7: prices, opening hours, services, delivery, returns and booking rules",
+          "Capture leads: ask a few questions and send the name, contact details and request to your inbox or CRM",
+          "Book appointments or calls by connecting to your booking system",
+          "Help shoppers find the right product in an online store and answer questions about sizes, stock and shipping",
+          "Point visitors to the right page, form or person instead of leaving them to search",
+          "Answer in the visitor's language, which helps if you serve customers in more than one country",
+        ],
+      },
+      {
+        heading: "Does my business need an AI chatbot?",
+        paragraphs: [
+          "Probably yes if you get many repeat questions, lots of out-of-hours visits, or customers in other time zones. Probably not yet if your site gets little traffic, most customers phone you, or each enquiry needs a detailed conversation. In that case, a clear FAQ section, a short contact form and a WhatsApp button usually bring more enquiries for less money.",
+        ],
+      },
+      {
+        heading: "How much does an AI chatbot cost?",
+        bullets: [
+          "Ready-made chatbot tools: a monthly subscription, and some also charge per conversation or per answered question. Quick to set up, but limited in how far you can customise them and connect them to your systems",
+          "Custom AI assistant: built around your content, your CRM and your booking or store system. With Dandilo Digitals, custom development starts from $2,500 with a fixed quote",
+          "AI usage fees: the AI provider (such as OpenAI, Anthropic or Google) bills by usage. For a small business site this is usually modest, and spending limits keep it predictable",
+          "Upkeep: keeping answers current when prices, services or policies change. Our Care Plan starts from $99 a month",
+        ],
+      },
+      {
+        heading: "What are the risks of an AI chatbot?",
+        bullets: [
+          "Wrong answers: an AI can sound confident and still be wrong, so it must answer only from your approved content",
+          "Promises you can't keep: limit what it may say about prices, discounts, refunds and legal or medical topics",
+          "Frustrated customers: always give a clear way to reach a person by email, phone or WhatsApp",
+          "Privacy: collect only the details you need, tell visitors they're chatting with AI, and plan for GDPR if you serve the UK or Europe",
+          "Slower pages: a heavy chat widget can slow your site, so it should load only after the page itself",
+        ],
+      },
+      {
+        heading: "How do you add an AI chatbot that gives correct answers?",
+        bullets: [
+          "1. List the top 20 to 30 questions customers ask, from emails, calls and reviews",
+          "2. Make sure your website answers them clearly, because the chatbot will learn from those pages",
+          "3. Connect the chatbot to your own content only, with rules on what it must not answer",
+          "4. Send every lead and conversation to your inbox or CRM",
+          "5. Test it with real questions, including awkward ones, before it goes live",
+          "6. Read the conversations each month and fix the answers it gets wrong",
+        ],
+      },
+      {
+        heading: "Ready-made tool or custom AI assistant?",
+        paragraphs: [
+          "Start with a ready-made tool if you mainly need answers to simple questions and your website platform supports one. Choose a custom AI assistant when you need it to work with your own systems, such as your CRM, booking system, product catalogue or customer accounts, when you want full control over what it says, or when per-conversation fees would keep growing with your traffic.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does an AI chatbot cost for a small business?",
+        a: "Ready-made tools charge a monthly subscription, sometimes plus a fee per conversation. A custom AI assistant with Dandilo Digitals starts from $2,500, plus usage fees billed by the AI provider, which are usually modest for a small business site.",
+      },
+      {
+        q: "Can I add an AI chatbot to my WordPress, Shopify or Squarespace website?",
+        a: "Usually, yes. Most platforms support a chat widget, and a custom assistant can be added to WordPress, Shopify and custom-coded sites. We check your platform before quoting.",
+      },
+      {
+        q: "Will an AI chatbot give customers wrong information?",
+        a: "It can if it's set up badly. Limiting it to your own approved content, blocking topics like discounts and refunds, and offering a person to talk to keeps mistakes rare.",
+      },
+      {
+        q: "Does an AI chatbot replace my customer service?",
+        a: "No. It handles repeat questions and collects enquiries, so your team spends its time on customers who need a person.",
+      },
+      {
+        q: "Do AI chatbots help with SEO?",
+        a: "Not directly. What helps SEO, and AI search, is publishing clear answers on your pages, which is also what makes a chatbot accurate. A heavy chat widget can slow your site, so it should load after the page.",
+      },
+      {
+        q: "Is an AI chatbot GDPR compliant?",
+        a: "It can be. Tell visitors they're talking to AI, collect only what you need, explain it in your privacy policy and choose AI providers and settings that don't use your data to train their models.",
+      },
+    ],
+    related: ["/services/ai-web-development", "/services/web-app-development", "/services/custom-crm-development", "/blog/custom-web-app-cost", "/pricing"],
+  },
+  {
     path: "/blog/seo-aeo-geo-for-online-stores",
     kind: "blog",
     label: "SEO vs AEO vs GEO for Online Stores",
