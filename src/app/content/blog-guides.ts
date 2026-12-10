@@ -347,6 +347,6 @@ export const guidePosts: ContentPageData[] = [
         a: "Daily for most business websites, and before every update. Keep backups somewhere other than your website's own server, and test that you can restore one.",
       },
     ],
-    related: ["/services/website-maintenance", "/free-website-audit", "/blog/small-business-website-hosting-and-email", "/blog/why-is-my-website-slow", "/services/wordpress-web-design"],
+    related: ["/services/website-maintenance", "/free-website-audit", "/blog/small-business-website-hosting-and-email", "/blog/why-is-my-website-slow", "/services/wordpress-web-design", "/blog/website-accessibility-for-small-business"],
   },
 ];

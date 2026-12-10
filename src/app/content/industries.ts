@@ -307,7 +307,7 @@ export const industryPages: ContentPageData[] = [
         a: "Most law firm websites take 2 to 6 weeks, depending on the number of pages and how quickly your text and photos are ready.",
       },
     ],
-    related: ["/services/wordpress-web-design", "/services/small-business-web-design", "/blog/how-to-choose-a-web-designer", "/blog/law-firm-website-must-haves"],
+    related: ["/services/wordpress-web-design", "/services/small-business-web-design", "/blog/how-to-choose-a-web-designer", "/blog/law-firm-website-must-haves", "/blog/website-accessibility-for-small-business"],
   },
   {
     path: "/industries/nonprofit-web-design",
@@ -596,6 +596,6 @@ export const industryPages: ContentPageData[] = [
         a: "Yes, as long as you have each patient's written consent to use them online. We add them to the relevant treatment pages in a gallery that loads quickly on phones.",
       },
     ],
-    related: ["/services/small-business-web-design", "/services/website-redesign", "/industries/therapist-web-design", "/blog/online-booking-for-small-business-website"],
+    related: ["/services/small-business-web-design", "/services/website-redesign", "/industries/therapist-web-design", "/blog/online-booking-for-small-business-website", "/blog/website-accessibility-for-small-business"],
   },
 ];

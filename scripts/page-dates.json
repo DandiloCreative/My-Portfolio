@@ -152,8 +152,8 @@
   "date": "2026-12-09"
  },
  "/blog/small-business-website-security": {
-  "hash": "8530a605eeda3455",
-  "date": "2026-12-09"
+  "hash": "56099305f3e094a2",
+  "date": "2026-12-10"
  },
  "/blog/uk-small-business-website-checklist": {
   "hash": "f3771c1551e4df64",
@@ -240,12 +240,12 @@
   "date": "2026-12-09"
  },
  "/industries/dentist-web-design": {
-  "hash": "9ca0d5ffd46ec57f",
-  "date": "2026-12-09"
+  "hash": "b04b29f677dcab47",
+  "date": "2026-12-10"
  },
  "/industries/law-firm-web-design": {
-  "hash": "6f4b7b265a868dd9",
-  "date": "2026-12-09"
+  "hash": "4268eff729112185",
+  "date": "2026-12-10"
  },
  "/industries/nonprofit-web-design": {
   "hash": "358f9a8af5f6db02",
@@ -264,7 +264,7 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "93cfd7fa4eeefbdc",
+  "hash": "1e5f311e8a840d8e",
   "date": "2026-12-10"
  },
  "/portfolio": {
@@ -284,7 +284,7 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "e11434664ebcc907",
+  "hash": "55167cb481b09615",
   "date": "2026-12-10"
  },
  "/services/ai-automation": {
@@ -532,8 +532,12 @@
   "date": "2026-12-09"
  },
  "/web-design-usa": {
-  "hash": "556a02ef9d96edb8",
-  "date": "2026-12-09"
+  "hash": "ec18509706aefbfe",
+  "date": "2026-12-10"
+ },
+ "/web-design-utah": {
+  "hash": "d10f87bccb8f2921",
+  "date": "2026-12-10"
  },
  "/web-design-vancouver": {
   "hash": "96837aea037946b4",

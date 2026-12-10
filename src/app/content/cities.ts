@@ -2510,4 +2510,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
+  {
+    path: "/web-design-utah",
+    kind: "service",
+    label: "Web Design in Utah",
+    areaServed: ["Utah"],
+    areaServedType: "State",
+    title: "Web Design for Utah Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Utah small businesses in Salt Lake City, Provo, Ogden, St. George and Park City, from software firms to outdoor and tourism. From $300.",
+    eyebrow: "Utah",
+    h1: "Affordable Web Design for Utah Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Utah small businesses from $300, working remotely and scheduling calls to suit Mountain time. You see and approve a design before we build, and you own the finished site.",
+      "Utah small businesses include software and tech start-ups, home builders and trades, health and wellness companies, online and direct-sales brands, outdoor and adventure operators, ski and resort lodging, farms and food makers, and professional firms. We design and build websites for businesses across Utah, including Salt Lake City, Provo and Orem, Ogden, St. George and Park City. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Utah businesses",
+        bullets: [
+          "Software, start-up and tech company websites that explain the product clearly and make it easy to book a demo or get in touch",
+          "Online stores for wellness, supplement, apparel and gear brands built on Shopify or WooCommerce",
+          "Home builder, remodeller and trades websites with quote forms, service areas and your licence details shown clearly",
+          "Tour, guide, outfitter, lodge and vacation rental websites with online booking and clear seasonal information",
+          "Clinic, dental, therapy and fitness studio websites with online booking and clear service pages",
+          "Farm, bakery, cafe and food maker websites with menus, ordering and pickup details",
+          "Accountant, lawyer, consultant and agency websites that build trust and bring in enquiries",
+        ],
+      },
+      {
+        heading: "Tech, online brands and professional firms",
+        paragraphs: [
+          "Utah has a large tech and online business community, so many of your customers and competitors are comfortable buying and comparing online. A clear, fast website is the first thing they judge you on.",
+          "For software and service firms we write plain-English pages about what you do, who it's for and what it costs, with a clear next step. For online brands we build stores with the product pages, shipping options and secure checkout you choose. We only publish awards, certifications and customer names you give us permission to show.",
+        ],
+      },
+      {
+        heading: "Salt Lake City, Provo, Ogden, St. George and Park City",
+        paragraphs: [
+          "The Wasatch Front, from Ogden through Salt Lake City to Provo, is where most Utah businesses are based, while St. George and the south, and mountain towns such as Park City, depend more on visitors and seasonal trade. Visitors to the national parks, ski areas and lakes usually search and book on their phones before they travel.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. For seasonal businesses we make opening dates, rates and booking easy to update. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Utah has a data breach notification law and a consumer privacy law. Whether the privacy law applies depends on the size and revenue of your business and the amount of personal data you handle, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Utah",
+        paragraphs: [
+          "Sales tax in Utah can include both state and local amounts, and if you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licensing on your website",
+        paragraphs: [
+          "Utah is on Mountain time and observes daylight saving. If you take bookings or show opening hours, we make sure the times are clear, which matters for visitors travelling from other time zones.",
+          "Construction contractors in Utah are generally licensed through the state, and other trades and professions have their own rules. Check with the relevant office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Utah?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Salt Lake City or Provo?",
+        a: "No. We're a remote team and work with Utah businesses online, with calls scheduled to suit Mountain time.",
+      },
+      {
+        q: "Can you build an online store for my wellness or gear brand?",
+        a: "Yes. We build online stores on Shopify or WooCommerce with product pages, shipping options and secure checkout. Some products, such as supplements, have their own labelling and advertising rules, so check what applies before you sell.",
+      },
+      {
+        q: "Should I make a separate page for each town I serve?",
+        a: "Usually no. Near-identical town pages can look like spam to search engines. One strong page per service, plus a clear list of the areas you cover, works better. We only add a dedicated page when it has genuinely different content.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade and location, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+  },
 ];
