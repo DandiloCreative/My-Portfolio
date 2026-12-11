@@ -876,8 +876,16 @@ export const servicePages: ContentPageData[] = [
         q: "How do I know whether to redesign or start again?",
         a: "Ask for a free website audit. We'll look at your current site's design, speed, mobile experience and search setup, and tell you honestly whether a redesign or a rebuild makes more sense.",
       },
+      {
+        q: "Will my website go offline while you redesign it?",
+        a: "No. We build the new design separately and show it to you for approval, while your current site stays live. We only switch over once you are happy with it, and we check the main pages, forms and redirects straight after launch.",
+      },
+      {
+        q: "What do I need to give you to start a redesign?",
+        a: "Access to your current website and domain, your logo and brand colours if you have them, and a short list of what works and what doesn't. Our guide to what to prepare before your website is built has the full checklist, and we can help you find any logins you have lost.",
+      },
     ],
-    related: ["/blog/website-redesign-cost", "/blog/website-redesign-checklist", "/blog/signs-your-website-is-losing-customers", "/contact"],
+    related: ["/blog/website-redesign-cost", "/blog/what-to-prepare-before-building-a-website", "/blog/website-redesign-checklist", "/blog/signs-your-website-is-losing-customers", "/contact"],
   },
   {
     path: "/services/landing-page-design",

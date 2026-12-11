@@ -264,8 +264,8 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "1e5f311e8a840d8e",
-  "date": "2026-12-10"
+  "hash": "0e7e4f44bbe780d4",
+  "date": "2026-12-11"
  },
  "/portfolio": {
   "hash": "c57c504e45bc7b13",
@@ -284,8 +284,8 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "55167cb481b09615",
-  "date": "2026-12-10"
+  "hash": "61086a9b87b34925",
+  "date": "2026-12-11"
  },
  "/services/ai-automation": {
   "hash": "52730579220cbb4b",
@@ -408,8 +408,8 @@
   "date": "2026-12-09"
  },
  "/services/website-redesign": {
-  "hash": "5de0ad562c1830ac",
-  "date": "2026-12-09"
+  "hash": "5b7263e7968e88cc",
+  "date": "2026-12-11"
  },
  "/services/wordpress-web-design": {
   "hash": "780912fb1594213e",
@@ -487,6 +487,10 @@
   "hash": "11c58f8a75ca3ddb",
   "date": "2026-12-09"
  },
+ "/web-design-nevada": {
+  "hash": "a4ef21785d90e1d3",
+  "date": "2026-12-11"
+ },
  "/web-design-new-jersey": {
   "hash": "459d8d79b5b25bc4",
   "date": "2026-12-09"
@@ -532,8 +536,8 @@
   "date": "2026-12-09"
  },
  "/web-design-usa": {
-  "hash": "ec18509706aefbfe",
-  "date": "2026-12-10"
+  "hash": "1998d61f0fb511ef",
+  "date": "2026-12-11"
  },
  "/web-design-utah": {
   "hash": "d10f87bccb8f2921",

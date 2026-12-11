@@ -2617,4 +2617,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
+  {
+    path: "/web-design-nevada",
+    kind: "service",
+    label: "Web Design in Nevada",
+    areaServed: ["Nevada"],
+    areaServedType: "State",
+    title: "Web Design for Nevada Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Nevada small businesses in Las Vegas, Henderson, Reno, Sparks and Carson City, from hospitality and events to trades. From $300.",
+    eyebrow: "Nevada",
+    h1: "Affordable Web Design for Nevada Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Nevada small businesses from $300, working remotely and scheduling calls to suit Pacific time. You see and approve a design before we build, and you own the finished site.",
+      "Nevada small businesses include restaurants and bars, event, wedding and entertainment companies, tour and activity operators, short-term rental hosts, home builders and trades, logistics and warehouse suppliers, health and wellness clinics, and professional firms. We design and build websites for businesses across Nevada, including Las Vegas, Henderson, Reno, Sparks and Carson City. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Nevada businesses",
+        bullets: [
+          "Restaurant, bar, cafe and food truck websites with menus, opening hours, online ordering and reservation links",
+          "Event, wedding, photography, DJ and entertainment websites with galleries, packages and enquiry or booking forms",
+          "Tour, activity and vacation rental websites with online booking and clear seasonal information",
+          "Home builder, remodeller, pool, solar and trades websites with quote forms, service areas and your licence details shown clearly",
+          "Clinic, dental, med spa, therapy and fitness studio websites with online booking and clear service pages",
+          "Online stores for local brands built on Shopify or WooCommerce",
+          "Accountant, lawyer, real estate and consultant websites that build trust and bring in enquiries",
+        ],
+      },
+      {
+        heading: "Hospitality, events and visitors",
+        paragraphs: [
+          "Tourism, hospitality and entertainment are a large part of Nevada's economy, especially around Las Vegas. Many of your customers are visitors who search on their phones, compare you with several competitors and decide quickly, often the same day.",
+          "We build fast, mobile-first websites that put your offer, price range, hours, location and booking button where people can see them at once. For businesses that work with visitors from abroad we can add clear information in a second language if you give us the text. We only publish reviews, awards and customer names you give us permission to show.",
+        ],
+      },
+      {
+        heading: "Las Vegas, Henderson, Reno, Sparks and Carson City",
+        paragraphs: [
+          "Most Nevada businesses are based in the Las Vegas valley, which includes Henderson, or in the Reno and Sparks area in the north, with Carson City as the state capital. The Las Vegas area is shaped by visitors and events, while Reno and Sparks also serve warehouses, logistics and the nearby Lake Tahoe area.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Nevada has a data breach notification law and a privacy law that gives consumers some rights over the sale of certain personal information collected by websites and online services. Whether it applies depends on what your business does and what data you collect, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Nevada",
+        paragraphs: [
+          "Sales tax in Nevada is made up of a state rate plus local amounts that differ by county, and if you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licensing on your website",
+        paragraphs: [
+          "Nevada is mostly on Pacific time and observes daylight saving, with a small area on the Utah border on Mountain time. If you take bookings or show opening hours, we make sure the times are clear, which matters for visitors travelling from other time zones.",
+          "Construction contractors in Nevada are generally licensed through the State Contractors Board, and other trades and professions have their own rules. Check with the relevant office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Nevada?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Las Vegas or Reno?",
+        a: "No. We're a remote team and work with Nevada businesses online, with calls scheduled to suit Pacific time.",
+      },
+      {
+        q: "Can you build a website with online booking for my event or tour business?",
+        a: "Yes. We can add online booking, enquiry forms and calendars so visitors can see availability and book from their phone. We connect the booking tool you choose, and you keep control of your bookings.",
+      },
+      {
+        q: "Should I make a separate page for each town I serve?",
+        a: "Usually no. Near-identical town pages can look like spam to search engines. One strong page per service, plus a clear list of the areas you cover, works better. We only add a dedicated page when it has genuinely different content.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade and location, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/restaurant-website-must-haves", "/pricing"],
+  },
 ];
