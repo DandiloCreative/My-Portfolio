@@ -1063,7 +1063,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "You should. With us, the code, the database and the hosting accounts are in your name, and you get documentation so any developer can continue the work.",
       },
     ],
-    related: ["/services/web-app-development", "/services/ai-web-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/blog/how-long-does-it-take-to-build-a-web-app", "/services/full-stack-web-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/pricing"],
+    related: ["/services/web-app-development", "/services/ai-web-development", "/services/ai-automation", "/services/custom-crm-development", "/services/custom-dashboard-development", "/blog/how-long-does-it-take-to-build-a-web-app", "/services/full-stack-web-development", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/pricing"],
   },
   {
     path: "/blog/auto-repair-shop-website-must-haves",
@@ -2221,7 +2221,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "You should. Your Shopify account, products, customers and domain ought to be in your name, with the designer added as a collaborator. At Dandilo Digitals, that is how we work.",
       },
     ],
-    related: ["/services/shopify-website-design", "/blog/wix-vs-wordpress-vs-shopify", "/services/ecommerce-web-design", "/blog/do-i-need-a-website-for-my-business"],
+    related: ["/services/shopify-website-design", "/blog/wix-vs-wordpress-vs-shopify", "/services/ecommerce-web-design", "/blog/seo-aeo-geo-for-online-stores", "/blog/do-i-need-a-website-for-my-business"],
   },
   {
     path: "/blog/do-i-need-a-website-for-my-business",

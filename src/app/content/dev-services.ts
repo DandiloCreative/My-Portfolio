@@ -727,7 +727,7 @@ export const devPages: ContentPageData[] = [
         a: "You do. The code, the database and the hosting accounts are in your name, and we hand over documentation so any developer can continue the work.",
       },
     ],
-    related: ["/services/custom-crm-development", "/services/web-app-development", "/services/ai-web-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/pricing"],
+    related: ["/services/custom-crm-development", "/services/web-app-development", "/services/ai-web-development", "/services/ai-automation", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/pricing"],
   },
   {
     path: "/services/expressjs-development",

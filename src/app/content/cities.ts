@@ -2724,4 +2724,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/restaurant-website-must-haves", "/pricing"],
   },
+  {
+    path: "/web-design-oklahoma",
+    kind: "service",
+    label: "Web Design in Oklahoma",
+    areaServed: ["Oklahoma"],
+    areaServedType: "State",
+    title: "Web Design for Oklahoma Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Oklahoma small businesses in Oklahoma City, Tulsa, Norman, Edmond and Broken Arrow, from energy suppliers to trades. From $300.",
+    eyebrow: "Oklahoma",
+    h1: "Affordable Web Design for Oklahoma Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Oklahoma small businesses from $300, working remotely and scheduling calls to suit Central time. You see and approve a design before we build, and you own the finished site.",
+      "Oklahoma small businesses include energy and oilfield service suppliers, aviation and aerospace suppliers, farms, ranches and agribusiness, home builders and trades, clinics and health care providers, restaurants and shops, and professional firms. We design and build websites for businesses across Oklahoma, including Oklahoma City, Tulsa, Norman, Edmond and Broken Arrow. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Oklahoma businesses",
+        bullets: [
+          "Energy, oilfield service, equipment and industrial supplier websites with clear service lists, safety and certification details, and quote forms",
+          "Aviation, aerospace and manufacturing supplier websites that explain what you make and how buyers can reach you",
+          "Farm, ranch, feed, nursery and agribusiness websites with product lists, online ordering and clear contact details",
+          "Home builder, roofer, remodeller and trades websites with quote forms, service areas and your licence details shown clearly",
+          "Clinic, dental, therapy and fitness studio websites with online booking and clear service pages",
+          "Online stores for local brands built on Shopify or WooCommerce",
+          "Accountant, lawyer, real estate and consultant websites that build trust and bring in enquiries",
+        ],
+      },
+      {
+        heading: "Energy, aviation and agriculture",
+        paragraphs: [
+          "Energy, aerospace and agriculture are all major parts of Oklahoma's economy, and many small businesses supply them. Their buyers are often other businesses that check a website before they ask for a quote.",
+          "We build clear, fast websites for B2B suppliers: one page for each service or product line, plain descriptions of what you do and where you work, any certifications you hold, and a quote form that goes straight to you. We only publish customer names, logos and reviews you give us permission to show.",
+        ],
+      },
+      {
+        heading: "Oklahoma City, Tulsa, Norman, Edmond and Broken Arrow",
+        paragraphs: [
+          "Oklahoma City and Tulsa are the two biggest markets, with Norman, Edmond and Broken Arrow in their metro areas. Many businesses serve customers across several towns or across the whole state.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Oklahoma has a data breach notification law. Privacy rules for businesses are changing in many states, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Oklahoma",
+        paragraphs: [
+          "Sales tax in Oklahoma is made up of a state rate plus city and county amounts that can differ by location, and if you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licensing on your website",
+        paragraphs: [
+          "Oklahoma is on Central time and observes daylight saving. If you take bookings or show opening hours, we make sure the times are clear, which matters when customers or suppliers are in other time zones.",
+          "Several construction trades in Oklahoma, such as electrical, plumbing and mechanical work, are licensed through the state, and other trades and professions have their own rules, sometimes set by the city. Check with the relevant office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Oklahoma?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Oklahoma City or Tulsa?",
+        a: "No. We're a remote team and work with Oklahoma businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a website for an energy or industrial supplier?",
+        a: "Yes. We build clear service pages, show the certifications and safety details you give us, and add a quote form that goes straight to you. Buyers can see what you do before they call.",
+      },
+      {
+        q: "Should I make a separate page for each town I serve?",
+        a: "Usually no. Near-identical town pages can look like spam to search engines. One strong page per service, plus a clear list of the areas you cover, works better. We only add a dedicated page when it has genuinely different content.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. Which licences you need depends on your trade and location, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
+  },
 ];
