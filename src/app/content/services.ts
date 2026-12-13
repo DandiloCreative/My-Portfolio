@@ -536,6 +536,14 @@ export const servicePages: ContentPageData[] = [
         q: "Will I own my Shopify store?",
         a: "Yes. Your Shopify account, products, customers and domain are in your name. We work on your store as a collaborator, so you stay in control.",
       },
+      {
+        q: "How much does Shopify cost per month on top of the design?",
+        a: "Shopify's own plans start at roughly $39 a month for Basic, with apps and payment fees on each sale on top. Prices change, so check Shopify's pricing page before you sign up. Our Online Store price from $1,250 is a one-off design and setup fee, and the Care Plan is $99 a month if you want us to keep it updated. Our guide to whether Shopify is worth it has the full monthly breakdown.",
+      },
+      {
+        q: "What do I need to have ready before you start my Shopify store?",
+        a: "Product names, descriptions, prices and photos, your logo and brand colours, and your shipping and returns policies. If some of it isn't ready, tell us and we'll work out what to do first. You don't need a Shopify account before we start; we can help you set one up in your name.",
+      },
     ],
     related: ["/blog/shopify-website-cost", "/services/ecommerce-web-design", "/blog/shopify-vs-woocommerce", "/blog/is-shopify-worth-it", "/portfolio"],
   },

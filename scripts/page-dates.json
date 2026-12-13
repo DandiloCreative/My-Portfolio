@@ -264,8 +264,8 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "5536f53084870e44",
-  "date": "2026-12-12"
+  "hash": "2b80635c47342c61",
+  "date": "2026-12-13"
  },
  "/portfolio": {
   "hash": "c57c504e45bc7b13",
@@ -284,8 +284,8 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "d59848d5942f317a",
-  "date": "2026-12-12"
+  "hash": "77e914a438c31428",
+  "date": "2026-12-13"
  },
  "/services/ai-automation": {
   "hash": "52730579220cbb4b",
@@ -380,8 +380,8 @@
   "date": "2026-12-09"
  },
  "/services/shopify-website-design": {
-  "hash": "993bdc60a85f449a",
-  "date": "2026-12-09"
+  "hash": "e85c56eabcfce16f",
+  "date": "2026-12-13"
  },
  "/services/small-business-web-design": {
   "hash": "26f9301596d7309c",
@@ -442,6 +442,10 @@
  "/web-design-colorado": {
   "hash": "6677fd8d4dfabd15",
   "date": "2026-12-09"
+ },
+ "/web-design-connecticut": {
+  "hash": "4f51b02f2c24d4e1",
+  "date": "2026-12-13"
  },
  "/web-design-europe": {
   "hash": "4e2ae0552335679b",
@@ -540,8 +544,8 @@
   "date": "2026-12-09"
  },
  "/web-design-usa": {
-  "hash": "2bce820bdd72bd98",
-  "date": "2026-12-12"
+  "hash": "3168038d9f03c086",
+  "date": "2026-12-13"
  },
  "/web-design-utah": {
   "hash": "d10f87bccb8f2921",

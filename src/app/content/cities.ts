@@ -2831,4 +2831,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
   },
+  {
+    path: "/web-design-connecticut",
+    kind: "service",
+    label: "Web Design in Connecticut",
+    areaServed: ["Connecticut"],
+    areaServedType: "State",
+    title: "Web Design for Connecticut Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Connecticut small businesses in Hartford, New Haven, Stamford, Bridgeport and Waterbury, from insurance firms to trades. From $300.",
+    eyebrow: "Connecticut",
+    h1: "Affordable Web Design for Connecticut Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Connecticut small businesses from $300, working remotely and scheduling calls to suit Eastern time. You see and approve a design before we build, and you own the finished site.",
+      "Connecticut small businesses include insurance and financial firms, aerospace and defense suppliers, manufacturers and machine shops, health care and life science companies, shoreline restaurants and tourism businesses, farms and wineries, home builders and trades, and professional firms. We design and build websites for businesses across Connecticut, including Hartford, New Haven, Stamford, Bridgeport and Waterbury. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Connecticut businesses",
+        bullets: [
+          "Insurance agency, accountant, financial adviser and consultant websites that build trust and bring in enquiries",
+          "Manufacturer, machine shop and aerospace or defense supplier websites that explain what you make, your capabilities and how buyers can reach you",
+          "Clinic, dental, therapy and fitness studio websites with online booking and clear service pages",
+          "Restaurant, cafe, shoreline tourism, inn and rental websites with menus, bookings and seasonal updates",
+          "Farm, farm stand, winery and craft food websites with product lists and online ordering",
+          "Home builder, roofer, remodeller and trades websites with quote forms, service areas and your registration details shown clearly",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Insurance, manufacturing and health care",
+        paragraphs: [
+          "Hartford is known for insurance, Fairfield County for finance, and the state has a long manufacturing tradition, with many small suppliers serving larger aerospace, defense and industrial companies. New Haven has a strong health care and life science sector. Many of these businesses win work because a buyer checked their website first.",
+          "We build clear, fast websites for these businesses: one page for each service or product line, plain descriptions of what you do, any certifications you hold, and a contact or quote form that goes straight to you. We only publish customer names, logos and reviews you give us permission to show.",
+        ],
+      },
+      {
+        heading: "Hartford, New Haven, Stamford, Bridgeport and Waterbury",
+        paragraphs: [
+          "These are some of Connecticut's largest cities, and many businesses serve customers across several towns, along the shoreline or in neighbouring states.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Connecticut has a data breach notification law and a consumer data privacy law. The privacy law applies mainly to businesses that handle larger amounts of personal data, so many small businesses fall outside it, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Connecticut",
+        paragraphs: [
+          "Connecticut charges sales tax, and the rules can differ by type of product. If you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and registration on your website",
+        paragraphs: [
+          "Connecticut is on Eastern time and observes daylight saving. If you take bookings or show opening hours, we make sure the times are clear, which matters when customers or suppliers are in other time zones.",
+          "Home improvement contractors in Connecticut are required to register with the state, and some trades and professions have their own licences. Check with the relevant state or local office about what applies to you. We show the registration or licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Connecticut?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Hartford or Stamford?",
+        a: "No. We're a remote team and work with Connecticut businesses online, with calls scheduled to suit Eastern time.",
+      },
+      {
+        q: "Can you build a website for a manufacturer or machine shop?",
+        a: "Yes. We build clear service and capability pages, show the certifications you give us, and add a quote form that goes straight to you. Buyers can see what you do before they call.",
+      },
+      {
+        q: "Should I make a separate page for each town I serve?",
+        a: "Usually no. Near-identical town pages can look like spam to search engines. One strong page per service, plus a clear list of the areas you cover, works better. We only add a dedicated page when it has genuinely different content.",
+      },
+      {
+        q: "Can you show my contractor registration on my website?",
+        a: "Yes. Send us your registration or licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-new-york", "/blog/small-business-website-security", "/pricing"],
+  },
 ];
