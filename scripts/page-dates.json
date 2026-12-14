@@ -264,7 +264,7 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "4ca10334aeb84e0d",
+  "hash": "191e979b863a1758",
   "date": "2026-12-14"
  },
  "/portfolio": {
@@ -284,7 +284,7 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "171515700499c866",
+  "hash": "cbbbbe676c51ffa1",
   "date": "2026-12-14"
  },
  "/services/ai-automation": {
@@ -300,8 +300,8 @@
   "date": "2026-12-09"
  },
  "/services/bespoke-web-design": {
-  "hash": "640eaa1654e0bccf",
-  "date": "2026-12-09"
+  "hash": "28091d9ab2ca8b70",
+  "date": "2026-12-14"
  },
  "/services/bootstrap-development": {
   "hash": "7e7e1fbef81e927b",
@@ -356,8 +356,8 @@
   "date": "2026-12-09"
  },
  "/services/landing-page-design": {
-  "hash": "8bbb492294dc3f44",
-  "date": "2026-12-09"
+  "hash": "ddbbd730331511c9",
+  "date": "2026-12-14"
  },
  "/services/laravel-development": {
   "hash": "29e2add70ed02c44",
@@ -408,16 +408,16 @@
   "date": "2026-12-09"
  },
  "/services/website-maintenance": {
-  "hash": "d430c7f54b661357",
-  "date": "2026-12-09"
+  "hash": "cab6bfd5b5559805",
+  "date": "2026-12-14"
  },
  "/services/website-redesign": {
   "hash": "5b7263e7968e88cc",
   "date": "2026-12-11"
  },
  "/services/wordpress-web-design": {
-  "hash": "780912fb1594213e",
-  "date": "2026-12-09"
+  "hash": "fb2ff0d80f8ff15b",
+  "date": "2026-12-14"
  },
  "/terms": {
   "hash": "67612a0a15cf4fac",
@@ -531,6 +531,10 @@
   "hash": "b460aa16b80d118b",
   "date": "2026-12-09"
  },
+ "/web-design-south-carolina": {
+  "hash": "ab33bb51d0248396",
+  "date": "2026-12-14"
+ },
  "/web-design-tennessee": {
   "hash": "6c8f308cb8cd321c",
   "date": "2026-12-09"
@@ -548,8 +552,8 @@
   "date": "2026-12-09"
  },
  "/web-design-usa": {
-  "hash": "3168038d9f03c086",
-  "date": "2026-12-13"
+  "hash": "70af62bb0d066052",
+  "date": "2026-12-14"
  },
  "/web-design-utah": {
   "hash": "d10f87bccb8f2921",

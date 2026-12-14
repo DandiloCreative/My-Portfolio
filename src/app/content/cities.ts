@@ -2938,4 +2938,111 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/web-design-new-york", "/blog/small-business-website-security", "/pricing"],
   },
+  {
+    path: "/web-design-south-carolina",
+    kind: "service",
+    label: "Web Design in South Carolina",
+    areaServed: ["South Carolina"],
+    areaServedType: "State",
+    title: "Web Design for South Carolina Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for South Carolina small businesses in Charleston, Columbia, Greenville, Spartanburg and Myrtle Beach, from tourism to trades. From $300.",
+    eyebrow: "South Carolina",
+    h1: "Affordable Web Design for South Carolina Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for South Carolina small businesses from $300, working remotely and scheduling calls to suit Eastern time. You see and approve a design before we build, and you own the finished site.",
+      "South Carolina small businesses include tourism and hospitality firms along the coast, restaurants and rentals, automotive and aerospace suppliers, manufacturers, port and logistics companies, farms and food producers, home builders and trades, and professional firms. We design and build websites for businesses across the state, including Charleston, Columbia, Greenville, Spartanburg and Myrtle Beach. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for South Carolina businesses",
+        bullets: [
+          "Restaurant, cafe, hotel, inn, tour and short-term rental websites with menus, bookings and seasonal updates",
+          "Automotive, aerospace and industrial supplier websites that explain what you make, your capabilities and how buyers can reach you",
+          "Logistics, freight and port-related service websites with clear service pages and a quote form",
+          "Farm, farm stand and craft food websites with product lists and online ordering",
+          "Home builder, roofer, remodeller and trades websites with quote forms, service areas and your licence details shown clearly",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Tourism, manufacturing and the coast",
+        paragraphs: [
+          "Charleston and Myrtle Beach draw large numbers of visitors, and the Upstate around Greenville and Spartanburg has a strong manufacturing base, with many small suppliers serving larger automotive and industrial companies. The coast also has a busy port and logistics sector.",
+          "Visitors usually search on a phone before they book, so a tourism or rental site needs to load fast, show prices and availability clearly, and make contacting you easy. Suppliers win work when a buyer can check their capabilities online. We build one page for each service or product line, written in plain English. We only publish customer names, logos and reviews you give us permission to show.",
+        ],
+      },
+      {
+        heading: "Charleston, Columbia, Greenville, Spartanburg and Myrtle Beach",
+        paragraphs: [
+          "These are some of South Carolina's best-known cities and resort areas, and many businesses serve customers across several towns or from out of state.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "South Carolina has a data breach notification law, and other rules may apply depending on your industry and where your customers live, for example if you serve customers in the UK or EU. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from South Carolina",
+        paragraphs: [
+          "South Carolina charges sales tax, and some areas add local taxes. If you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licences on your website",
+        paragraphs: [
+          "South Carolina is on Eastern time and observes daylight saving. If you take bookings or show opening hours, we make sure the times are clear, which matters for visitors and suppliers in other time zones.",
+          "Many contractors and trades need a licence, and requirements depend on the trade and the work. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in South Carolina?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Charleston or Greenville?",
+        a: "No. We're a remote team and work with South Carolina businesses online, with calls scheduled to suit Eastern time.",
+      },
+      {
+        q: "Can you build a website for a hotel, rental or tour business?",
+        a: "Yes. We build mobile-friendly sites with clear prices, photos, an enquiry or booking form and pages for each property or tour, so visitors can decide quickly.",
+      },
+      {
+        q: "Should I make a separate page for each town I serve?",
+        a: "Usually no. Near-identical town pages can look like spam to search engines. One strong page per service, plus a clear list of the areas you cover, works better. We only add a dedicated page when it has genuinely different content.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-georgia", "/web-design-north-carolina", "/blog/small-business-website-security", "/pricing"],
+  },
 ];

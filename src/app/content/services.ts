@@ -415,6 +415,7 @@ export const servicePages: ContentPageData[] = [
     eyebrow: "WordPress Web Design",
     h1: "WordPress Web Design for Small Businesses",
     intro: [
+      "In short: we build custom WordPress websites for small businesses from $899 (Business Website, up to 7 pages), fast, secure and easy to update yourself. You get a fixed quote and a design to approve before we build, and you own the site.",
       "WordPress powers a huge share of the web for a reason: it's flexible, it's great for SEO and you can update it yourself. But a WordPress site is only as good as the way it's built. Heavy themes and too many plugins make sites slow and hard to maintain.",
       "We design and build custom WordPress websites that are fast, secure and easy to manage, with a clean setup you won't be afraid to log into.",
     ],
@@ -986,6 +987,7 @@ export const servicePages: ContentPageData[] = [
     eyebrow: "Landing Page Design",
     h1: "Landing Page Design That Gets More Leads",
     intro: [
+      "In short: a landing page is a single focused page built for one goal, such as a call, quote request or sign-up, and it usually turns ad clicks into leads better than a homepage does. We design, write and build them for ad campaigns, launches and offers, with a fixed quote before work starts.",
       "Sending ad traffic to your homepage wastes money. A landing page is a focused page with one goal, like booking a call, requesting a quote or signing up, and nothing that distracts visitors from it.",
       "We design and build landing pages for ad campaigns, product launches and special offers, written and laid out to turn more of your visitors into leads.",
     ],
@@ -1188,6 +1190,7 @@ export const servicePages: ContentPageData[] = [
     eyebrow: "Website Maintenance",
     h1: "Website Maintenance and Care Plans for Small Businesses",
     intro: [
+      "In short: a website care plan from $99 a month covers updates, backups, security monitoring, speed checks and small content changes for WordPress, Shopify, Squarespace and custom sites. It runs month to month, so you can stop when you like.",
       "A website isn't finished on launch day. Plugins need updating, backups need checking, security threats change and your content goes out of date. Left alone, sites slow down, break or get hacked, usually at the worst possible time.",
       "Our website care plans keep your site fast, secure and up to date, so you can focus on running your business. One monthly price, no surprises.",
     ],
@@ -1266,6 +1269,7 @@ export const servicePages: ContentPageData[] = [
     eyebrow: "Bespoke Web Design",
     h1: "Bespoke, Custom Web Design Built Around Your Business",
     intro: [
+      "In short: a bespoke website is designed from scratch around your brand and customers instead of a template. Our business websites start from $899, with custom code from $2,500, and you see a design to approve before we build.",
       "Templates are quick, but they make your business look like everyone else's. A bespoke website is designed from scratch around your brand, your services and how your customers decide to buy.",
       "We design and build custom websites that look premium, load fast and are planned to turn visitors into enquiries, at prices that work for small businesses.",
     ],
