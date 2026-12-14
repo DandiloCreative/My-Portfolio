@@ -403,7 +403,7 @@ export const servicePages: ContentPageData[] = [
         a: "Our prices cover design and building the website. A domain name usually costs about $10 to $20 a year and is registered in your name, and a business email address is usually a few dollars a month per person through Google Workspace or Microsoft 365. We tell you exactly what you'll pay, and to whom, in your written quote.",
       },
     ],
-    related: ["/services/website-redesign", "/blog/what-to-prepare-before-building-a-website", "/blog/small-business-website-examples", "/blog/website-builder-vs-web-designer", "/blog/small-business-website-cost"],
+    related: ["/services/website-redesign", "/services/small-business-seo", "/blog/what-to-prepare-before-building-a-website", "/blog/small-business-website-examples", "/blog/website-builder-vs-web-designer", "/blog/small-business-website-cost"],
   },
   {
     path: "/services/wordpress-web-design",
@@ -615,6 +615,87 @@ export const servicePages: ContentPageData[] = [
     related: ["/services/shopify-website-design", "/services/ecommerce-seo", "/services/ecommerce-geo", "/blog/shopify-website-cost", "/blog/shopify-vs-woocommerce", "/portfolio"],
   },
   {
+    path: "/services/small-business-seo",
+    kind: "service",
+    label: "SEO for Small Business",
+    title: "SEO Services for Small Businesses: Google, Maps and AI | Dandilo Digitals",
+    description:
+      "SEO services for small businesses: rank on Google and Maps, show up in AI Overviews and get recommended by ChatGPT. SEO Setup from $600 with a fixed quote.",
+    eyebrow: "SEO, AEO & GEO",
+    h1: "SEO Services for Small Businesses: Get Found on Google, Maps and AI",
+    intro: [
+      "In short: Dandilo Digitals helps small businesses get found by customers who are searching right now, on Google, on Google Maps and in AI assistants like ChatGPT, Gemini and Copilot. We fix your website's technical problems, write your service pages around what customers search for, set up your Google Business Profile, Search Console and Analytics, and make your business easy for AI to understand and recommend. Our SEO Setup starts from $600 with a fixed quote, and we work remotely with businesses in the US, UK, Canada, Europe and worldwide.",
+      "Most small business websites don't rank because of a few fixable problems: one page trying to cover every service, no location or service keywords, a slow site on phones, an incomplete Google Business Profile and few reviews. Fixing those is where we start.",
+    ],
+    sections: [
+      {
+        heading: "What does small business SEO include?",
+        bullets: [
+          "Keyword research: the words your customers type, by service and by town or region",
+          "A page for each main service, written to answer what customers want to know, with clear prices or price ranges where you can",
+          "Technical fixes: speed on phones, broken links, duplicate pages, indexing and sitemaps",
+          "Google Business Profile setup and tidy-up: categories, services, photos, hours and a simple plan for getting reviews",
+          "Structured data (schema) for your business, services, reviews and FAQs",
+          "Google Search Console and Analytics, so you can see which searches bring enquiries",
+          "Bing Webmaster Tools, because Bing results feed ChatGPT search and Microsoft Copilot",
+        ],
+      },
+      {
+        heading: "SEO, AEO and GEO: what's the difference?",
+        bullets: [
+          "SEO (search engine optimisation): ranking in Google and Bing results and on Google Maps",
+          "AEO (answer engine optimisation): being the direct answer in Google's AI Overviews, featured snippets and voice search, by answering questions clearly on your pages",
+          "GEO (generative engine optimisation): being recommended by AI assistants like ChatGPT, Gemini, Copilot and Perplexity, which depends on clear facts about your business and on reviews and mentions on other sites",
+        ],
+        paragraphs: [
+          "They share the same foundations, so we plan all three together instead of selling them as separate packages.",
+        ],
+      },
+      {
+        heading: "How long does SEO take for a small business?",
+        paragraphs: [
+          "Technical fixes and a complete Google Business Profile can make a difference within weeks. Ranking for competitive searches usually takes three to six months or more, depending on your area, your competitors and how much your site needs. Anyone who guarantees a #1 ranking or a place in ChatGPT's answers is guessing, and we won't.",
+        ],
+      },
+      {
+        heading: "What you get from us",
+        bullets: [
+          "A free audit first, with the problems listed in plain English",
+          "A fixed quote before any work starts",
+          "Changes made on your own website and accounts, which you keep",
+          "A simple monthly check of what's improved, in Search Console and in AI assistants",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does SEO cost for a small business?",
+        a: "Our SEO Setup starts from $600 and covers keyword research, on-page SEO for your key pages, Search Console and Analytics, and Google Merchant Center for stores. Ongoing monthly work is quoted after a free audit.",
+      },
+      {
+        q: "Do you do local SEO and Google Maps?",
+        a: "Yes. We set up and tidy your Google Business Profile, make your name, address and phone consistent across the web, build service and area pages and help you get more reviews.",
+      },
+      {
+        q: "Can you get my business recommended by ChatGPT?",
+        a: "No one can guarantee it. We make your business easy for AI assistants to find and describe correctly, make sure Bing as well as Google indexes your site, and help you earn the reviews and mentions they rely on.",
+      },
+      {
+        q: "Do I need a new website for SEO?",
+        a: "Not always. Many sites can be fixed. If yours is very slow, hard to edit or built on a platform that limits SEO, we'll tell you honestly and quote both options.",
+      },
+      {
+        q: "Should I blog for SEO?",
+        a: "Only after your service pages and Google Business Profile are in good shape. Useful guides that answer customers' questions then help with Google, AI Overviews and AI assistants.",
+      },
+      {
+        q: "Do you work with businesses outside the US?",
+        a: "Yes. We're a remote team working with small businesses in the US, UK, Canada, Europe and worldwide, and we research keywords for the country and language you sell in.",
+      },
+    ],
+    related: ["/services/ecommerce-seo", "/services/ecommerce-geo", "/blog/seo-aeo-geo-for-online-stores", "/services/small-business-web-design", "/services/website-redesign", "/pricing"],
+  },
+  {
     path: "/services/ecommerce-seo",
     kind: "service",
     label: "Ecommerce SEO",
@@ -685,7 +766,7 @@ export const servicePages: ContentPageData[] = [
         a: "No. No honest agency can, because Google decides. We tell you what we'll do, show you the results in Search Console and focus on the searches that bring sales.",
       },
     ],
-    related: ["/services/ecommerce-aeo", "/services/ecommerce-geo", "/blog/seo-aeo-geo-for-online-stores", "/services/ecommerce-web-design", "/services/shopify-website-design", "/pricing"],
+    related: ["/services/small-business-seo", "/services/ecommerce-aeo", "/services/ecommerce-geo", "/blog/seo-aeo-geo-for-online-stores", "/services/ecommerce-web-design", "/services/shopify-website-design", "/pricing"],
   },
   {
     path: "/services/ecommerce-aeo",

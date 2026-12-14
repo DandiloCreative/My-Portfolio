@@ -264,8 +264,8 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "2b80635c47342c61",
-  "date": "2026-12-13"
+  "hash": "4ca10334aeb84e0d",
+  "date": "2026-12-14"
  },
  "/portfolio": {
   "hash": "c57c504e45bc7b13",
@@ -284,8 +284,8 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "77e914a438c31428",
-  "date": "2026-12-13"
+  "hash": "171515700499c866",
+  "date": "2026-12-14"
  },
  "/services/ai-automation": {
   "hash": "52730579220cbb4b",
@@ -328,8 +328,8 @@
   "date": "2026-12-09"
  },
  "/services/ecommerce-seo": {
-  "hash": "9ff3bee561b69cb8",
-  "date": "2026-12-09"
+  "hash": "4bc5416443abc58c",
+  "date": "2026-12-14"
  },
  "/services/ecommerce-web-design": {
   "hash": "2aa82c2a83570d64",
@@ -383,9 +383,13 @@
   "hash": "e85c56eabcfce16f",
   "date": "2026-12-13"
  },
+ "/services/small-business-seo": {
+  "hash": "38d31b2de0597d57",
+  "date": "2026-12-14"
+ },
  "/services/small-business-web-design": {
-  "hash": "26f9301596d7309c",
-  "date": "2026-12-09"
+  "hash": "f28711d982c30330",
+  "date": "2026-12-14"
  },
  "/services/squarespace-web-design": {
   "hash": "78443123d018a9e7",
