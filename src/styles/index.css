@@ -162,6 +162,14 @@ body {
     animation-fill-mode: both, none;
 }
 .hero-rise { animation: hero-rise-in 0.6s ease-out 0.3s both; }
+/* Keep the badges beside the hero photo floating on phones
+   (overrides the mobile "reduce motion" rule at the top) */
+@media (max-width: 768px) {
+    .hero-float {
+        animation-duration: 0.5s, 3.5s !important;
+        animation-iteration-count: 1, infinite !important;
+    }
+}
 @media (prefers-reduced-motion: reduce) {
     .hero-pop, .hero-float, .hero-rise { animation: none !important; }
 }

@@ -1,15 +1,8 @@
 import { useState, useEffect } from "react";
 import { Sparkles } from "lucide-react";
 import { useNavigate } from "react-router";
-import { pricingPackages } from "../content/pricing";
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from "./Reviews";
 
-const fromPrice = (name: string) => "$" + (pricingPackages.find((p) => p.name === name)?.price ?? 0).toLocaleString("en-US");
-const priceStrip = [
-  ["Starter website", fromPrice("Starter Website")],
-  ["Business website", fromPrice("Business Website")],
-  ["Online store", fromPrice("Online Store")],
-];
 import profileImage from "../../assets/hero-profile.webp";
 import profileImageSmall from "../../assets/hero-profile-480.webp";
 import profileImageMedium from "../../assets/hero-profile-640.webp";
@@ -154,7 +147,7 @@ export function Hero() {
             </h1>
 
             <p className="text-lg md:text-2xl mb-8 md:mb-10 leading-relaxed font-light max-w-xl text-white">
-              Websites, online stores and web apps for small businesses in the US, UK, Canada and worldwide. From {fromPrice("Starter Website")}, with a fixed quote before any work starts.
+              Websites, online stores and web apps for small businesses in the US, UK, Canada and worldwide, with a fixed quote before any work starts.
             </p>
 
             <div className="hero-rise flex flex-row items-stretch self-center md:self-start gap-2 sm:gap-4 md:gap-5">
@@ -182,13 +175,6 @@ export function Hero() {
               <a href="/reviews" onClick={(e) => { e.preventDefault(); navigate("/reviews"); }} className="flex items-center gap-2 text-sm text-zinc-300 hover:text-white no-underline">
                 <span className="text-amber-400" aria-hidden="true">★★★★★</span>
                 <span>{GOOGLE_RATING.toFixed(1)} from {GOOGLE_REVIEW_COUNT} Google reviews</span>
-              </a>
-              <a href="/pricing" onClick={(e) => { e.preventDefault(); navigate("/pricing"); }} className="flex flex-wrap justify-center md:justify-start gap-2 no-underline">
-                {priceStrip.map(([label, price]) => (
-                  <span key={label} className="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs md:text-sm text-zinc-300">
-                    {label} <span className="text-white font-semibold">from {price}</span>
-                  </span>
-                ))}
               </a>
             </div>
           </div>
