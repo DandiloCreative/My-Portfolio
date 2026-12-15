@@ -57,29 +57,40 @@ async function sendEmail(body: Record<string, string>) {
 /** Creates the lead (plus contact and Inbox conversation) in Dandilo CRM. */
 async function sendToCrm(fields: LeadFields, formName: string, turnstileToken: string) {
   const a = getAttributionFields();
-  const res = await fetch(`${CRM_API_URL}/api/public/leads`, {
+  const send = () => fetch(`${CRM_API_URL}/api/public/leads`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     keepalive: true,
     signal: AbortSignal.timeout(10_000),
-    body: JSON.stringify({
-      name: fields.name,
-      email: fields.email,
-      phone: fields.phone || undefined,
-      website: fields.website || undefined,
-      budget: fields.budget || undefined,
-      platform: fields.platform || undefined,
-      intent: fields.intent || undefined,
-      message: fields.message || undefined,
-      formName,
-      source: a["Lead source"],
-      medium: a["Medium"],
-      campaign: a["Campaign"],
-      keyword: a["Keyword"],
-      landingPage: a["First page visited"],
-      turnstileToken: turnstileToken || undefined,
-    }),
+    body,
   });
+  const body = JSON.stringify({
+    name: fields.name,
+    email: fields.email,
+    phone: fields.phone || undefined,
+    website: fields.website || undefined,
+    budget: fields.budget || undefined,
+    platform: fields.platform || undefined,
+    intent: fields.intent || undefined,
+    message: fields.message || undefined,
+    formName,
+    source: a["Lead source"],
+    medium: a["Medium"],
+    campaign: a["Campaign"],
+    keyword: a["Keyword"],
+    landingPage: a["First page visited"],
+    turnstileToken: turnstileToken || undefined,
+  });
+  let res: Response;
+  try {
+    res = await send();
+  } catch (err) {
+    // A dropped connection (common on mobile data) never reached the CRM, so try once more.
+    // A timeout is not retried: the CRM may already have saved the lead.
+    if (err instanceof DOMException && (err.name === "TimeoutError" || err.name === "AbortError")) throw err;
+    await new Promise((r) => setTimeout(r, 1500));
+    res = await send();
+  }
   if (!res.ok) throw new Error(`CRM request failed (${res.status})`);
 }
 
