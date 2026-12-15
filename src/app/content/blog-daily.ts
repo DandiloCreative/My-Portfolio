@@ -2008,7 +2008,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "No, but it helps. Google uses your website to check and understand your business, and customers who click through are more likely to get in touch when they find a clear website.",
       },
     ],
-    related: ["/blog/google-business-profile-vs-website", "/blog/why-is-my-website-not-showing-up-on-google", "/blog/do-i-need-a-website-for-my-business", "/services/small-business-web-design"],
+    related: ["/blog/google-business-profile-vs-website", "/blog/why-is-my-website-not-showing-up-on-google", "/blog/do-i-need-a-website-for-my-business", "/services/small-business-web-design", "/services/small-business-seo"],
   },
   {
     path: "/blog/restaurant-website-must-haves",
@@ -2651,7 +2651,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "No. Normal search results are free. Paid Google Ads appear separately and are marked as sponsored.",
       },
     ],
-    related: ["/blog/google-business-profile-vs-website", "/blog/signs-your-website-is-losing-customers", "/services/website-redesign", "/blog/website-redesign-checklist", "/blog/how-to-get-your-business-on-google-maps"],
+    related: ["/blog/google-business-profile-vs-website", "/blog/signs-your-website-is-losing-customers", "/services/website-redesign", "/blog/website-redesign-checklist", "/blog/how-to-get-your-business-on-google-maps", "/services/small-business-seo"],
   },
   {
     path: "/blog/how-much-does-a-website-cost-per-month",
@@ -3412,6 +3412,6 @@ export const dailyPosts: ContentPageData[] = [
         a: "Yes. If you visit customers instead of having them come to you, like cleaners, plumbers and mobile services, you can hide your address and show a service area instead.",
       },
     ],
-    related: ["/blog/get-more-customers-from-your-website", "/blog/small-business-website-cost", "/services/small-business-web-design", "/blog/facebook-page-vs-website", "/blog/how-to-get-your-business-on-google-maps"],
+    related: ["/blog/get-more-customers-from-your-website", "/blog/small-business-website-cost", "/services/small-business-web-design", "/blog/facebook-page-vs-website", "/blog/how-to-get-your-business-on-google-maps", "/services/small-business-seo"],
   },
 ];
