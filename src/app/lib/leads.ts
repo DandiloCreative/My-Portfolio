@@ -1,11 +1,11 @@
-// Sends an enquiry to the email inbox (via Web3Forms, delivered to hello@dandilodigitals.com) and Dandilo CRM, and records it as a lead in every tracking tool.
+// Sends an enquiry to the email inbox (via Web3Forms, delivered to dandilodigitals@gmail.com) and Dandilo CRM, and records it as a lead in every tracking tool.
 import { getAttributionFields } from "./attribution";
 import { trackLead } from "./metaPixel";
 import { trackAdsLead, trackEvent } from "./analytics";
 
 const FORM_ENDPOINT = "https://api.web3forms.com/submit";
-// Web3Forms access key (public by design). Emails go to the address it was created for: hello@dandilodigitals.com
-const WEB3FORMS_KEY = "3d8d487f-82ce-406e-9138-831dfa56b659";
+// Web3Forms access key (public by design). Emails go to the address it was created for: dandilodigitals@gmail.com
+const WEB3FORMS_KEY = "2bfb63e5-a086-4b2c-87a7-9172f001522d";
 // Dandilo CRM's server (Leads + Inbox). Enquiries are sent here as well as by email.
 export const CRM_API_URL = "https://dandilo-crm-api.vercel.app";
 
