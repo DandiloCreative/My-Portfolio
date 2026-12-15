@@ -229,7 +229,7 @@ export const servicePages: ContentPageData[] = [
         a: "Yes. Our Care Plan starts from $99 a month for updates, backups, security monitoring and small changes, and new features are quoted as you need them.",
       },
     ],
-    related: ["/services/ai-web-development", "/services/mobile-app-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app"],
+    related: ["/services/saas-mvp-development", "/services/ai-web-development", "/services/mobile-app-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app"],
   },
   {
     path: "/services/mobile-app-development",

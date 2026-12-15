@@ -100,7 +100,7 @@ export const devPages: ContentPageData[] = [
         a: "Yes. The code, the database and the hosting accounts are yours, and we hand over documentation so any developer can continue the work.",
       },
     ],
-    related: [...STACK_LINKS, "/services/custom-crm-development", "/blog/custom-web-app-cost", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/web-designer-vs-web-developer", "/pricing"],
+    related: [...STACK_LINKS, "/services/saas-mvp-development", "/services/custom-crm-development", "/blog/custom-web-app-cost", "/blog/choose-tech-stack-nextjs-laravel-django-nestjs", "/blog/web-designer-vs-web-developer", "/pricing"],
   },
   {
     path: "/services/frontend-development",
@@ -728,6 +728,103 @@ export const devPages: ContentPageData[] = [
       },
     ],
     related: ["/services/custom-crm-development", "/services/web-app-development", "/services/ai-web-development", "/services/ai-automation", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/pricing"],
+  },
+  {
+    path: "/services/saas-mvp-development",
+    kind: "service",
+    label: "SaaS MVP Development",
+    title: "SaaS MVP Development for Startups and Founders | Dandilo Digitals",
+    description:
+      "SaaS MVP development for founders: logins, subscriptions, dashboards and AI features, built full stack with React, Next.js and NestJS. From $2,500.",
+    eyebrow: "SaaS & MVP Development",
+    h1: "SaaS MVP Development for Startups and Founders",
+    intro: [
+      "In short: Dandilo Digitals builds SaaS products and MVPs (minimum viable products) for founders and small businesses: user sign-up and logins, subscription payments, a customer dashboard, an admin panel and AI features where they help. Custom development starts from $2,500, a focused MVP usually takes about 6 to 12 weeks, you get a fixed quote first, and you own all of the code. We work remotely with founders worldwide.",
+      "An MVP is the smallest version of your product that real customers can use and pay for. The goal is to learn fast what people want before spending more, so we help you cut the first version down to the features that prove the idea.",
+    ],
+    sections: [
+      {
+        heading: "What does a SaaS MVP usually include?",
+        bullets: [
+          "Sign-up, login and password reset, with Google sign-in if you want it",
+          "Subscription or one-off payments with Stripe, including free trials, plans and a customer billing page",
+          "The core feature: the one job your product does for customers, built properly",
+          "A customer dashboard showing their data, usage and settings",
+          "An admin panel so you can see users, payments and activity, and help customers",
+          "Emails: welcome, receipts, password resets and key alerts",
+          "AI features where they add value, such as summaries, writing help or smart search",
+          "A marketing website and landing page that explains the product and collects sign-ups",
+        ],
+      },
+      {
+        heading: "What should you leave out of the first version?",
+        paragraphs: [
+          "Most first versions are too big. Things that can usually wait: a mobile app (a responsive web app works on phones from day one), complex team roles, many integrations, custom reporting and every setting a big customer might ask for. We'll help you decide what the first paying customers really need, and plan the rest for later phases.",
+        ],
+      },
+      {
+        heading: "Which tech stack do we use?",
+        paragraphs: [
+          "We build with React, Next.js and TypeScript for the app, NestJS or Node.js for the API, and PostgreSQL for the database, hosted on providers such as Vercel and managed database services. It's a widely used, well-documented stack, so you can hire other developers to continue the work later. If you already have code, we can review it and continue from it rather than starting again.",
+        ],
+      },
+      {
+        heading: "Example: our own CRM",
+        paragraphs: [
+          "We built and run our own CRM as a full stack web app: logins, a lead pipeline, a dashboard with traffic and lead reports, automatic emails, spam protection on public forms and an API our website talks to. It's built on the same stack we use for client products. Your product would be designed around your customers and your idea, not a copy of ours.",
+        ],
+      },
+      {
+        heading: "How much does an MVP cost and how long does it take?",
+        paragraphs: [
+          "Custom development starts from $2,500. A focused MVP with logins, payments and one core feature usually takes about 6 to 12 weeks. Products with many user types, complex integrations or heavy AI features are built in phases. You get a fixed quote for each phase before work starts. Hosting, email and payment fees are billed by the providers in your name; for an early product with few users, hosting is often under $100 a month.",
+        ],
+      },
+      {
+        heading: "Custom build or no-code tools like Bubble?",
+        paragraphs: [
+          "No-code tools are a good way to test an idea quickly and cheaply. A custom build makes sense when you need features the tool can't do, when per-user or platform fees grow with your customers, when speed and reliability matter, or when investors and buyers will want to see code you own. If a no-code tool is enough to test your idea, we'll tell you.",
+        ],
+      },
+      {
+        heading: "How we build it",
+        bullets: [
+          "Discovery: who the customer is, the one problem the product solves and what they'll pay for",
+          "Scope: the MVP feature list, screens and user flows, agreed in writing with a fixed quote",
+          "Design: clean, simple screens tested on phones and desktop",
+          "Build: weekly demos on a live test link, so you see progress and can give feedback early",
+          "Launch: testing, security checks, analytics and handover documents",
+          "Next: support and new features in phases as you learn from real customers",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does it cost to build a SaaS MVP?",
+        a: "With Dandilo Digitals, custom development starts from $2,500. The price depends on the features, user types and integrations you need, and you get a fixed quote before work starts.",
+      },
+      {
+        q: "How long does it take to build an MVP?",
+        a: "A focused MVP with logins, payments and one core feature usually takes about 6 to 12 weeks. Bigger products are built in phases so you can launch and learn sooner.",
+      },
+      {
+        q: "Do I own the code?",
+        a: "Yes. The code, database and hosting accounts are in your name, and we hand over documentation so any developer can continue the work.",
+      },
+      {
+        q: "Can you add AI features to my product?",
+        a: "Yes. Common examples are summaries, writing help, smart search and sorting incoming data. We use AI where it does a real job for your customers, and we keep the costs of AI services visible to you.",
+      },
+      {
+        q: "Do I need a mobile app as well?",
+        a: "Usually not for the first version. A responsive web app works well on phones. If customers need an app from the store later, we can build iOS and Android apps with React Native using the same API.",
+      },
+      {
+        q: "Can you take over an MVP another developer started?",
+        a: "Often, yes. We review the code first and tell you honestly whether it's better to continue it or rebuild parts of it, before you pay for any development.",
+      },
+    ],
+    related: ["/services/web-app-development", "/services/ai-web-development", "/services/full-stack-web-development", "/services/custom-dashboard-development", "/services/mobile-app-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app", "/pricing"],
   },
   {
     path: "/services/expressjs-development",
