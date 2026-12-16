@@ -473,6 +473,14 @@ export const servicePages: ContentPageData[] = [
         q: "Do you look after WordPress sites after launch?",
         a: "Yes. Our care plans start from $99 a month and cover updates, backups, security monitoring, speed checks and small changes. They run month to month.",
       },
+      {
+        q: "How much does WordPress cost to run each month?",
+        a: "Our build prices start from $300 for a starter site and $899 for a business site. After launch you pay for hosting, from a few dollars a month for basic shared hosting to about $20 to $50 a month for managed hosting, plus a domain at about $10 to $20 a year and any paid plugins. Our Care Plan is optional, from $99 a month.",
+      },
+      {
+        q: "Is WordPress or a custom-coded website better for my business?",
+        a: "WordPress suits most small businesses that want to edit their own pages, publish blog posts and rank in search. A custom-coded site makes more sense when you need logins, dashboards or features WordPress can't handle well. We give you an honest recommendation before you commit.",
+      },
     ],
     related: ["/services/ecommerce-web-design", "/blog/shopify-vs-woocommerce", "/blog/wix-vs-wordpress-vs-shopify", "/blog/is-shopify-worth-it"],
   },

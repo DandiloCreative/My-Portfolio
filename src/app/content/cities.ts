@@ -3052,4 +3052,124 @@ export const cityPages: ContentPageData[] = [
     ],
     related: ["/web-design-usa", "/web-design-north-carolina", "/blog/small-business-website-security", "/pricing"],
   },
+  {
+    path: "/web-design-louisiana",
+    kind: "service",
+    label: "Web Design in Louisiana",
+    areaServed: ["Louisiana"],
+    areaServedType: "State",
+    title: "Web Design for Louisiana Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Louisiana small businesses in New Orleans, Baton Rouge, Lafayette, Shreveport and Lake Charles, from hospitality to trades. From $300.",
+    eyebrow: "Louisiana",
+    h1: "Affordable Web Design for Louisiana Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Louisiana small businesses from $300, working remotely and scheduling calls to suit Central time. You see and approve a design before we build, and you own the finished site.",
+      "Louisiana small businesses include restaurants, caterers and food producers, hotels, tour operators and event businesses, music and festival organisers, seafood and farm businesses, energy and industrial suppliers, port and shipping firms, home builders and trades, clinics and professional firms. We design and build websites for businesses across the state, including New Orleans, Baton Rouge, Lafayette, Shreveport and Lake Charles. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Louisiana businesses",
+        bullets: [
+          "Restaurant, bakery, caterer and food truck websites with menus, hours, catering enquiries and online ordering",
+          "Hotel, bed and breakfast, vacation rental, tour and event venue websites with clear booking and enquiry forms",
+          "Seafood, farm and craft food websites with product lists and online ordering",
+          "Industrial supplier, fabricator and shipping websites that explain what you do and how buyers can request a quote",
+          "Home builder, roofer, remodeller and trades websites with quote forms, service areas and your licence details shown clearly",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Food, music, tourism and events",
+        paragraphs: [
+          "Food, live music, festivals and tourism are a big part of life in places like New Orleans, Lafayette and Baton Rouge, and many small businesses depend on visitors who search on their phone before they decide where to eat, stay or book.",
+          "We build fast, mobile-friendly websites with plain descriptions, current opening hours, your own photos, and a booking, catering or enquiry form that goes straight to you. Seasonal and festival-week changes are easy to update, and we can add a short banner for special hours or events.",
+        ],
+      },
+      {
+        heading: "Energy, ports and industrial suppliers",
+        paragraphs: [
+          "Energy, chemicals and shipping are important to Louisiana's economy, and many small suppliers, fabricators and service companies work with larger businesses. Their buyers often check a website before they ask for a quote.",
+          "We build one page for each service or product line, state your capabilities and any certifications you hold, and add a quote form. We only publish customer names, logos and reviews you give us permission to show.",
+        ],
+      },
+      {
+        heading: "New Orleans, Baton Rouge, Lafayette, Shreveport and Lake Charles",
+        paragraphs: [
+          "These are some of the state's best-known cities, and many businesses serve customers across several cities and parishes. Louisiana uses parishes rather than counties, so we use the names your customers use when we write your service areas.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Storms and closures: keeping customers informed",
+        paragraphs: [
+          "Hurricane season and severe weather can force businesses to close at short notice. We can add a simple notice banner to your website that you can switch on and off, and we make sure your phone number, hours and Google Business Profile details tell the same story, so customers know whether you are open.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Louisiana has a data breach notification law. Other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Louisiana",
+        paragraphs: [
+          "Louisiana charges sales tax, and parish and local taxes can also apply. If you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice. If you ship food or alcohol, check the rules that apply to your products first.",
+        ],
+      },
+      {
+        heading: "Time zone and licences on your website",
+        paragraphs: [
+          "Louisiana is on Central time and observes daylight saving. If you take bookings or show opening hours, we make sure the times are clear, which matters when customers are visiting from other time zones.",
+          "Some trades and professions in Louisiana need a state licence or registration, and requirements depend on your trade and the size of the job. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Louisiana?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in New Orleans or Baton Rouge?",
+        a: "No. We're a remote team and work with Louisiana businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a website for a restaurant or caterer?",
+        a: "Yes. We build clear menu, hours and catering enquiry pages with your own photos, and online ordering if you want it. Seasonal menus and special hours are easy to update.",
+      },
+      {
+        q: "Can you add a notice to my website when I have to close for a storm?",
+        a: "Yes. We can add a simple banner you can switch on and off, and we help you keep your hours and contact details consistent across your website and Google Business Profile.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
+  },
 ];
