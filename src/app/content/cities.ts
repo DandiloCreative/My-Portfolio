@@ -1559,7 +1559,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/blog/small-business-website-security", "/industries/contractor-web-design", "/pricing"],
+    related: ["/web-design-usa", "/web-design-kentucky", "/blog/small-business-website-security", "/industries/contractor-web-design", "/pricing"],
   },
   {
     path: "/web-design-michigan",
@@ -1759,7 +1759,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
+    related: ["/web-design-usa", "/web-design-kentucky", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
   },
   {
     path: "/web-design-maryland",
@@ -2294,7 +2294,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/blog/small-business-website-security", "/blog/what-pages-does-a-small-business-website-need", "/pricing"],
+    related: ["/web-design-usa", "/web-design-kentucky", "/blog/small-business-website-security", "/blog/what-pages-does-a-small-business-website-need", "/pricing"],
   },
   {
     path: "/web-design-wisconsin",
@@ -2829,7 +2829,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-texas", "/web-design-louisiana", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-connecticut",
@@ -3171,5 +3171,120 @@ export const cityPages: ContentPageData[] = [
       },
     ],
     related: ["/web-design-usa", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
+  },
+  {
+    path: "/web-design-kentucky",
+    kind: "service",
+    label: "Web Design in Kentucky",
+    areaServed: ["Kentucky"],
+    areaServedType: "State",
+    title: "Web Design for Kentucky Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Kentucky small businesses in Louisville, Lexington, Bowling Green, Owensboro and Northern Kentucky, from distilleries to trades. From $300.",
+    eyebrow: "Kentucky",
+    h1: "Affordable Web Design for Kentucky Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Kentucky small businesses from $300, working remotely and scheduling calls to suit Eastern or Central time. You see and approve a design before we build, and you own the finished site.",
+      "Kentucky small businesses include distilleries and craft food and drink makers, horse and farm businesses, tourism and hospitality firms, manufacturers and auto suppliers, logistics and warehousing companies, health care practices, home builders and trades, and professional firms. We design and build websites for businesses across the state, including Louisville, Lexington, Bowling Green, Owensboro and Northern Kentucky. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Kentucky businesses",
+        bullets: [
+          "Distillery, brewery, winery and craft food websites with tour and tasting booking, event pages and online ordering where it is allowed",
+          "Horse farm, stable, equine service and farm business websites with clear services, photos and enquiry forms",
+          "Hotel, cabin, bed and breakfast, tour and attraction websites with simple booking and enquiry forms",
+          "Manufacturer, auto supplier and logistics websites that explain what you make or move and how buyers can request a quote",
+          "Home builder, roofer, HVAC, electrician and plumber websites with quote forms, service areas and your licence details shown clearly",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Bourbon, horses and visitor businesses",
+        paragraphs: [
+          "Bourbon, horse racing and breeding, and outdoor attractions bring many visitors to Kentucky, and visitors usually search on their phone before they decide where to go, eat or stay.",
+          "We build fast, mobile-friendly websites with plain descriptions, current opening hours, your own photos, and a booking or enquiry form that goes straight to you. Seasonal changes, race-week or festival hours and special events are easy to update.",
+        ],
+      },
+      {
+        heading: "Manufacturers, suppliers and logistics",
+        paragraphs: [
+          "Manufacturing and distribution are important parts of the Kentucky economy, and many small suppliers, fabricators and transport firms work with larger companies. Their buyers often check a website before they ask for a quote.",
+          "We build one page for each service or product line, state your capabilities and any certifications you hold, and add a quote form. We only publish customer names, logos and reviews you give us permission to show.",
+        ],
+      },
+      {
+        heading: "Louisville, Lexington, Bowling Green, Owensboro and Northern Kentucky",
+        paragraphs: [
+          "These are some of the state's best-known cities and regions, and many businesses serve customers across several towns and counties. Northern Kentucky is part of the Cincinnati area, so some businesses there serve customers in Ohio as well.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Kentucky has a data breach notification law and a consumer data privacy law, and the privacy law mainly applies to larger data holders. Other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Kentucky",
+        paragraphs: [
+          "Kentucky charges sales tax, and if you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+          "Shipping alcohol is tightly regulated and the rules differ by state, so if you sell bourbon or other drinks, check what you are allowed to ship and sell online before we build checkout. We can build the website, tours, events and enquiry forms either way.",
+        ],
+      },
+      {
+        heading: "Time zones and licences on your website",
+        paragraphs: [
+          "Most of Kentucky, including Louisville and Lexington, is on Eastern time, while the western part of the state, including Bowling Green and Owensboro, is on Central time. If you take bookings or show opening hours, we make sure the time zone is clear, which matters for visitors and for customers who book from another state.",
+          "Some trades and professions in Kentucky need a state or local licence or registration, and requirements depend on your trade and the size of the job. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Kentucky?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Louisville or Lexington?",
+        a: "No. We're a remote team and work with Kentucky businesses online, with calls scheduled to suit Eastern or Central time.",
+      },
+      {
+        q: "Can you build a website for a distillery or craft drink business?",
+        a: "Yes. We build tour, tasting and event pages with your own photos and a booking or enquiry form. Selling and shipping alcohol online is regulated, so check what you are allowed to do before we add checkout.",
+      },
+      {
+        q: "Can you build a website for a horse farm or farm business?",
+        a: "Yes. We build clear pages for your services, animals or products, photos and a simple enquiry form, and an online shop if you sell products directly.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-tennessee", "/web-design-ohio", "/blog/small-business-website-security", "/pricing"],
   },
 ];
