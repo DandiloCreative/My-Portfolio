@@ -1100,7 +1100,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/industries/contractor-web-design", "/services/small-business-web-design", "/pricing"],
+    related: ["/web-design-usa", "/web-design-alabama", "/industries/contractor-web-design", "/services/small-business-web-design", "/pricing"],
   },
   {
     path: "/web-design-north-carolina",
@@ -1759,7 +1759,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-kentucky", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
+    related: ["/web-design-usa", "/web-design-alabama", "/web-design-kentucky", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
   },
   {
     path: "/web-design-maryland",
@@ -3170,7 +3170,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-alabama", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-kentucky",
@@ -3286,5 +3286,119 @@ export const cityPages: ContentPageData[] = [
       },
     ],
     related: ["/web-design-usa", "/web-design-tennessee", "/web-design-ohio", "/blog/small-business-website-security", "/pricing"],
+  },
+  {
+    path: "/web-design-alabama",
+    kind: "service",
+    label: "Web Design in Alabama",
+    areaServed: ["Alabama"],
+    areaServedType: "State",
+    title: "Web Design for Alabama Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Alabama small businesses in Birmingham, Huntsville, Mobile, Montgomery and Tuscaloosa, from suppliers to trades. From $300.",
+    eyebrow: "Alabama",
+    h1: "Affordable Web Design for Alabama Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Alabama small businesses from $300, working remotely and scheduling calls to suit Central time. You see and approve a design before we build, and you own the finished site.",
+      "Alabama small businesses include aerospace, defense and engineering suppliers, auto and manufacturing suppliers, health care and research practices, farms and food businesses, port and shipping firms, Gulf Coast tourism and rental businesses, home builders and trades, and professional firms. We design and build websites for businesses across the state, including Birmingham, Huntsville, Mobile, Montgomery and Tuscaloosa. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Alabama businesses",
+        bullets: [
+          "Engineering, aerospace, defense and technology supplier websites that explain your capabilities and let buyers request a quote",
+          "Manufacturer and auto supplier websites with one page for each product line or service",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Farm, food and craft business websites with product pages, photos and online ordering",
+          "Beach rental, hotel, tour and charter websites with simple booking and enquiry forms",
+          "Home builder, roofer, HVAC, electrician and plumber websites with quote forms, service areas and your licence details shown clearly",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Suppliers, manufacturers and technical firms",
+        paragraphs: [
+          "Aerospace, defense, engineering and manufacturing are important parts of the Alabama economy, especially around Huntsville, Birmingham and Mobile, and many small firms supply or support larger companies. Their buyers often check a website before they ask for a quote.",
+          "We build one page for each service or product line, state your capabilities and any certifications you hold, and add a quote form. We only publish customer names, logos and reviews you give us permission to show, which matters if your clients have confidentiality rules.",
+        ],
+      },
+      {
+        heading: "Gulf Coast and seasonal visitor businesses",
+        paragraphs: [
+          "Beach, fishing and event visitors bring seasonal business to the Gulf Coast, and visitors usually search on their phone before they decide where to stay, eat or book.",
+          "We build fast, mobile-friendly websites with plain descriptions, current opening hours, your own photos, and a booking or enquiry form that goes straight to you. Seasonal changes, weather closures and special event hours are easy to update.",
+        ],
+      },
+      {
+        heading: "Birmingham, Huntsville, Mobile, Montgomery and Tuscaloosa",
+        paragraphs: [
+          "These are some of the state's best-known cities, and many businesses serve customers across several towns and counties.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Alabama has a data breach notification law, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Alabama",
+        paragraphs: [
+          "Alabama businesses may need to collect sales tax, and state and local rules can both matter. If you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licences on your website",
+        paragraphs: [
+          "Alabama is on Central time, which we make clear on bookings and opening hours, including for customers who book from another state or country.",
+          "Some trades and professions in Alabama need a state or local licence or registration, and requirements depend on your trade and the size of the job. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Alabama?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Birmingham or Huntsville?",
+        a: "No. We're a remote team and work with Alabama businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a website for an engineering or defense supplier?",
+        a: "Yes. We build clear capability pages, a quote form and a page for each service. We never publish a client name or logo without permission.",
+      },
+      {
+        q: "Can you build a website for a beach rental or tourism business?",
+        a: "Yes. We build booking or enquiry pages with your own photos, clear seasonal information and mobile-friendly design for visitors searching on their phones.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-georgia", "/web-design-tennessee", "/blog/small-business-website-security", "/pricing"],
   },
 ];
