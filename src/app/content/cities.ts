@@ -2080,7 +2080,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-iowa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-missouri",
@@ -2187,7 +2187,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-iowa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-indiana",
@@ -2401,7 +2401,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-iowa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-oregon",
@@ -3400,5 +3400,126 @@ export const cityPages: ContentPageData[] = [
       },
     ],
     related: ["/web-design-usa", "/web-design-georgia", "/web-design-tennessee", "/blog/small-business-website-security", "/pricing"],
+  },
+  {
+    path: "/web-design-iowa",
+    kind: "service",
+    label: "Web Design in Iowa",
+    areaServed: ["Iowa"],
+    areaServedType: "State",
+    title: "Web Design for Iowa Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Iowa small businesses in Des Moines, Cedar Rapids, Davenport, Sioux City and Iowa City, from farms to trades. Sites from $300.",
+    eyebrow: "Iowa",
+    h1: "Affordable Web Design for Iowa Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Iowa small businesses from $300, working remotely and scheduling calls to suit Central time. You see and approve a design before we build, and you own the finished site.",
+      "Iowa small businesses include farms and agribusiness suppliers, food producers, manufacturers, insurance and financial firms, health care practices, home builders and trades, and lake and small-town tourism businesses. We design and build websites for businesses across the state, including Des Moines, Cedar Rapids, Davenport, Sioux City and Iowa City. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Iowa businesses",
+        bullets: [
+          "Farm, grain, equipment and agribusiness supplier websites with clear service pages and a quote or contact form",
+          "Local food, farm stand and craft producer websites with product pages, photos and online ordering",
+          "Manufacturer and B2B supplier websites with one page for each product line or service",
+          "Insurance agency, accountant and financial adviser websites that build trust and book consultations",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Home builder, roofer, HVAC, electrician and plumber websites with quote forms, service areas and your licence details shown clearly",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Farms, food and agribusiness",
+        paragraphs: [
+          "Agriculture is a big part of Iowa life, and many small businesses sell to farmers, grain buyers and food companies, or sell direct to customers. Buyers and customers often check a website, on a phone, before they call.",
+          "We build one page for each product or service, show your service area, hours and seasonal details clearly, and add a simple enquiry or ordering form. If you sell food online, rules on labelling and shipping can apply, so check with the relevant state or federal office.",
+        ],
+      },
+      {
+        heading: "Des Moines, Cedar Rapids, Davenport, Sioux City and Iowa City",
+        paragraphs: [
+          "These are some of the state's best-known cities, and many Iowa businesses serve customers across several towns and counties.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Insurance, finance and professional firms",
+        paragraphs: [
+          "Des Moines is known for its insurance and financial services firms, and smaller agencies, advisers and accountants around the state compete for the same search traffic.",
+          "We build websites with a clear page for each service, plain-English explanations, a booking form and the licence or registration details you give us. Some professional services have advertising rules, so check what applies to your profession.",
+        ],
+      },
+      {
+        heading: "Lakes, small towns and seasonal businesses",
+        paragraphs: [
+          "Lake, trail and small-town events bring seasonal visitors to parts of Iowa, and visitors usually search on their phone before they decide where to stay, eat or shop.",
+          "We build fast, mobile-friendly websites with current opening hours, your own photos, and a booking or enquiry form that goes straight to you. Seasonal changes and special event hours are easy to update.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Iowa has a data breach notification law and a consumer data privacy law. The privacy law mainly applies to larger businesses that handle a lot of consumer data, so many small businesses fall outside it, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Iowa",
+        paragraphs: [
+          "Iowa businesses may need to collect sales tax, and state and local rules can both matter. If you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licences on your website",
+        paragraphs: [
+          "Iowa is on Central time, which we make clear on bookings and opening hours, including for customers who book from another state or country.",
+          "Some trades and professions in Iowa need a state or local licence or registration, and requirements depend on your trade and the size of the job. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Iowa?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Des Moines?",
+        a: "No. We're a remote team and work with Iowa businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a website for a farm or agribusiness?",
+        a: "Yes. We build clear service or product pages, show your service area and seasonal details, and add an enquiry or ordering form that goes straight to you.",
+      },
+      {
+        q: "Can you build a website for an insurance agency or financial adviser?",
+        a: "Yes. We build plain-English service pages with a booking form and the licence details you give us. Check what advertising rules apply to your profession.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-minnesota", "/web-design-missouri", "/web-design-wisconsin", "/blog/small-business-website-security", "/pricing"],
   },
 ];

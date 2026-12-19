@@ -264,8 +264,8 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "bbd6fe442d8e78c0",
-  "date": "2026-12-18"
+  "hash": "c0f59dcd4b566360",
+  "date": "2026-12-19"
  },
  "/portfolio": {
   "hash": "c57c504e45bc7b13",
@@ -284,8 +284,8 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "e7e8bdd1bad7d617",
-  "date": "2026-12-18"
+  "hash": "9a9cc1527860845b",
+  "date": "2026-12-19"
  },
  "/services/ai-automation": {
   "hash": "52730579220cbb4b",
@@ -479,6 +479,10 @@
   "hash": "f4f3d3c4e770bfe3",
   "date": "2026-12-17"
  },
+ "/web-design-iowa": {
+  "hash": "32d6e3b0b98ffeb4",
+  "date": "2026-12-19"
+ },
  "/web-design-kentucky": {
   "hash": "a73af59e3dcd494d",
   "date": "2026-12-17"
@@ -504,12 +508,12 @@
   "date": "2026-12-09"
  },
  "/web-design-minnesota": {
-  "hash": "dcbe6d201c459d41",
-  "date": "2026-12-09"
+  "hash": "9d74801b11873557",
+  "date": "2026-12-19"
  },
  "/web-design-missouri": {
-  "hash": "11c58f8a75ca3ddb",
-  "date": "2026-12-09"
+  "hash": "64f579f7b64bd0e2",
+  "date": "2026-12-19"
  },
  "/web-design-nevada": {
   "hash": "a4ef21785d90e1d3",
@@ -568,8 +572,8 @@
   "date": "2026-12-09"
  },
  "/web-design-usa": {
-  "hash": "b2b7593683c4f120",
-  "date": "2026-12-18"
+  "hash": "0e695cf06f03b720",
+  "date": "2026-12-19"
  },
  "/web-design-utah": {
   "hash": "d10f87bccb8f2921",
@@ -588,8 +592,8 @@
   "date": "2026-12-09"
  },
  "/web-design-wisconsin": {
-  "hash": "85aa2cf8bb0f5dc5",
-  "date": "2026-12-09"
+  "hash": "45af5e37fab74454",
+  "date": "2026-12-19"
  },
  "/web-design-worldwide": {
   "hash": "bacd41df388081c2",
