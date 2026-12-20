@@ -264,8 +264,8 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "c0f59dcd4b566360",
-  "date": "2026-12-19"
+  "hash": "0ca9b1c9f7278e21",
+  "date": "2026-12-20"
  },
  "/portfolio": {
   "hash": "c57c504e45bc7b13",
@@ -284,8 +284,8 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "9a9cc1527860845b",
-  "date": "2026-12-19"
+  "hash": "2e88f3c608949c5b",
+  "date": "2026-12-20"
  },
  "/services/ai-automation": {
   "hash": "52730579220cbb4b",
@@ -432,8 +432,8 @@
   "date": "2026-11-14"
  },
  "/web-design-alabama": {
-  "hash": "3d57a6cf4cdbf976",
-  "date": "2026-12-18"
+  "hash": "6cf7e436155758ea",
+  "date": "2026-12-20"
  },
  "/web-design-arizona": {
   "hash": "06ecb46cbfc85bb1",
@@ -492,8 +492,8 @@
   "date": "2026-12-09"
  },
  "/web-design-louisiana": {
-  "hash": "361dad459bf9d677",
-  "date": "2026-12-18"
+  "hash": "1924208ce83bc73c",
+  "date": "2026-12-20"
  },
  "/web-design-maryland": {
   "hash": "49600a2bdef126c0",
@@ -510,6 +510,10 @@
  "/web-design-minnesota": {
   "hash": "9d74801b11873557",
   "date": "2026-12-19"
+ },
+ "/web-design-mississippi": {
+  "hash": "0ff8719e46282abe",
+  "date": "2026-12-20"
  },
  "/web-design-missouri": {
   "hash": "64f579f7b64bd0e2",
@@ -556,8 +560,8 @@
   "date": "2026-12-15"
  },
  "/web-design-tennessee": {
-  "hash": "97898fd98313b6ce",
-  "date": "2026-12-18"
+  "hash": "e87e6b87b896e69c",
+  "date": "2026-12-20"
  },
  "/web-design-texas": {
   "hash": "730c2dd912319b0f",
@@ -572,8 +576,8 @@
   "date": "2026-12-09"
  },
  "/web-design-usa": {
-  "hash": "0e695cf06f03b720",
-  "date": "2026-12-19"
+  "hash": "f5a94ddd483f05e6",
+  "date": "2026-12-20"
  },
  "/web-design-utah": {
   "hash": "d10f87bccb8f2921",

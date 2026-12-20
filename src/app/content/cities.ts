@@ -1759,7 +1759,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-alabama", "/web-design-kentucky", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
+    related: ["/web-design-usa", "/web-design-mississippi", "/web-design-alabama", "/web-design-kentucky", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
   },
   {
     path: "/web-design-maryland",
@@ -3170,7 +3170,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-alabama", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-mississippi", "/web-design-alabama", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-kentucky",
@@ -3399,7 +3399,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-georgia", "/web-design-tennessee", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-mississippi", "/web-design-georgia", "/web-design-tennessee", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-iowa",
@@ -3521,5 +3521,126 @@ export const cityPages: ContentPageData[] = [
       },
     ],
     related: ["/web-design-usa", "/web-design-minnesota", "/web-design-missouri", "/web-design-wisconsin", "/blog/small-business-website-security", "/pricing"],
+  },
+  {
+    path: "/web-design-mississippi",
+    kind: "service",
+    label: "Web Design in Mississippi",
+    areaServed: ["Mississippi"],
+    areaServedType: "State",
+    title: "Web Design for Mississippi Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Mississippi small businesses in Jackson, Gulfport, Biloxi, Hattiesburg and Southaven, from farms to Gulf Coast tourism. Sites from $300.",
+    eyebrow: "Mississippi",
+    h1: "Affordable Web Design for Mississippi Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Mississippi small businesses from $300, working remotely and scheduling calls to suit Central time. You see and approve a design before we build, and you own the finished site.",
+      "Mississippi small businesses include farms and food producers, Gulf Coast tourism and rental businesses, manufacturers and port or shipyard suppliers, health care practices, home builders and trades, and music, museum and heritage tourism businesses. We design and build websites for businesses across the state, including Jackson, Gulfport, Biloxi, Hattiesburg and Southaven. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Mississippi businesses",
+        bullets: [
+          "Farm, timber, catfish, poultry and agribusiness supplier websites with clear service pages and a quote or contact form",
+          "Restaurant, caf\u00e9, farm stand and local food brand websites with menus, photos and online ordering",
+          "Hotel, vacation rental, charter and tour websites with clear rates, photos and an enquiry or booking form",
+          "Manufacturer, port and shipyard supplier websites with one page for each product line or service",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Home builder, roofer, HVAC, electrician and plumber websites with quote forms, service areas and your licence details shown clearly",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Farms, food and agribusiness",
+        paragraphs: [
+          "Agriculture and forestry are a big part of Mississippi's economy, and many small businesses sell to farmers and processors or sell direct to customers. Buyers often check a website, on a phone, before they call.",
+          "We build one page for each product or service, show your service area, hours and seasonal details clearly, and add a simple enquiry or ordering form. If you sell food online, rules on labelling and shipping can apply, so check with the relevant state or federal office.",
+        ],
+      },
+      {
+        heading: "Jackson, Gulfport, Biloxi, Hattiesburg and Southaven",
+        paragraphs: [
+          "These are some of the state's best-known cities, and many Mississippi businesses serve customers across several towns and counties.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Gulf Coast tourism and rentals",
+        paragraphs: [
+          "Beaches, fishing, restaurants and events bring visitors to the Gulf Coast, and visitors usually search on their phone before they decide where to stay, eat or book a trip.",
+          "We build fast, mobile-friendly websites with current rates, your own photos and an enquiry or booking form that goes straight to you. Because storms can close businesses at short notice, we can add a banner you can switch on to show closures and reopening dates.",
+        ],
+      },
+      {
+        heading: "Music, heritage and small-town businesses",
+        paragraphs: [
+          "Blues, museums, historic sites and small-town festivals draw visitors across Mississippi, and the shops, galleries, venues and guides that serve them are often small teams.",
+          "We build websites with event dates, opening hours, maps and a way to contact you or buy tickets and products online, and we make seasonal updates easy.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Mississippi has a data breach notification law, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Mississippi",
+        paragraphs: [
+          "Mississippi businesses may need to collect sales tax, and state and local rules can both matter. If you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licences on your website",
+        paragraphs: [
+          "Mississippi is on Central time, which we make clear on bookings and opening hours, including for customers who book from another state or country.",
+          "Some trades and professions in Mississippi need a state or local licence or registration, and requirements depend on your trade and the size of the job. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Mississippi?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Jackson?",
+        a: "No. We're a remote team and work with Mississippi businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a website for a Gulf Coast rental or tour business?",
+        a: "Yes. We build mobile-friendly sites with your photos, rates and an enquiry or booking form, plus a banner you can switch on for storm closures.",
+      },
+      {
+        q: "Can you build a website for a farm or food producer?",
+        a: "Yes. We build clear product or service pages, show your service area and seasonal details, and add an enquiry or ordering form that goes straight to you.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-alabama", "/web-design-louisiana", "/web-design-tennessee", "/blog/small-business-website-security", "/pricing"],
   },
 ];
