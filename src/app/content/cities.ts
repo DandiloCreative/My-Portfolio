@@ -1759,7 +1759,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-mississippi", "/web-design-alabama", "/web-design-kentucky", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
+    related: ["/web-design-usa", "/web-design-mississippi", "/web-design-arkansas", "/web-design-alabama", "/web-design-kentucky", "/blog/small-business-website-security", "/blog/online-booking-for-small-business-website", "/pricing"],
   },
   {
     path: "/web-design-maryland",
@@ -2187,7 +2187,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-iowa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-iowa", "/web-design-arkansas", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-indiana",
@@ -2829,7 +2829,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-texas", "/web-design-louisiana", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-texas", "/web-design-arkansas", "/web-design-louisiana", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-connecticut",
@@ -3170,7 +3170,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-mississippi", "/web-design-alabama", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-mississippi", "/web-design-arkansas", "/web-design-alabama", "/web-design-texas", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-kentucky",
@@ -3641,6 +3641,127 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-alabama", "/web-design-louisiana", "/web-design-tennessee", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-alabama", "/web-design-arkansas", "/web-design-louisiana", "/web-design-tennessee", "/blog/small-business-website-security", "/pricing"],
+  },
+  {
+    path: "/web-design-arkansas",
+    kind: "service",
+    label: "Web Design in Arkansas",
+    areaServed: ["Arkansas"],
+    areaServedType: "State",
+    title: "Web Design for Arkansas Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Arkansas small businesses in Little Rock, Fayetteville, Bentonville, Fort Smith and Jonesboro, from farms to Ozarks tourism. Sites from $300.",
+    eyebrow: "Arkansas",
+    h1: "Affordable Web Design for Arkansas Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Arkansas small businesses from $300, working remotely and scheduling calls to suit Central time. You see and approve a design before we build, and you own the finished site.",
+      "Arkansas small businesses include farms and food producers, suppliers and service firms in the Northwest Arkansas business community, Hot Springs and Ozarks tourism and cabin rentals, trucking and logistics firms, health care practices, home builders and trades. We design and build websites for businesses across the state, including Little Rock, Fayetteville, Bentonville, Fort Smith and Jonesboro. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Arkansas businesses",
+        bullets: [
+          "Farm, agribusiness and equipment supplier websites with clear service pages and a quote or contact form",
+          "Restaurant, caf\u00e9, farm stand and local food brand websites with menus, photos and online ordering",
+          "Cabin, lodge, vacation rental, guide and outfitter websites with clear rates, photos and an enquiry or booking form",
+          "Supplier, manufacturer and trucking company websites with one page for each product line or service",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Home builder, roofer, HVAC, electrician and plumber websites with quote forms, service areas and your licence details shown clearly",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Farms, food and agribusiness",
+        paragraphs: [
+          "Farming is a big part of the Arkansas economy, with crops such as rice and soybeans and a large poultry industry. Many small businesses sell to farmers and processors or sell direct to customers, and buyers often check a website, on a phone, before they call.",
+          "We build one page for each product or service, show your service area, hours and seasonal details clearly, and add a simple enquiry or ordering form. If you sell food online, rules on labelling and shipping can apply, so check with the relevant state or federal office.",
+        ],
+      },
+      {
+        heading: "Selling to large retailers and national buyers",
+        paragraphs: [
+          "Northwest Arkansas is home to a well-known retail head office, and many small suppliers, brokers, packaging firms and agencies work around it. If buyers are likely to look you up before a meeting, your website is part of the first impression.",
+          "We build clear, professional websites that explain what you make or do, who you serve, your capacity and how to start a conversation, with a contact form that goes straight to you. We don't make promises about winning any particular buyer's business.",
+        ],
+      },
+      {
+        heading: "Little Rock, Fayetteville, Bentonville, Fort Smith and Jonesboro",
+        paragraphs: [
+          "These are some of the state's best-known cities, and many Arkansas businesses serve customers across several towns and counties.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Hot Springs, Ozarks and outdoor tourism",
+        paragraphs: [
+          "Lakes, rivers, hiking, hot springs and mountain views bring visitors, and they usually search on their phone before they decide where to stay or who to book.",
+          "We build fast, mobile-friendly websites with current rates, your own photos and an enquiry or booking form that goes straight to you, plus a banner you can switch on for seasonal closures or weather notices.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Arkansas has a data breach notification law, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Arkansas",
+        paragraphs: [
+          "Arkansas businesses may need to collect sales tax, and state and local rules can both matter. If you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licences on your website",
+        paragraphs: [
+          "Arkansas is on Central time, which we make clear on bookings and opening hours, including for customers who book from another state or country.",
+          "Some trades and professions in Arkansas need a state or local licence or registration, and requirements depend on your trade and the size of the job. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Arkansas?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Little Rock?",
+        a: "No. We're a remote team and work with Arkansas businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a website for a cabin, lodge or outfitter?",
+        a: "Yes. We build mobile-friendly sites with your photos, rates and an enquiry or booking form, plus a banner you can switch on for seasonal closures.",
+      },
+      {
+        q: "Can you build a website for a farm or food producer?",
+        a: "Yes. We build clear product or service pages, show your service area and seasonal details, and add an enquiry or ordering form that goes straight to you.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-mississippi", "/web-design-louisiana", "/web-design-tennessee", "/web-design-missouri", "/web-design-oklahoma", "/blog/small-business-website-security", "/pricing"],
   },
 ];

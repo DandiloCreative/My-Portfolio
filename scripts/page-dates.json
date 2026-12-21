@@ -264,8 +264,8 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "0ca9b1c9f7278e21",
-  "date": "2026-12-20"
+  "hash": "5040f415e4c882b7",
+  "date": "2026-12-21"
  },
  "/portfolio": {
   "hash": "c57c504e45bc7b13",
@@ -284,8 +284,8 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "2e88f3c608949c5b",
-  "date": "2026-12-20"
+  "hash": "1f32f48683aeebf6",
+  "date": "2026-12-21"
  },
  "/services/ai-automation": {
   "hash": "52730579220cbb4b",
@@ -439,6 +439,10 @@
   "hash": "06ecb46cbfc85bb1",
   "date": "2026-12-09"
  },
+ "/web-design-arkansas": {
+  "hash": "5be6898fba9d7f5e",
+  "date": "2026-12-21"
+ },
  "/web-design-calgary": {
   "hash": "003f56db6ec7d272",
   "date": "2026-12-09"
@@ -492,8 +496,8 @@
   "date": "2026-12-09"
  },
  "/web-design-louisiana": {
-  "hash": "1924208ce83bc73c",
-  "date": "2026-12-20"
+  "hash": "0dda861b03792db1",
+  "date": "2026-12-21"
  },
  "/web-design-maryland": {
   "hash": "49600a2bdef126c0",
@@ -512,12 +516,12 @@
   "date": "2026-12-19"
  },
  "/web-design-mississippi": {
-  "hash": "0ff8719e46282abe",
-  "date": "2026-12-20"
+  "hash": "4f4484cb5d3b76e9",
+  "date": "2026-12-21"
  },
  "/web-design-missouri": {
-  "hash": "64f579f7b64bd0e2",
-  "date": "2026-12-19"
+  "hash": "965fd4bb2e636544",
+  "date": "2026-12-21"
  },
  "/web-design-nevada": {
   "hash": "a4ef21785d90e1d3",
@@ -540,8 +544,8 @@
   "date": "2026-12-17"
  },
  "/web-design-oklahoma": {
-  "hash": "885b741900a1aa83",
-  "date": "2026-12-17"
+  "hash": "c6a23ad85e5fa359",
+  "date": "2026-12-21"
  },
  "/web-design-oregon": {
   "hash": "aade12122e6d6b61",
@@ -560,8 +564,8 @@
   "date": "2026-12-15"
  },
  "/web-design-tennessee": {
-  "hash": "e87e6b87b896e69c",
-  "date": "2026-12-20"
+  "hash": "d78f46d735dfdbd8",
+  "date": "2026-12-21"
  },
  "/web-design-texas": {
   "hash": "730c2dd912319b0f",
@@ -576,8 +580,8 @@
   "date": "2026-12-09"
  },
  "/web-design-usa": {
-  "hash": "f5a94ddd483f05e6",
-  "date": "2026-12-20"
+  "hash": "98277223af8fe22c",
+  "date": "2026-12-21"
  },
  "/web-design-utah": {
   "hash": "d10f87bccb8f2921",
