@@ -824,7 +824,90 @@ export const devPages: ContentPageData[] = [
         a: "Often, yes. We review the code first and tell you honestly whether it's better to continue it or rebuild parts of it, before you pay for any development.",
       },
     ],
-    related: ["/services/web-app-development", "/services/ai-web-development", "/services/full-stack-web-development", "/services/custom-dashboard-development", "/services/mobile-app-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app", "/pricing"],
+    related: ["/services/web-app-development", "/blog/web-app-vs-mobile-app", "/services/ai-web-development", "/services/full-stack-web-development", "/services/custom-dashboard-development", "/services/mobile-app-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app", "/pricing"],
+  },
+  {
+    path: "/services/api-integration",
+    kind: "service",
+    label: "API Integration Services",
+    title: "API Integration Services for Small Businesses | Dandilo Digitals",
+    description:
+      "API integration services: connect your website, store, CRM, payments, bookings and accounting so data moves on its own. Custom development from $2,500.",
+    eyebrow: "API Integration",
+    h1: "API Integration Services: Connect Your Website, Store and Business Tools",
+    intro: [
+      "In short: Dandilo Digitals connects the tools your business already uses, such as your website, online store, CRM, payment provider, booking system, accounting software and email, so information moves between them automatically instead of being copied by hand. Simple connections get a fixed quote after a free call; custom integrations with their own database or dashboard start from $2,500. You own the code and the accounts.",
+      "If your team re-types orders into accounting, copies form enquiries into a spreadsheet, or checks three systems to answer one customer question, an integration usually pays for itself quickly.",
+    ],
+    sections: [
+      {
+        heading: "What can we connect?",
+        bullets: [
+          "Website forms to your CRM, email list and team chat, so every lead is saved and followed up",
+          "Online stores (Shopify, WooCommerce) to stock, shipping, accounting and marketing tools",
+          "Payments with Stripe or PayPal, including subscriptions, invoices and receipts",
+          "Booking and calendar systems to your website, reminders and CRM",
+          "Accounting software, so sales and invoices are recorded without re-typing",
+          "AI services such as OpenAI, Anthropic Claude or Google Gemini, for summaries, sorting and answers inside your own tools",
+          "Your own web app or mobile app, with a secure API for partners or other systems",
+        ],
+      },
+      {
+        heading: "Zapier, Make or a custom integration?",
+        paragraphs: [
+          "Tools like Zapier, Make and n8n are often the quickest and cheapest way to connect two or three apps, and we'll set them up if they fit. A custom integration makes sense when the volume is high and per-task fees add up, the data needs checking or reshaping, the connection must be reliable with error alerts and retries, or a tool has an API that no-code tools don't cover well.",
+        ],
+      },
+      {
+        heading: "Example: our own website and CRM",
+        paragraphs: [
+          "Our own website sends every enquiry to our CRM through an API we built, with spam protection, a retry if the connection drops and an email alert for each new lead. It's the same kind of connection we build for clients, designed around your tools and processes.",
+        ],
+      },
+      {
+        heading: "How we build integrations that keep working",
+        bullets: [
+          "Map the process first: what data moves, when, and who needs to see it",
+          "Use official APIs and webhooks where they exist, and tell you early if a tool has no API",
+          "Keep keys and passwords on the server, never in the browser",
+          "Log every sync, retry failed ones and alert you if something keeps failing",
+          "Test with your real data before switching over, and hand over documentation",
+        ],
+      },
+      {
+        heading: "How much does API integration cost?",
+        paragraphs: [
+          "Simple connections with Zapier, Make or n8n get a fixed quote after a free call. Custom integrations with their own server, database or dashboard start from $2,500. Some tools charge for API access or per task, and those fees are paid in your name.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is an API integration?",
+        a: "An API integration is a connection that lets two pieces of software share information automatically, such as sending a new order from your store to your accounting software.",
+      },
+      {
+        q: "How much does an API integration cost?",
+        a: "Simple connections get a fixed quote after a free call. Custom integrations with Dandilo Digitals start from $2,500, depending on the systems and how much data moves.",
+      },
+      {
+        q: "Can you connect my Shopify store to other tools?",
+        a: "Yes. We connect Shopify and WooCommerce to accounting, shipping, stock, CRM and marketing tools, using apps where they work well and custom code where they don't.",
+      },
+      {
+        q: "What if my software doesn't have an API?",
+        a: "We'll tell you early. Options include scheduled exports and imports, email parsing or, sometimes, choosing a tool that does have an API.",
+      },
+      {
+        q: "Is it secure?",
+        a: "We keep keys on the server, use the minimum access each connection needs, and log what moves, so you can see what happened and when.",
+      },
+      {
+        q: "Can you fix an integration someone else built?",
+        a: "Often, yes. We review how it works, find where data gets lost and either repair it or rebuild the weak parts.",
+      },
+    ],
+    related: ["/services/ai-automation", "/services/custom-crm-development", "/services/backend-development", "/services/web-app-development", "/services/ecommerce-web-design", "/services/full-stack-web-development", "/pricing"],
   },
   {
     path: "/services/expressjs-development",

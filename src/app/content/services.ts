@@ -72,7 +72,7 @@ export const servicePages: ContentPageData[] = [
         a: "Yes. We're a remote full stack team working with businesses in the US, UK, Canada, Europe and worldwide.",
       },
     ],
-    related: ["/services/ai-automation", "/services/web-app-development", "/blog/ai-chatbot-for-small-business-website", "/services/full-stack-web-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/blog/custom-web-app-cost", "/pricing"],
+    related: ["/services/ai-automation", "/services/web-app-development", "/blog/ai-chatbot-for-small-business-website", "/blog/ai-website-builder-vs-web-developer", "/services/full-stack-web-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/blog/custom-web-app-cost", "/pricing"],
   },
   {
     path: "/services/ai-automation",
@@ -157,7 +157,7 @@ export const servicePages: ContentPageData[] = [
         a: "We send AI only the information a task needs, keep your data in your own accounts and use business API settings that don't use your data to train public models. For UK and European businesses we plan for GDPR from the start.",
       },
     ],
-    related: ["/services/ai-web-development", "/blog/ai-chatbot-for-small-business-website", "/services/custom-crm-development", "/services/custom-dashboard-development", "/services/web-app-development", "/pricing"],
+    related: ["/services/ai-web-development", "/services/api-integration", "/blog/ai-chatbot-for-small-business-website", "/services/custom-crm-development", "/services/custom-dashboard-development", "/services/web-app-development", "/pricing"],
   },
   {
     path: "/services/web-app-development",
@@ -229,7 +229,7 @@ export const servicePages: ContentPageData[] = [
         a: "Yes. Our Care Plan starts from $99 a month for updates, backups, security monitoring and small changes, and new features are quoted as you need them.",
       },
     ],
-    related: ["/services/saas-mvp-development", "/services/ai-web-development", "/services/mobile-app-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app"],
+    related: ["/services/saas-mvp-development", "/blog/web-app-vs-mobile-app", "/services/api-integration", "/services/ai-web-development", "/services/mobile-app-development", "/services/custom-crm-development", "/services/custom-dashboard-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/blog/how-long-does-it-take-to-build-a-web-app"],
   },
   {
     path: "/services/mobile-app-development",
@@ -322,7 +322,7 @@ export const servicePages: ContentPageData[] = [
         a: "Yes. We're a remote team working with businesses in the US, UK, Canada, Europe and worldwide.",
       },
     ],
-    related: ["/services/web-app-development", "/services/ai-web-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/pricing"],
+    related: ["/blog/mobile-app-development-cost", "/blog/web-app-vs-mobile-app", "/services/web-app-development", "/services/ai-web-development", "/services/full-stack-web-development", "/blog/custom-web-app-cost", "/pricing"],
   },
   {
     path: "/services/small-business-web-design",
@@ -709,7 +709,7 @@ export const servicePages: ContentPageData[] = [
         a: "Yes. We're a remote team working with small businesses in the US, UK, Canada, Europe and worldwide, and we research keywords for the country and language you sell in.",
       },
     ],
-    related: ["/services/ecommerce-seo", "/services/ecommerce-geo", "/blog/seo-aeo-geo-for-online-stores", "/services/small-business-web-design", "/services/website-redesign", "/pricing"],
+    related: ["/blog/how-to-get-recommended-by-chatgpt", "/services/ecommerce-seo", "/services/ecommerce-geo", "/blog/seo-aeo-geo-for-online-stores", "/services/small-business-web-design", "/services/website-redesign", "/pricing"],
   },
   {
     path: "/services/ecommerce-seo",

@@ -4,6 +4,348 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/mobile-app-development-cost",
+    kind: "blog",
+    label: "How Much Does a Mobile App Cost?",
+    title: "How Much Does It Cost to Build a Mobile App for a Small Business?",
+    description:
+      "What a mobile app costs to build and run: what drives the price, iOS and Android from one codebase, app store fees, hosting, and ways to spend less on version one.",
+    eyebrow: "Guide",
+    h1: "How Much Does a Mobile App Cost for a Small Business?",
+    date: "2026-12-22",
+    readMinutes: 7,
+    intro: [
+      "In short: the cost of a mobile app depends on the number of screens, the user types, the features (logins, payments, maps, chat, notifications) and the back end it needs. Building iOS and Android from one React Native codebase costs much less than two separate apps. With Dandilo Digitals, custom development starts from $2,500, most apps cost more than a simple web app, and you get a fixed quote once the screens and features are agreed. After launch, plan for app store fees, hosting and updates.",
+      "Here's what drives the price, what you pay every year, and how to keep the first version affordable.",
+    ],
+    sections: [
+      {
+        heading: "What makes a mobile app cost more or less?",
+        bullets: [
+          "Number of screens and user flows: a booking app with 10 screens costs far less than a marketplace with 40",
+          "User types: one type of user is simpler than customers, staff and admins who each see different things",
+          "Features: logins, payments, maps, chat, push notifications, offline use and camera or file uploads each add work",
+          "The back end: most apps need a server, a database and an admin dashboard, which is often a third of the work",
+          "Design: a clean, standard design costs less than custom animations and illustrations",
+          "Integrations: connecting to your booking, stock, accounting or CRM system adds time, especially without a good API",
+        ],
+      },
+      {
+        heading: "Do I need separate apps for iPhone and Android?",
+        paragraphs: [
+          "Usually not. With React Native, one codebase runs on both iOS and Android, so you pay for one app instead of two. Fully separate native apps only make sense for apps that lean heavily on special phone features, such as advanced camera, audio or 3D work.",
+        ],
+      },
+      {
+        heading: "What does a mobile app cost every year?",
+        bullets: [
+          "Apple Developer Program: $99 a year to publish on the App Store",
+          "Google Play: a one-time $25 registration fee",
+          "Hosting and database for the back end: often $10 to $100 a month for a small business app, more as users grow",
+          "Updates: new iOS and Android versions arrive every year, and apps need testing and small fixes to keep working",
+          "Store commission: Apple and Google take a cut (usually 15% to 30%) of digital goods sold inside the app; physical goods and services such as bookings are usually paid through a normal payment provider instead",
+        ],
+      },
+      {
+        heading: "How can I spend less on the first version?",
+        bullets: [
+          "Start with the one job customers need most, and plan the rest for later phases",
+          "Check whether a mobile-friendly web app or an installable web app (PWA) is enough before paying for the app stores",
+          "Use ready-made services for login, payments, email and maps instead of building them",
+          "Share one back end with your website so bookings, orders and customers stay in sync",
+          "Get a fixed quote per phase so the budget can't drift",
+        ],
+      },
+      {
+        heading: "How long does it take to build an app?",
+        paragraphs: [
+          "A focused first version usually takes a few months from design to the app stores, including Apple and Google's own review. Larger apps are built in phases so you can launch sooner and learn from real users. You'll get a timeline with the quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a simple app cost?",
+        a: "It depends on the screens, features and back end. With Dandilo Digitals, custom development starts from $2,500 and apps usually cost more than a simple web app. You get a fixed quote once the features are agreed.",
+      },
+      {
+        q: "Is it cheaper to build a web app first?",
+        a: "Often, yes. A web app works on every phone and computer without the app stores. Many businesses start there and add a mobile app on the same back end later.",
+      },
+      {
+        q: "What are the app store fees?",
+        a: "Apple charges $99 a year for its Developer Program and Google Play charges a one-time $25 registration fee. Both may take a commission on digital goods sold inside the app.",
+      },
+      {
+        q: "Do I own the app's code?",
+        a: "With Dandilo Digitals, yes. The code, the developer accounts and the hosting are in your name.",
+      },
+      {
+        q: "Does an app need ongoing maintenance?",
+        a: "Yes. Apple and Google release new versions every year, so apps need testing and small updates to keep working and stay in the stores.",
+      },
+      {
+        q: "Can you build the admin dashboard too?",
+        a: "Yes. We build the app, the back end and the admin dashboard your team uses to manage users, bookings or orders.",
+      },
+    ],
+    related: ["/services/mobile-app-development", "/blog/web-app-vs-mobile-app", "/services/web-app-development", "/blog/custom-web-app-cost", "/services/saas-mvp-development", "/pricing"],
+  },
+  {
+    path: "/blog/web-app-vs-mobile-app",
+    kind: "blog",
+    label: "Web App vs Mobile App",
+    title: "Web App vs Mobile App: Which Does Your Business Need?",
+    description:
+      "Web app, mobile app or both? Compare cost, speed to launch, app store fees, updates and features, and see which one suits your business first.",
+    eyebrow: "Guide",
+    h1: "Web App vs Mobile App: Which Should You Build First?",
+    date: "2026-12-22",
+    readMinutes: 6,
+    intro: [
+      "In short: most small businesses and startups should build a web app first. It works on every phone and computer from one link, costs less, launches faster, updates instantly and can be found on Google. Build a mobile app when customers use it often (daily or weekly), when you need push notifications, offline use or phone features like the camera and location, or when customers expect to find you in the app stores. Many businesses do both on one shared back end.",
+    ],
+    sections: [
+      {
+        heading: "What's the difference between a web app and a mobile app?",
+        paragraphs: [
+          "A web app runs in the browser: customers open a link and log in, on any device. A mobile app is downloaded from the App Store or Google Play and installed on the phone. Both can have logins, payments, dashboards and AI features; the difference is how people get to them and what the phone lets them do.",
+        ],
+      },
+      {
+        heading: "When is a web app the better choice?",
+        bullets: [
+          "Customers use it now and then, such as booking, ordering or checking a portal",
+          "Most work happens on a computer, such as dashboards, admin tools and B2B software",
+          "You want people to find it on Google",
+          "You want to launch quickly and test the idea before spending more",
+          "You want to avoid app store fees, reviews and commission",
+        ],
+      },
+      {
+        heading: "When is a mobile app the better choice?",
+        bullets: [
+          "Customers use it often, and an icon on their home screen keeps them coming back",
+          "Push notifications are central, such as reminders, order updates or messages",
+          "It must work offline or with a weak signal, such as field and staff apps",
+          "It needs phone features: camera, GPS, Bluetooth or health data",
+          "Customers expect to find you in the App Store or Google Play",
+        ],
+      },
+      {
+        heading: "What about an installable web app (PWA)?",
+        paragraphs: [
+          "A progressive web app is a web app people can add to their home screen. It can work offline and, on most phones, send notifications, without going through the app stores. It's a good middle step when you want an app-like experience on a web app budget.",
+        ],
+      },
+      {
+        heading: "Can I have both?",
+        paragraphs: [
+          "Yes, and it's common. We build the back end and database once, then a web app and a React Native mobile app use the same data, so customers, bookings and orders stay in sync. Many businesses launch the web app first, then add the mobile app when they know what customers use most.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a web app cheaper than a mobile app?",
+        a: "Usually, yes. One web app works on every device, has no app store fees and updates instantly. A mobile app adds app store setup, reviews and yearly updates for new iOS and Android versions.",
+      },
+      {
+        q: "Can a web app work on phones?",
+        a: "Yes. A well-built web app is responsive, so it works on phones, tablets and computers. As a PWA, it can also be added to the home screen.",
+      },
+      {
+        q: "Can a web app send notifications?",
+        a: "Yes, as an installable web app on most modern phones and browsers, though mobile apps still give more reliable and flexible notifications.",
+      },
+      {
+        q: "Which is better for a startup MVP?",
+        a: "Usually a web app. It's faster and cheaper to launch, so you can test the idea with real customers before adding a mobile app.",
+      },
+      {
+        q: "Will my web app show up on Google?",
+        a: "Its public pages can, such as the home page, features, pricing and help pages. Pages behind a login aren't indexed, which is normal.",
+      },
+      {
+        q: "Do you build both?",
+        a: "Yes. Dandilo Digitals builds web apps with React and Next.js and mobile apps with React Native, on one shared back end.",
+      },
+    ],
+    related: ["/services/web-app-development", "/services/mobile-app-development", "/blog/mobile-app-development-cost", "/services/saas-mvp-development", "/blog/how-long-does-it-take-to-build-a-web-app", "/blog/custom-web-app-cost"],
+  },
+  {
+    path: "/blog/how-to-get-recommended-by-chatgpt",
+    kind: "blog",
+    label: "How to Get Your Business Recommended by ChatGPT",
+    title: "How to Get Your Business Recommended by ChatGPT and AI Search",
+    description:
+      "How AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews choose businesses to mention, and 9 practical steps to make yours easier to recommend.",
+    eyebrow: "Guide",
+    h1: "How to Get Your Business Recommended by ChatGPT and Other AI Assistants",
+    date: "2026-12-22",
+    readMinutes: 8,
+    intro: [
+      "In short: AI assistants recommend businesses they can find and trust on the web. Make sure your website clearly says what you do, who for, where and at what price; answer real customer questions in plain words; keep your name, address and contact details the same everywhere; collect reviews on Google and trusted directories; and let AI crawlers read your site. No one can guarantee an AI will recommend you, but these steps make it much more likely. This work is called GEO (generative engine optimisation) or AEO (answer engine optimisation).",
+    ],
+    sections: [
+      {
+        heading: "How do AI assistants choose which businesses to mention?",
+        paragraphs: [
+          "When someone asks ChatGPT, Gemini, Perplexity, Copilot or Google's AI Overviews for a recommendation, the assistant often searches the web, reads a handful of pages and summarises what they say. It favours businesses that are clearly described, mentioned consistently across several trusted sites, well reviewed and relevant to the question, such as the right service, location and budget. If your website is vague, or the AI can't read it, you're easy to leave out.",
+        ],
+      },
+      {
+        heading: "9 steps to make your business easier to recommend",
+        bullets: [
+          "Say it plainly on your homepage and service pages: what you do, who it's for, where you work and your starting prices",
+          "Start each important page with a short, direct answer, then the detail, so the key facts are easy to quote",
+          "Add FAQs that use your customers' own words, such as 'How much does…' and 'Do you…'",
+          "Keep your business name, address, phone, email and opening hours the same on your website, Google Business Profile, social profiles and directories",
+          "Collect genuine reviews on Google and the directories your customers use, and reply to them",
+          "Get listed and mentioned on trusted sites in your industry and area: associations, directories, local news and partners",
+          "Add structured data (schema) so search engines and AI tools understand your business, services, reviews and FAQs",
+          "Check that your robots.txt doesn't block AI and search crawlers, and consider an llms.txt summary of your business",
+          "Make sure your site is listed in Bing Webmaster Tools as well as Google Search Console, because several AI assistants use Bing's index",
+        ],
+      },
+      {
+        heading: "What doesn't work",
+        bullets: [
+          "Stuffing pages with keywords or the names of AI tools",
+          "Fake reviews or made-up statistics, which can get your listings removed and damage trust",
+          "Hundreds of near-identical pages with only the town name changed",
+          "Paying for a promise of 'guaranteed' AI recommendations: no one controls what AI assistants say",
+        ],
+      },
+      {
+        heading: "How do I check if AI assistants mention my business?",
+        paragraphs: [
+          "Once a month, ask a few assistants the questions your customers ask, such as 'best [service] in [city]' or 'who can build [thing] for a small business', ideally while logged out. Note whether you're named or linked, and which sites the assistant cites. Those cited sites are the places worth being listed on.",
+        ],
+      },
+      {
+        heading: "How long does it take?",
+        paragraphs: [
+          "Website fixes can be read by AI tools within days to weeks, but building reviews, listings and mentions takes months. It's the same steady work that helps you rank on Google, which is why we do SEO, AEO and GEO together.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I pay to be recommended by ChatGPT?",
+        a: "No. You can't buy a place in ChatGPT's normal answers. Anyone promising guaranteed AI recommendations is overselling. You can make your business easier to find, understand and trust.",
+      },
+      {
+        q: "What is GEO?",
+        a: "GEO, or generative engine optimisation, is the work that helps AI assistants like ChatGPT, Gemini and Perplexity find, understand and mention your business. AEO is the closely related work of getting your answers shown in Google's AI Overviews and featured snippets.",
+      },
+      {
+        q: "Does normal SEO still matter?",
+        a: "Yes. AI assistants often search the web before they answer, so pages that rank well and are clearly written are more likely to be read and cited.",
+      },
+      {
+        q: "Do reviews affect AI recommendations?",
+        a: "They often do. Assistants look for signs of trust, and genuine reviews on Google and trusted directories are one of the clearest.",
+      },
+      {
+        q: "What is llms.txt?",
+        a: "It's a short plain-text file at the root of your website that summarises your business and links to your key pages, written for AI tools to read. It's a newer idea, so treat it as a helpful extra rather than a guarantee.",
+      },
+      {
+        q: "Can Dandilo Digitals do this for me?",
+        a: "Yes. Our SEO service covers Google, Google Maps, AEO and GEO, starting with the SEO Setup package from $600 and a fixed quote.",
+      },
+    ],
+    related: ["/services/small-business-seo", "/blog/seo-aeo-geo-for-online-stores", "/services/ecommerce-geo", "/blog/why-is-my-website-not-showing-up-on-google", "/blog/how-to-get-your-business-on-google-maps", "/blog/google-business-profile-vs-website"],
+  },
+  {
+    path: "/blog/ai-website-builder-vs-web-developer",
+    kind: "blog",
+    label: "AI Website Builder vs Web Developer",
+    title: "AI Website Builder vs Web Developer: Which Is Right for You?",
+    description:
+      "Can an AI website builder replace a web developer? What AI builders do well, where they fall short on SEO, leads and custom features, and when to hire a developer.",
+    eyebrow: "Guide",
+    h1: "AI Website Builder vs a Web Developer: Which Should You Use?",
+    date: "2026-12-22",
+    readMinutes: 6,
+    intro: [
+      "In short: an AI website builder is a good choice for a quick, simple site, such as a personal page, an event or testing an idea, when the budget is very small. Hire a web developer when the website must bring in customers: clear sales copy, strong SEO and AI search visibility, fast loading, forms that reach your inbox or CRM, bookings, payments or custom features. Many developers, including us, use AI tools too, but a person still decides what the site must do and checks that it works.",
+    ],
+    sections: [
+      {
+        heading: "What AI website builders do well",
+        bullets: [
+          "A first draft in minutes from a short description of your business",
+          "Low starting cost, usually a monthly subscription",
+          "Quick text and image suggestions when you're stuck",
+          "Easy edits for simple pages without any code",
+        ],
+      },
+      {
+        heading: "Where AI website builders fall short",
+        bullets: [
+          "Generic copy: AI text often sounds like every other business and doesn't say why customers should pick you",
+          "Wrong or invented details if you don't check every line",
+          "SEO and AI search basics left half-done: page titles, structured data, internal links and answer-first content",
+          "Limited control over speed, design and how forms, bookings and payments work",
+          "Lock-in: moving away from the builder can mean starting again",
+          "Custom features such as a customer portal, CRM connection or AI assistant usually aren't possible",
+        ],
+      },
+      {
+        heading: "When should you hire a web developer?",
+        bullets: [
+          "Your website is meant to bring in calls, bookings, quotes or sales",
+          "You want to rank on Google and be mentioned by AI assistants in your market",
+          "You need forms connected to your email, CRM or booking system",
+          "You sell online, take payments or need customer logins",
+          "You need a web app or custom feature, not just pages",
+          "You'd rather spend your time running the business than editing the site",
+        ],
+      },
+      {
+        heading: "How developers use AI today",
+        paragraphs: [
+          "Good developers use AI to work faster: drafting code, testing ideas and checking for mistakes. The value of a developer is the judgment around it: understanding your customers, planning pages that convert, checking every fact, testing on real phones and making sure enquiries actually arrive. That's how we work at Dandilo Digitals.",
+        ],
+      },
+      {
+        heading: "What does it cost?",
+        paragraphs: [
+          "AI builders usually charge a monthly subscription. With Dandilo Digitals, a starter website starts from $300 and a business website from $899, each with a fixed quote, and you own the site.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can AI build my business website?",
+        a: "It can build a simple first draft. For a site that brings in customers, you'll still need someone to write clear copy, check the facts, set up SEO and make sure forms and bookings work.",
+      },
+      {
+        q: "Are AI-built websites bad for SEO?",
+        a: "Not automatically, but they often miss the details that help you rank: specific, useful content, page titles, structured data, internal links and fast loading.",
+      },
+      {
+        q: "Is an AI website builder cheaper?",
+        a: "It's usually cheaper to start. Over a few years, subscriptions, add-ons and lost enquiries can cost more than a well-built site you own.",
+      },
+      {
+        q: "Do web developers use AI?",
+        a: "Many do, including us. AI helps with speed; a developer still plans, checks and tests the work.",
+      },
+      {
+        q: "Can you improve a site I made with an AI builder?",
+        a: "Often, yes. We can review it, fix the copy and SEO, or rebuild it on a platform you own if the builder is holding you back.",
+      },
+      {
+        q: "How much does a website from Dandilo Digitals cost?",
+        a: "A starter website starts from $300 and a business website from $899. You get a fixed quote before any work starts.",
+      },
+    ],
+    related: ["/blog/website-builder-vs-web-designer", "/services/ai-web-development", "/services/small-business-web-design", "/blog/small-business-website-cost", "/blog/how-to-get-recommended-by-chatgpt", "/pricing"],
+  },
+  {
     path: "/blog/ai-chatbot-for-small-business-website",
     kind: "blog",
     label: "AI Chatbot for a Small Business Website",
