@@ -2187,7 +2187,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-iowa", "/web-design-arkansas", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-kansas", "/web-design-iowa", "/web-design-arkansas", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-indiana",
@@ -2829,7 +2829,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-texas", "/web-design-arkansas", "/web-design-louisiana", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-kansas", "/web-design-texas", "/web-design-arkansas", "/web-design-louisiana", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-connecticut",
@@ -3763,5 +3763,119 @@ export const cityPages: ContentPageData[] = [
       },
     ],
     related: ["/web-design-usa", "/web-design-mississippi", "/web-design-louisiana", "/web-design-tennessee", "/web-design-missouri", "/web-design-oklahoma", "/blog/small-business-website-security", "/pricing"],
+  },
+  {
+    path: "/web-design-kansas",
+    kind: "service",
+    label: "Web Design in Kansas",
+    areaServed: ["Kansas"],
+    areaServedType: "State",
+    title: "Web Design for Kansas Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Kansas small businesses in Wichita, Overland Park, Kansas City, Topeka and Olathe, from farms to aviation suppliers. Sites from $300.",
+    eyebrow: "Kansas",
+    h1: "Affordable Web Design for Kansas Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Kansas small businesses from $300, working remotely and scheduling calls to suit Central time. You see and approve a design before we build, and you own the finished site.",
+      "Kansas small businesses include farms, grain and cattle businesses and their suppliers, aviation and manufacturing suppliers, health care practices, trades and home builders, and service firms across the Kansas City area. We design and build websites for businesses across the state, including Wichita, Overland Park, Kansas City, Topeka and Olathe. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Kansas businesses",
+        bullets: [
+          "Farm, grain, livestock and equipment supplier websites with clear service pages and a quote or contact form",
+          "Manufacturer, machine shop and aviation supplier websites with one page for each product line or capability",
+          "Restaurant, caf\u00e9, brewery and local food brand websites with menus, photos and online ordering",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Home builder, roofer, HVAC, electrician and plumber websites with quote forms, service areas and your licence details shown clearly",
+          "Accountant, insurance, real estate and professional services websites that explain what you do and make contact easy",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Farms, agriculture and rural suppliers",
+        paragraphs: [
+          "Agriculture is a major part of life in Kansas, with wheat, corn, soybeans and cattle among the best-known products. Many small businesses sell to farms and ranches, or sell direct to customers, and buyers often check a website, on a phone, before they call.",
+          "We build one page for each product or service, show your service area, hours and seasonal details clearly, and add a simple enquiry or ordering form. If you sell food online, rules on labelling and shipping can apply, so check with the relevant state or federal office.",
+        ],
+      },
+      {
+        heading: "Aviation, manufacturing and industrial suppliers",
+        paragraphs: [
+          "Wichita is well known for aviation and manufacturing, and many small machine shops, parts makers and engineering firms work in that supply chain. Buyers and procurement teams often look a supplier up online before asking for a quote.",
+          "We build clear, professional websites that explain what you make or do, the materials and processes you work with, and how to request a quote, with a contact form that goes straight to you. We don't make promises about winning any particular buyer's business.",
+        ],
+      },
+      {
+        heading: "Wichita, Overland Park, Kansas City, Topeka and Olathe",
+        paragraphs: [
+          "These are some of the state's best-known cities. Overland Park, Olathe and Kansas City, Kansas are part of the wider Kansas City area, which also crosses the state line into Missouri, so many businesses serve customers on both sides.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Kansas has a data breach notification law, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Kansas",
+        paragraphs: [
+          "Kansas businesses may need to collect sales tax, and state and local rules can both matter. If you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licences on your website",
+        paragraphs: [
+          "Most of Kansas is on Central time, with a few western counties on Mountain time. We make your time zone clear on bookings and opening hours, including for customers who book from another state or country.",
+          "Some trades and professions in Kansas need a state or local licence or registration, and requirements depend on your trade and the size of the job. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Kansas?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Wichita?",
+        a: "No. We're a remote team and work with Kansas businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a website for a farm or agricultural supplier?",
+        a: "Yes. We build clear product or service pages, show your service area and seasonal details, and add an enquiry or ordering form that goes straight to you.",
+      },
+      {
+        q: "Can you build a website for a machine shop or manufacturer?",
+        a: "Yes. We build a page for each capability or product line, explain your materials and processes, and add a quote request form that goes straight to you.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-missouri", "/web-design-oklahoma", "/blog/small-business-website-security", "/pricing"],
   },
 ];

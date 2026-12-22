@@ -402,8 +402,16 @@ export const servicePages: ContentPageData[] = [
         q: "Are domain and email included in the price?",
         a: "Our prices cover design and building the website. A domain name usually costs about $10 to $20 a year and is registered in your name, and a business email address is usually a few dollars a month per person through Google Workspace or Microsoft 365. We tell you exactly what you'll pay, and to whom, in your written quote.",
       },
+      {
+        q: "How do I hire a web designer for my small business?",
+        a: "Look at their past work, ask for a fixed written quote that says what is and isn't included, and check that you will own your domain and website. Ask who does the work and how long it takes. We work remotely with small businesses in the US, UK and Canada, and you approve a design before we build. Our guide to hiring a web designer remotely has a full checklist.",
+      },
+      {
+        q: "Is it worth paying someone to build my website?",
+        a: "Often yes, if the site is how customers find and trust you, because a designer saves you time and avoids common mistakes with speed, mobile layout and search. A DIY builder can be enough for a very simple site. Our guide on whether you need a website helps you decide, and our Starter Website from $300 is a low-cost way to have it done properly.",
+      },
     ],
-    related: ["/services/website-redesign", "/services/small-business-seo", "/blog/what-to-prepare-before-building-a-website", "/blog/small-business-website-examples", "/blog/website-builder-vs-web-designer", "/blog/small-business-website-cost"],
+    related: ["/services/website-redesign", "/blog/how-to-hire-a-web-designer-remotely", "/blog/do-i-need-a-website-for-my-business", "/services/small-business-seo", "/blog/what-to-prepare-before-building-a-website", "/blog/small-business-website-examples", "/blog/website-builder-vs-web-designer", "/blog/small-business-website-cost"],
   },
   {
     path: "/services/wordpress-web-design",
