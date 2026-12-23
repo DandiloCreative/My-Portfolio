@@ -109,36 +109,36 @@ export const Services = memo(function Services({ isPage = false }: { isPage?: bo
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-20px" }}
           transition={{ duration: 0.7 }}
-          className="mt-16 will-change-transform"
+          className="mt-10 max-w-4xl mx-auto will-change-transform"
         >
-          <Card className="grid md:grid-cols-2 items-center gap-0 bg-white/5 border-white/10 rounded-[2rem] overflow-hidden backdrop-blur-xl">
+          <Card className="grid md:grid-cols-[2fr_3fr] items-center gap-0 bg-white/5 border-white/10 rounded-3xl overflow-hidden backdrop-blur-xl">
             <img
               src="/work/app-design-car-rental.webp"
               srcSet="/work/app-design-car-rental-600.webp 600w, /work/app-design-car-rental.webp 1000w"
-              sizes="(min-width: 768px) 50vw, 100vw"
+              sizes="(min-width: 768px) 360px, 100vw"
               alt="Luxury car rental mobile app design by Dandilo Digitals: welcome screen and nearby cars with daily prices"
               width={1000}
               height={1250}
               loading="lazy"
               decoding="async"
-              className="w-full h-auto"
+              className="w-full h-56 sm:h-64 md:h-80 object-cover object-[center_30%]"
             />
-            <div className="p-8 md:p-12">
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-cyan-400 font-semibold tracking-wider uppercase text-sm mb-4 block">Mobile & Web Apps</span>
-              <h3 className="text-3xl md:text-4xl font-bold text-white tracking-tight mb-5">Apps designed first, then built full stack</h3>
-              <p className="text-zinc-200 font-light leading-relaxed text-lg mb-6">
+            <div className="p-6 md:p-8">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-cyan-400 font-semibold tracking-wider uppercase text-xs mb-2 block">Mobile & Web Apps</span>
+              <h3 className="text-2xl md:text-3xl font-bold text-white tracking-tight mb-3">Apps designed first, then built full stack</h3>
+              <p className="text-zinc-200 font-light leading-relaxed text-base mb-5">
                 Like this luxury car rental app: we design every screen for you to approve, then build the iOS and Android app, the back end and the admin dashboard, with AI features where they save time.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="flex flex-col sm:flex-row gap-3">
                 <Link
                   to="/services/mobile-app-development"
-                  className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white rounded-full px-7 py-3.5 font-bold uppercase tracking-wide text-sm shadow-[0_0_20px_rgba(124,58,237,0.4)]"
+                  className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white rounded-full px-5 py-2.5 font-bold uppercase tracking-wide text-xs shadow-[0_0_20px_rgba(124,58,237,0.4)]"
                 >
                   Mobile app development <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
                   to="/services/web-app-development"
-                  className="inline-flex items-center justify-center rounded-full px-7 py-3.5 font-bold uppercase tracking-wide text-sm bg-white/10 hover:bg-white/20 border border-white/20 text-white"
+                  className="inline-flex items-center justify-center rounded-full px-5 py-2.5 font-bold uppercase tracking-wide text-xs bg-white/10 hover:bg-white/20 border border-white/20 text-white"
                 >
                   Web app development
                 </Link>
