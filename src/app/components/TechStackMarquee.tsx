@@ -27,8 +27,8 @@ const STACK = [
   "WordPress",
 ];
 
-// Code-editor colours: blue, red, green
-const COLORS = ["text-sky-400", "text-rose-400", "text-emerald-400"];
+// Code colours: brand purple, turquoise, blue, red, green
+const COLORS = ["text-violet-400", "text-teal-300", "text-sky-400", "text-rose-400", "text-emerald-400"];
 
 function Row({ hidden = false }: { hidden?: boolean }) {
   return (
@@ -52,7 +52,7 @@ export function TechStackMarquee() {
       className="relative overflow-hidden py-2 md:py-2.5 border-y border-white/10 bg-white/[0.04] backdrop-blur-md shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]"
     >
       {/* Soft blue, red and green tint across the glass */}
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-sky-500/10 via-rose-500/10 to-emerald-500/10" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-violet-500/10 via-sky-500/10 to-teal-400/10" />
       {/* Fade the edges so names slide in and out softly */}
       <div className="tech-marquee-mask relative overflow-hidden">
         <div className="tech-marquee flex w-max">
