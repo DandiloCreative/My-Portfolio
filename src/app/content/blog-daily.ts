@@ -4,6 +4,90 @@ import type { ContentPageData } from "./types";
 
 export const dailyPosts: ContentPageData[] = [
   {
+    path: "/blog/shopify-store-not-getting-sales",
+    kind: "blog",
+    label: "Why Is My Shopify Store Not Getting Sales?",
+    title: "Why Is My Shopify Store Not Getting Sales? 12 Fixes That Work",
+    description:
+      "Getting visitors but no sales, or no visitors at all? The common reasons Shopify and WooCommerce stores don't sell, and 12 practical fixes to try first.",
+    eyebrow: "Guide",
+    h1: "Why Is My Shopify Store Not Getting Sales? 12 Fixes to Try",
+    date: "2026-12-23",
+    readMinutes: 8,
+    intro: [
+      "In short: a store that isn't selling usually has one of two problems. Either not enough of the right people are visiting (a traffic problem), or visitors arrive but don't trust the store, can't find what they want or give up at checkout (a conversion problem). Check your Shopify analytics first to see which one you have, then fix the biggest leak: clear product pages, real photos, shipping costs shown early, trust signals, a fast mobile store and a simple checkout. These fixes apply to WooCommerce stores too.",
+    ],
+    sections: [
+      {
+        heading: "First: is it a traffic problem or a conversion problem?",
+        paragraphs: [
+          "Open Analytics in your Shopify admin and look at sessions, the conversion rate and the steps people reach (added to cart, reached checkout, purchased). Very few sessions means people aren't finding the store. Plenty of sessions but few add-to-carts means the product pages aren't convincing. Lots of add-to-carts but few purchases means the problem is in the cart or checkout, often shipping costs or delivery times.",
+        ],
+      },
+      {
+        heading: "If people visit but don't buy",
+        bullets: [
+          "1. Unclear product pages: say what it is, who it's for, the size, materials and what's in the box in the first lines",
+          "2. Weak photos: show the product from several angles, in use and to scale, with fast-loading images",
+          "3. Surprise costs: show shipping costs and delivery times on the product page, not only at checkout",
+          "4. No trust signals: add genuine reviews, a clear returns policy, contact details and an About page with real people",
+          "5. A slow or awkward mobile store: most shoppers are on phones, so test buying something on your own phone",
+          "6. Too many apps: pop-ups, sliders and extra scripts slow the store and distract buyers; remove what you don't need",
+          "7. A complicated checkout: turn on express checkout options such as Shop Pay, Apple Pay and Google Pay where they suit your market",
+          "8. No reason to buy now: give a clear offer, bundle or guarantee, without fake countdown timers",
+        ],
+      },
+      {
+        heading: "If not enough people visit",
+        bullets: [
+          "9. Product and category pages aren't built for search: use the words customers actually type in titles, headings and descriptions",
+          "10. No product structured data: add schema so Google can show prices, stock and reviews in results",
+          "11. Not visible in AI answers: clear product facts, FAQs and consistent brand details help ChatGPT, Gemini and Google AI Overviews mention you",
+          "12. Ads sending the wrong people: match each ad to the product page it promises, and check the cost per sale, not only clicks",
+        ],
+      },
+      {
+        heading: "What should I fix first?",
+        paragraphs: [
+          "Fix the biggest leak first. If people leave the product page, work on photos, descriptions and trust. If they leave at checkout, look at shipping costs, delivery times and payment options. If hardly anyone visits, start with ecommerce SEO for your best-selling categories and make sure the store is listed in Google Merchant Center so products can appear in Google's shopping results.",
+        ],
+      },
+      {
+        heading: "When to get help",
+        paragraphs: [
+          "If you've tried the basics and sales are still flat, an outside review often spots issues you no longer notice. Dandilo Digitals reviews stores and fixes design, speed, product pages and checkout, and our ecommerce SEO, AEO and GEO services help the right people find your products. No one can promise a number of sales, but you'll get a clear list of what's holding the store back and a fixed quote to fix it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why do people add to cart but not buy?",
+        a: "The most common reasons are unexpected shipping costs, slow delivery, having to create an account, few payment options and doubts about returns. Show costs early and keep checkout short.",
+      },
+      {
+        q: "How long before a new Shopify store gets sales?",
+        a: "It varies with the product, price and traffic. A new store with no audience usually needs search, social or ads traffic before sales come, and SEO takes months to build.",
+      },
+      {
+        q: "Do I need more Shopify apps to sell more?",
+        a: "Usually not. Too many apps slow the store down. Keep the few that clearly help, such as reviews and email, and remove the rest.",
+      },
+      {
+        q: "Does SEO work for Shopify stores?",
+        a: "Yes. Well-written category and product pages, clean URLs, structured data and fast loading help products show up on Google. It works over months, not days.",
+      },
+      {
+        q: "Can AI assistants recommend my products?",
+        a: "They can, when your product facts, prices, reviews and brand details are clear and consistent across the web. No one can guarantee it, but GEO makes it more likely.",
+      },
+      {
+        q: "Can you review my store?",
+        a: "Yes. Dandilo Digitals reviews Shopify and WooCommerce stores and sends a fixed quote for the fixes. Our Online Store package starts from $1,250 for new builds and SEO Setup from $600.",
+      },
+    ],
+    related: ["/services/ecommerce-seo", "/services/ecommerce-geo", "/services/shopify-website-design", "/blog/seo-aeo-geo-for-online-stores", "/services/ecommerce-web-design", "/blog/is-shopify-worth-it"],
+  },
+  {
     path: "/blog/mobile-app-development-cost",
     kind: "blog",
     label: "How Much Does a Mobile App Cost?",
@@ -530,7 +614,7 @@ export const dailyPosts: ContentPageData[] = [
         a: "With Dandilo Digitals, it starts with our SEO Setup from $600. Larger catalogues and ongoing monthly work are quoted after a free audit.",
       },
     ],
-    related: ["/services/ecommerce-seo", "/services/ecommerce-aeo", "/services/ecommerce-geo", "/services/ecommerce-web-design", "/blog/shopify-vs-woocommerce", "/pricing"],
+    related: ["/blog/shopify-store-not-getting-sales", "/services/ecommerce-seo", "/services/ecommerce-aeo", "/services/ecommerce-geo", "/services/ecommerce-web-design", "/blog/shopify-vs-woocommerce", "/pricing"],
   },
   {
     path: "/blog/website-accessibility-for-small-business",

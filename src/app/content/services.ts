@@ -561,7 +561,7 @@ export const servicePages: ContentPageData[] = [
         a: "Product names, descriptions, prices and photos, your logo and brand colours, and your shipping and returns policies. If some of it isn't ready, tell us and we'll work out what to do first. You don't need a Shopify account before we start; we can help you set one up in your name.",
       },
     ],
-    related: ["/blog/shopify-website-cost", "/services/ecommerce-web-design", "/blog/shopify-vs-woocommerce", "/blog/is-shopify-worth-it", "/portfolio"],
+    related: ["/blog/shopify-store-not-getting-sales", "/blog/shopify-website-cost", "/services/ecommerce-web-design", "/blog/shopify-vs-woocommerce", "/blog/is-shopify-worth-it", "/portfolio"],
   },
   {
     path: "/services/ecommerce-web-design",
@@ -782,7 +782,7 @@ export const servicePages: ContentPageData[] = [
         a: "No. No honest agency can, because Google decides. We tell you what we'll do, show you the results in Search Console and focus on the searches that bring sales.",
       },
     ],
-    related: ["/services/small-business-seo", "/services/ecommerce-aeo", "/services/ecommerce-geo", "/blog/seo-aeo-geo-for-online-stores", "/services/ecommerce-web-design", "/services/shopify-website-design", "/pricing"],
+    related: ["/blog/shopify-store-not-getting-sales", "/services/small-business-seo", "/services/ecommerce-aeo", "/services/ecommerce-geo", "/blog/seo-aeo-geo-for-online-stores", "/services/ecommerce-web-design", "/services/shopify-website-design", "/pricing"],
   },
   {
     path: "/services/ecommerce-aeo",
