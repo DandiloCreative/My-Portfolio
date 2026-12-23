@@ -10,6 +10,7 @@ import { initMetricool, trackMetricoolPageView } from "./lib/metricool";
 import { captureAttribution } from "./lib/attribution";
 import { trackCrmPageView } from "./lib/crmTraffic";
 import { Hero } from "./components/Hero";
+import { TechStackMarquee } from "./components/TechStackMarquee";
 
 // Lazy-load below-fold sections for faster initial paint
 const StatsCounter = lazy(() => import("./components/StatsCounter").then(m => ({ default: m.StatsCounter })));
@@ -292,7 +293,7 @@ function PageContent() {
       <Header />
       <ScrollToTop />
       <main className="w-full relative">
-        {pathname === "/" && <Hero />}
+        {pathname === "/" && <><Hero /><TechStackMarquee /></>}
         <Suspense fallback={<div className="min-h-screen" />}>
           <PageSections pathname={pathname} />
         </Suspense>

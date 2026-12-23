@@ -174,6 +174,30 @@ body {
     .hero-pop, .hero-float, .hero-rise { animation: none !important; }
 }
 
+/* Tech stack strip under the homepage hero */
+@keyframes tech-marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+.tech-marquee {
+    animation: tech-marquee 45s linear infinite;
+}
+.tech-marquee:hover {
+    animation-play-state: paused;
+}
+/* Keep it scrolling on phones (overrides the mobile "reduce motion" rule at the top) */
+@media (max-width: 768px) {
+    .tech-marquee {
+        animation-duration: 35s !important;
+        animation-iteration-count: infinite !important;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .tech-marquee { animation: none !important; flex-wrap: wrap; width: auto; justify-content: center; }
+    .tech-marquee .tech-marquee-row { flex-wrap: wrap; justify-content: center; row-gap: 0.75rem; padding: 0 1rem; }
+    .tech-marquee .tech-marquee-row[aria-hidden="true"] { display: none; }
+}
+
 /* Optimize images loading */
 img {
     loading: lazy;
