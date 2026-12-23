@@ -182,6 +182,10 @@ body {
 .tech-marquee {
     animation: tech-marquee 45s linear infinite;
 }
+.tech-marquee-mask {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
 .tech-marquee:hover {
     animation-play-state: paused;
 }
