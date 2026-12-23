@@ -4,12 +4,16 @@
   "date": "2026-12-16"
  },
  "/blog": {
-  "hash": "284f3503bb3cdd87",
-  "date": "2026-12-10"
+  "hash": "cc041a24f1372b30",
+  "date": "2026-12-23"
  },
  "/blog/ai-chatbot-for-small-business-website": {
   "hash": "f73bad51c59f4571",
   "date": "2026-12-10"
+ },
+ "/blog/ai-website-builder-vs-web-developer": {
+  "hash": "63eeb31e7e224499",
+  "date": "2026-12-22"
  },
  "/blog/auto-repair-shop-website-must-haves": {
   "hash": "6cf1401ff73777b1",
@@ -91,6 +95,10 @@
   "hash": "6b939eddc8625979",
   "date": "2026-12-09"
  },
+ "/blog/how-to-get-recommended-by-chatgpt": {
+  "hash": "2dfd24ac88ed9b06",
+  "date": "2026-12-22"
+ },
  "/blog/how-to-get-your-business-on-google-maps": {
   "hash": "153b7d2a00399aa2",
   "date": "2026-12-15"
@@ -106,6 +114,10 @@
  "/blog/law-firm-website-must-haves": {
   "hash": "059c6a049c2f3f2a",
   "date": "2026-12-09"
+ },
+ "/blog/mobile-app-development-cost": {
+  "hash": "76ebf09daf314a60",
+  "date": "2026-12-22"
  },
  "/blog/online-booking-for-small-business-website": {
   "hash": "4756ba2014228f72",
@@ -158,6 +170,10 @@
  "/blog/uk-small-business-website-checklist": {
   "hash": "f3771c1551e4df64",
   "date": "2026-12-09"
+ },
+ "/blog/web-app-vs-mobile-app": {
+  "hash": "668dfb2adbf826ae",
+  "date": "2026-12-22"
  },
  "/blog/web-designer-vs-web-developer": {
   "hash": "3001878bd438ba1d",
@@ -264,8 +280,8 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "ce32cca5428ac9f3",
-  "date": "2026-12-22"
+  "hash": "121b69c26a97869d",
+  "date": "2026-12-23"
  },
  "/portfolio": {
   "hash": "c57c504e45bc7b13",
@@ -284,16 +300,20 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "68cc80f2a3712d75",
-  "date": "2026-12-22"
+  "hash": "45c6dab67516d6bd",
+  "date": "2026-12-23"
  },
  "/services/ai-automation": {
-  "hash": "52730579220cbb4b",
-  "date": "2026-12-10"
+  "hash": "9c510c7da891501a",
+  "date": "2026-12-23"
  },
  "/services/ai-web-development": {
-  "hash": "787da39c9ab71e7c",
-  "date": "2026-12-10"
+  "hash": "495911e7c8b9e021",
+  "date": "2026-12-23"
+ },
+ "/services/api-integration": {
+  "hash": "acba19e0abdaba21",
+  "date": "2026-12-23"
  },
  "/services/backend-development": {
   "hash": "8aca962795d1e372",
@@ -364,8 +384,8 @@
   "date": "2026-12-09"
  },
  "/services/mobile-app-development": {
-  "hash": "bc5d46b1c99bedfa",
-  "date": "2026-12-09"
+  "hash": "1646152065cadabe",
+  "date": "2026-12-23"
  },
  "/services/nestjs-development": {
   "hash": "2fac1deef3a806dd",
@@ -380,16 +400,16 @@
   "date": "2026-12-09"
  },
  "/services/saas-mvp-development": {
-  "hash": "b68bd6d41a540079",
-  "date": "2026-12-16"
+  "hash": "23474740b0955331",
+  "date": "2026-12-23"
  },
  "/services/shopify-website-design": {
   "hash": "e85c56eabcfce16f",
   "date": "2026-12-13"
  },
  "/services/small-business-seo": {
-  "hash": "38d31b2de0597d57",
-  "date": "2026-12-14"
+  "hash": "cb0c7dc3a4e87578",
+  "date": "2026-12-23"
  },
  "/services/small-business-web-design": {
   "hash": "f4976e6ed2140225",
@@ -408,8 +428,8 @@
   "date": "2026-12-09"
  },
  "/services/web-app-development": {
-  "hash": "016b9d9f1c12620c",
-  "date": "2026-12-16"
+  "hash": "2969f46894feace6",
+  "date": "2026-12-23"
  },
  "/services/website-maintenance": {
   "hash": "d430c7f54b661357",
@@ -484,12 +504,12 @@
   "date": "2026-12-17"
  },
  "/web-design-iowa": {
-  "hash": "32d6e3b0b98ffeb4",
-  "date": "2026-12-19"
+  "hash": "5601c314cbd7359a",
+  "date": "2026-12-23"
  },
  "/web-design-kansas": {
-  "hash": "cc84b9bf402187a7",
-  "date": "2026-12-22"
+  "hash": "bb7f53c6dbc39516",
+  "date": "2026-12-23"
  },
  "/web-design-kentucky": {
   "hash": "a73af59e3dcd494d",
@@ -524,8 +544,12 @@
   "date": "2026-12-21"
  },
  "/web-design-missouri": {
-  "hash": "d723561c0a8ca653",
-  "date": "2026-12-22"
+  "hash": "431384313a2f66ab",
+  "date": "2026-12-23"
+ },
+ "/web-design-nebraska": {
+  "hash": "00d8b51d8eed413d",
+  "date": "2026-12-23"
  },
  "/web-design-nevada": {
   "hash": "a4ef21785d90e1d3",
@@ -584,8 +608,8 @@
   "date": "2026-12-09"
  },
  "/web-design-usa": {
-  "hash": "a271863a129cf001",
-  "date": "2026-12-22"
+  "hash": "ca4921a1fbf0ce33",
+  "date": "2026-12-23"
  },
  "/web-design-utah": {
   "hash": "d10f87bccb8f2921",

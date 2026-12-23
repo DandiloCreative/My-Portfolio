@@ -2187,7 +2187,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-kansas", "/web-design-iowa", "/web-design-arkansas", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-kansas", "/web-design-nebraska", "/web-design-iowa", "/web-design-arkansas", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-indiana",
@@ -3520,7 +3520,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-minnesota", "/web-design-missouri", "/web-design-wisconsin", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-minnesota", "/web-design-missouri", "/web-design-nebraska", "/web-design-wisconsin", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-mississippi",
@@ -3876,6 +3876,120 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-missouri", "/web-design-oklahoma", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-nebraska", "/web-design-missouri", "/web-design-oklahoma", "/blog/small-business-website-security", "/pricing"],
+  },
+  {
+    path: "/web-design-nebraska",
+    kind: "service",
+    label: "Web Design in Nebraska",
+    areaServed: ["Nebraska"],
+    areaServedType: "State",
+    title: "Web Design for Nebraska Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Nebraska small businesses in Omaha, Lincoln, Bellevue, Grand Island and Kearney, from farms to insurance firms. Sites from $300.",
+    eyebrow: "Nebraska",
+    h1: "Affordable Web Design for Nebraska Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Nebraska small businesses from $300, working remotely and scheduling calls to suit Central time. You see and approve a design before we build, and you own the finished site.",
+      "Nebraska small businesses include farms, ranches and agribusiness suppliers, food producers and processors, insurance and finance firms, health care practices, trades and home builders, and tourism and event businesses. We design and build websites for businesses across the state, including Omaha, Lincoln, Bellevue, Grand Island and Kearney. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Nebraska businesses",
+        bullets: [
+          "Farm, ranch, grain and equipment supplier websites with clear service pages and a quote or contact form",
+          "Food producer, butcher and local food brand websites with product pages and online ordering",
+          "Insurance, accountant, financial and professional services websites that explain what you do and make contact easy",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Home builder, roofer, HVAC, electrician and plumber websites with quote forms, service areas and your licence details shown clearly",
+          "Restaurant, caf\u00e9, brewery and event venue websites with menus, photos and booking",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Farms, ranches and agribusiness",
+        paragraphs: [
+          "Agriculture is a major part of Nebraska life, with cattle, corn and soybeans among the best-known products. Many small businesses sell to farms and ranches, supply them with equipment or services, or sell food direct to customers, and buyers often check a website, on a phone, before they call.",
+          "We build one page for each product or service, show your service area, hours and seasonal details clearly, and add a simple enquiry or ordering form. If you sell food online, rules on labelling and shipping can apply, so check with the relevant state or federal office.",
+        ],
+      },
+      {
+        heading: "Insurance, finance and professional services",
+        paragraphs: [
+          "Omaha is known as a centre for insurance and finance, and many small firms, independent agents, advisers and accountants serve customers in the city and well beyond it. Customers usually want to see who you are, what you cover and how to reach you before they get in touch.",
+          "We build clear, professional websites with a page for each service, plain-English explanations and a contact form that goes straight to you. Regulated professions often have rules about what a website can say, so check with your licensing body or compliance adviser before publishing claims.",
+        ],
+      },
+      {
+        heading: "Omaha, Lincoln, Bellevue, Grand Island and Kearney",
+        paragraphs: [
+          "These are some of the state's best-known cities. Omaha and Lincoln are the two largest, and Bellevue is part of the wider Omaha area, which also reaches across the river into Iowa, so some businesses serve customers on both sides.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Nebraska has a data breach notification law, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Nebraska",
+        paragraphs: [
+          "Nebraska businesses may need to collect sales tax, and state and local rules can both matter. If you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licences on your website",
+        paragraphs: [
+          "Most of Nebraska is on Central time, with part of the west on Mountain time. We make your time zone clear on bookings and opening hours, including for customers who book from another state or country.",
+          "Some trades and professions in Nebraska need a state or local licence or registration, and requirements depend on your trade and the size of the job. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Nebraska?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Omaha?",
+        a: "No. We're a remote team and work with Nebraska businesses online, with calls scheduled to suit Central time.",
+      },
+      {
+        q: "Can you build a website for a farm or agricultural supplier?",
+        a: "Yes. We build clear product or service pages, show your service area and seasonal details, and add an enquiry or ordering form that goes straight to you.",
+      },
+      {
+        q: "Can you build a website for an insurance agency or accountant?",
+        a: "Yes. We build a page for each service, explain things in plain English and add a contact form that goes straight to you. Check any claims with your licensing body or compliance adviser before they go live.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-kansas", "/web-design-iowa", "/web-design-missouri", "/blog/small-business-website-security", "/pricing"],
   },
 ];
