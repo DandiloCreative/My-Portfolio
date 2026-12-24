@@ -1,11 +1,11 @@
 {
  "/": {
-  "hash": "95fabbdbae0084f6",
-  "date": "2026-12-16"
+  "hash": "9e914b01ed6a26ce",
+  "date": "2026-12-24"
  },
  "/blog": {
-  "hash": "cc041a24f1372b30",
-  "date": "2026-12-23"
+  "hash": "3f069f94286c630e",
+  "date": "2026-12-24"
  },
  "/blog/ai-chatbot-for-small-business-website": {
   "hash": "f73bad51c59f4571",
@@ -136,8 +136,12 @@
   "date": "2026-12-09"
  },
  "/blog/seo-aeo-geo-for-online-stores": {
-  "hash": "59bba8553aab11b7",
-  "date": "2026-12-09"
+  "hash": "45038ebd659d72bd",
+  "date": "2026-12-24"
+ },
+ "/blog/shopify-store-not-getting-sales": {
+  "hash": "648a32e642cdd66e",
+  "date": "2026-12-23"
  },
  "/blog/shopify-vs-woocommerce": {
   "hash": "f29c3d9d4fd5d7d1",
@@ -280,8 +284,8 @@
   "date": "2026-12-09"
  },
  "/platforms": {
-  "hash": "121b69c26a97869d",
-  "date": "2026-12-23"
+  "hash": "1ec1f9f34783089c",
+  "date": "2026-12-24"
  },
  "/portfolio": {
   "hash": "c57c504e45bc7b13",
@@ -300,8 +304,8 @@
   "date": "2026-12-09"
  },
  "/services": {
-  "hash": "45c6dab67516d6bd",
-  "date": "2026-12-23"
+  "hash": "8a9889e7721e1be4",
+  "date": "2026-12-24"
  },
  "/services/ai-automation": {
   "hash": "9c510c7da891501a",
@@ -348,8 +352,8 @@
   "date": "2026-12-09"
  },
  "/services/ecommerce-seo": {
-  "hash": "4bc5416443abc58c",
-  "date": "2026-12-14"
+  "hash": "4e3dbc9d32dd5150",
+  "date": "2026-12-24"
  },
  "/services/ecommerce-web-design": {
   "hash": "2aa82c2a83570d64",
@@ -404,8 +408,8 @@
   "date": "2026-12-23"
  },
  "/services/shopify-website-design": {
-  "hash": "e85c56eabcfce16f",
-  "date": "2026-12-13"
+  "hash": "80276e905a5f155b",
+  "date": "2026-12-24"
  },
  "/services/small-business-seo": {
   "hash": "cb0c7dc3a4e87578",
@@ -456,8 +460,8 @@
   "date": "2026-12-20"
  },
  "/web-design-arizona": {
-  "hash": "06ecb46cbfc85bb1",
-  "date": "2026-12-09"
+  "hash": "d67250973102e16c",
+  "date": "2026-12-24"
  },
  "/web-design-arkansas": {
   "hash": "5be6898fba9d7f5e",
@@ -476,8 +480,8 @@
   "date": "2026-12-09"
  },
  "/web-design-colorado": {
-  "hash": "6677fd8d4dfabd15",
-  "date": "2026-12-09"
+  "hash": "a3fb2c971efd0eae",
+  "date": "2026-12-24"
  },
  "/web-design-connecticut": {
   "hash": "4f51b02f2c24d4e1",
@@ -559,6 +563,10 @@
   "hash": "459d8d79b5b25bc4",
   "date": "2026-12-09"
  },
+ "/web-design-new-mexico": {
+  "hash": "aa6cd8e20c9015e0",
+  "date": "2026-12-24"
+ },
  "/web-design-new-york": {
   "hash": "7a64cadde4b4c89a",
   "date": "2026-12-09"
@@ -572,8 +580,8 @@
   "date": "2026-12-17"
  },
  "/web-design-oklahoma": {
-  "hash": "1607d095856c9d34",
-  "date": "2026-12-22"
+  "hash": "542e75f6f6f6dabf",
+  "date": "2026-12-24"
  },
  "/web-design-oregon": {
   "hash": "aade12122e6d6b61",
@@ -596,8 +604,8 @@
   "date": "2026-12-21"
  },
  "/web-design-texas": {
-  "hash": "730c2dd912319b0f",
-  "date": "2026-12-09"
+  "hash": "305daaf97fa59fe9",
+  "date": "2026-12-24"
  },
  "/web-design-toronto": {
   "hash": "0c31a3050e2aaf3b",
@@ -608,8 +616,8 @@
   "date": "2026-12-09"
  },
  "/web-design-usa": {
-  "hash": "ca4921a1fbf0ce33",
-  "date": "2026-12-23"
+  "hash": "2efe3857bb76bd62",
+  "date": "2026-12-24"
  },
  "/web-design-utah": {
   "hash": "d10f87bccb8f2921",

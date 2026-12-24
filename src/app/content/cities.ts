@@ -240,7 +240,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/industries/contractor-web-design", "/services/landing-page-design", "/pricing"],
+    related: ["/web-design-usa", "/web-design-new-mexico", "/industries/contractor-web-design", "/services/landing-page-design", "/pricing"],
   },
   {
     path: "/web-design-toronto",
@@ -780,7 +780,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/services/landing-page-design", "/industries/restaurant-web-design", "/pricing"],
+    related: ["/web-design-usa", "/web-design-new-mexico", "/services/landing-page-design", "/industries/restaurant-web-design", "/pricing"],
   },
   {
     path: "/web-design-new-jersey",
@@ -1282,7 +1282,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/industries/contractor-web-design", "/services/small-business-web-design", "/pricing"],
+    related: ["/web-design-usa", "/web-design-new-mexico", "/industries/contractor-web-design", "/services/small-business-web-design", "/pricing"],
   },
   {
     path: "/web-design-washington",
@@ -2829,7 +2829,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-kansas", "/web-design-texas", "/web-design-arkansas", "/web-design-louisiana", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-new-mexico", "/web-design-kansas", "/web-design-texas", "/web-design-arkansas", "/web-design-louisiana", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-connecticut",
@@ -3991,5 +3991,119 @@ export const cityPages: ContentPageData[] = [
       },
     ],
     related: ["/web-design-usa", "/web-design-kansas", "/web-design-iowa", "/web-design-missouri", "/blog/small-business-website-security", "/pricing"],
+  },
+  {
+    path: "/web-design-new-mexico",
+    kind: "service",
+    label: "Web Design in New Mexico",
+    areaServed: ["New Mexico"],
+    areaServedType: "State",
+    title: "Web Design for New Mexico Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for New Mexico small businesses in Albuquerque, Santa Fe, Las Cruces, Rio Rancho and Roswell, from galleries to tour firms. Sites from $300.",
+    eyebrow: "New Mexico",
+    h1: "Affordable Web Design for New Mexico Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for New Mexico small businesses from $300, working remotely and scheduling calls to suit Mountain time. You see and approve a design before we build, and you own the finished site.",
+      "New Mexico small businesses include galleries, artists and craft makers, tourism, tour and outdoor businesses, restaurants and food producers, farms and ranches, trades and home builders, health care practices, and suppliers to the state's science and technology employers. We design and build websites for businesses across the state, including Albuquerque, Santa Fe, Las Cruces, Rio Rancho and Roswell. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for New Mexico businesses",
+        bullets: [
+          "Gallery, artist, jeweller and craft maker websites with product pages, photos and online ordering",
+          "Tour, outdoor activity, guest house and short-term rental websites with clear booking and seasonal details",
+          "Restaurant, caf\u00e9, brewery and food brand websites with menus, photos and ordering",
+          "Farm, ranch and local food producer websites with product pages and an enquiry or ordering form",
+          "Home builder, roofer, HVAC, electrician and plumber websites with quote forms, service areas and your licence details shown clearly",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Arts, crafts and galleries",
+        paragraphs: [
+          "Santa Fe and other parts of the state are well known for art, jewellery and crafts, and many makers and galleries sell to visitors and to buyers far away. A good website lets people see your work properly, learn who made it and buy or enquire without a phone call.",
+          "We build clear gallery and shop pages with large photos, a short story for each maker or collection, and simple ordering or enquiry forms. If you ship fragile or high-value items, we help you state delivery and returns clearly.",
+        ],
+      },
+      {
+        heading: "Tourism, tours and outdoor businesses",
+        paragraphs: [
+          "Visitors come to New Mexico for its landscapes, history, food and events, and many of them search on a phone while planning. Tour firms, guest houses, guides and event businesses need clear prices, availability and directions, and an easy way to book.",
+          "We build mobile-friendly sites with booking or enquiry forms, photo galleries, maps and a short page for each experience. We can add a notice banner for weather, road or event changes, so visitors always see the latest information.",
+        ],
+      },
+      {
+        heading: "Albuquerque, Santa Fe, Las Cruces, Rio Rancho and Roswell",
+        paragraphs: [
+          "These are some of the state's best-known cities. Albuquerque is the largest, Santa Fe is the state capital, and Las Cruces, Rio Rancho and Roswell each serve their own areas. Many businesses also serve smaller towns and rural areas where customers may be far from a shop.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "New Mexico has a data breach notification law, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from New Mexico",
+        paragraphs: [
+          "New Mexico taxes businesses differently from many states, using a gross receipts tax rather than a standard sales tax, and local rates can also apply. If you sell to customers in other states, their rules may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zone and licences on your website",
+        paragraphs: [
+          "New Mexico is on Mountain time and observes daylight saving. We make your time zone clear on bookings and opening hours, including for visitors and customers who book from another state or country.",
+          "Some trades and professions in New Mexico need a state or local licence or registration, and requirements depend on your trade and the size of the job. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in New Mexico?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Albuquerque?",
+        a: "No. We're a remote team and work with New Mexico businesses online, with calls scheduled to suit Mountain time.",
+      },
+      {
+        q: "Can you build a website for a gallery or craft business?",
+        a: "Yes. We build product and collection pages with large photos, a short story for each maker, and ordering or enquiry forms, and we help you state delivery and returns clearly.",
+      },
+      {
+        q: "Can you build a website for a tour or outdoor business?",
+        a: "Yes. We build mobile-friendly sites with clear prices, booking or enquiry forms, maps and a page for each experience, plus a notice banner for weather or event changes.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-arizona", "/web-design-colorado", "/web-design-texas", "/web-design-oklahoma", "/blog/small-business-website-security", "/pricing"],
   },
 ];
