@@ -1374,7 +1374,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/web-design-vancouver", "/industries/contractor-web-design", "/pricing"],
+    related: ["/web-design-usa", "/web-design-idaho", "/web-design-vancouver", "/industries/contractor-web-design", "/pricing"],
   },
   {
     path: "/web-design-massachusetts",
@@ -2508,7 +2508,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-idaho", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-utah",
@@ -2615,7 +2615,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
+    related: ["/web-design-usa", "/web-design-idaho", "/blog/online-booking-for-small-business-website", "/blog/small-business-website-security", "/pricing"],
   },
   {
     path: "/web-design-nevada",
@@ -2722,7 +2722,7 @@ export const cityPages: ContentPageData[] = [
         a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
       },
     ],
-    related: ["/web-design-usa", "/blog/online-booking-for-small-business-website", "/blog/restaurant-website-must-haves", "/pricing"],
+    related: ["/web-design-usa", "/web-design-idaho", "/blog/online-booking-for-small-business-website", "/blog/restaurant-website-must-haves", "/pricing"],
   },
   {
     path: "/web-design-oklahoma",
@@ -4105,5 +4105,119 @@ export const cityPages: ContentPageData[] = [
       },
     ],
     related: ["/web-design-usa", "/web-design-arizona", "/web-design-colorado", "/web-design-texas", "/web-design-oklahoma", "/blog/small-business-website-security", "/pricing"],
+  },
+  {
+    path: "/web-design-idaho",
+    kind: "service",
+    label: "Web Design in Idaho",
+    areaServed: ["Idaho"],
+    areaServedType: "State",
+    title: "Web Design for Idaho Small Businesses | Dandilo Digitals",
+    description:
+      "Affordable web design for Idaho small businesses in Boise, Meridian, Nampa, Idaho Falls and Coeur d'Alene, from farms to outdoor firms. Sites from $300.",
+    eyebrow: "Idaho",
+    h1: "Affordable Web Design for Idaho Small Businesses",
+    intro: [
+      "In short: Dandilo Digitals builds websites for Idaho small businesses from $300, working remotely and scheduling calls to suit Mountain or Pacific time. You see and approve a design before we build, and you own the finished site.",
+      "Idaho small businesses include farms and food producers, outdoor recreation and tourism businesses, trades and home builders, technology and manufacturing suppliers, health care practices, restaurants and retail. We design and build websites for businesses across the state, including Boise, Meridian, Nampa, Idaho Falls and Coeur d'Alene. We're a remote team, not a local studio, so you don't pay for a city office.",
+    ],
+    sections: [
+      {
+        heading: "What we build for Idaho businesses",
+        bullets: [
+          "Farm, orchard, ranch and local food producer websites with product pages and an enquiry or ordering form",
+          "Outfitter, guide, lodge, ski and short-term rental websites with clear prices, booking and seasonal details",
+          "Home builder, roofer, HVAC, electrician and plumber websites with quote forms, service areas and your licence details shown clearly",
+          "Restaurant, caf\u00e9, brewery and food brand websites with menus, photos and ordering",
+          "Clinic, dental, therapy and fitness studio websites with online booking",
+          "Supplier and manufacturer websites with product ranges and quote request forms",
+          "Online stores for local brands built on Shopify or WooCommerce",
+        ],
+      },
+      {
+        heading: "Farms, food producers and ranches",
+        paragraphs: [
+          "Agriculture is a big part of Idaho's economy, and many farms and food businesses sell directly to customers or to buyers in other states. A website helps buyers find you, see what you grow or make, and get in touch without a phone call.",
+          "We build clear product and about pages with real photos, seasonal availability, farm shop or market details, and a simple ordering or enquiry form. If you ship food, we help you state delivery, storage and returns clearly. Food labelling and sales rules depend on what you sell, so check them with the relevant state or federal office.",
+        ],
+      },
+      {
+        heading: "Outdoor recreation and tourism",
+        paragraphs: [
+          "Visitors come to Idaho for its mountains, rivers, lakes, trails and ski areas, and many plan a trip on a phone. Guides, outfitters, lodges and rental businesses need clear prices, availability, directions and an easy way to book.",
+          "We build mobile-friendly sites with booking or enquiry forms, photo galleries, maps and a short page for each trip or activity. We can add a notice banner for weather, road, snow or river conditions, so visitors always see the latest information.",
+        ],
+      },
+      {
+        heading: "Boise, Meridian, Nampa, Idaho Falls and Coeur d'Alene",
+        paragraphs: [
+          "These are some of the state's best-known cities. Boise is the state capital and largest city, Meridian and Nampa sit in the same wider area, Idaho Falls serves the east, and Coeur d'Alene serves the north. Many businesses also serve smaller towns and rural areas where customers may be far from a shop.",
+          "We build one clear website with a page for each service and a short list of the areas you serve, written for real customers rather than a long list of near-identical town pages, which search engines treat as spam. We work online, so we don't claim a local office in any of these places.",
+        ],
+      },
+      {
+        heading: "Customer data and privacy",
+        paragraphs: [
+          "Idaho has a data breach notification law, and other rules may apply depending on your industry and where your customers live. Whether any of this applies to you is a question for your lawyer, as we can't give legal advice.",
+          "The best protection is to collect less. We keep forms short, avoid asking for details you don't need, use https everywhere, and keep logins, updates and backups in order. We can add a clear privacy policy to your site.",
+        ],
+      },
+      {
+        heading: "Selling online from Idaho",
+        paragraphs: [
+          "If you sell products online, sales tax rules can depend on what you sell and where your customers are, and rules in other states may apply to your orders too. An online store needs its tax settings checked by your accountant before launch. We set up the store on Shopify or WooCommerce; we don't give tax advice.",
+        ],
+      },
+      {
+        heading: "Time zones and licences on your website",
+        paragraphs: [
+          "Most of Idaho is on Mountain time, while the northern part of the state is on Pacific time. We make your time zone clear on bookings and opening hours, which matters for customers and visitors who book from another part of the state or from another state or country.",
+          "Some trades and professions in Idaho need a state or local licence or registration, and requirements depend on your trade and the size of the job. Check with the relevant state or local office about what applies to you. We show the licence details you give us on your website, usually in the footer and on your contact page, so customers can check you. Every site also follows common accessibility practice, such as readable text, descriptive image text and keyboard-friendly menus.",
+        ],
+      },
+      {
+        heading: "Prices in US dollars",
+        bullets: [
+          "Starter Website: from $300",
+          "Business Website: from $899",
+          "Online Store: from $1,250",
+          "Website Redesign: from $300",
+          "Care Plan: from $99 a month",
+        ],
+      },
+      {
+        heading: "How it works",
+        paragraphs: [
+          "Start with a free website audit or a short call. We agree what the website needs, send a fixed quote, show you a design draft to approve, then build, test and launch it. You own your website, your domain and your accounts.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does a website cost in Idaho?",
+        a: "Our websites start from $300 for a starter site and $899 for a full business website. Online stores start from $1,250. You get a fixed quote before work starts.",
+      },
+      {
+        q: "Do you have an office in Boise?",
+        a: "No. We're a remote team and work with Idaho businesses online, with calls scheduled to suit Mountain or Pacific time.",
+      },
+      {
+        q: "Can you build a website for a farm or food producer?",
+        a: "Yes. We build product and about pages with real photos, seasonal availability and an ordering or enquiry form, and we help you state delivery and returns clearly.",
+      },
+      {
+        q: "Can you build a website for an outdoor or tourism business?",
+        a: "Yes. We build mobile-friendly sites with clear prices, booking or enquiry forms, maps and a page for each trip or activity, plus a notice banner for weather or conditions.",
+      },
+      {
+        q: "Can you show my contractor licence on my website?",
+        a: "Yes. Send us your licence details and we add them to your footer and contact page. What you need depends on your trade, so check with the relevant state or local office.",
+      },
+      {
+        q: "Can I see a design before I pay?",
+        a: "Yes. Ask for a free website prototype and we'll design your homepage within 48 hours, with no payment and no obligation. You only pay if you want us to build the full website.",
+      },
+    ],
+    related: ["/web-design-usa", "/web-design-utah", "/web-design-oregon", "/web-design-washington", "/web-design-nevada", "/blog/small-business-website-security", "/pricing"],
   },
 ];
